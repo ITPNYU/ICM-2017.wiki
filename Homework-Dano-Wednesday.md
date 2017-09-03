@@ -29,4 +29,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your question here
 
 ### Add Your Homework
-* Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Dan O'Sullivan -- [blog post](url to blog), [url of in editor](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
