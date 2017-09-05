@@ -5,6 +5,7 @@
    - [Precision: 1 Perfect Cube](http://florianjenett.de/one-perfect-cube-making-of/)
    - [Scale: 108](http://nilsvoelker.com/content/onehundredandeight/index.html)
    - [Dwarf-Eating Carp](http://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?_r=0)
+   - [Ian Cheng at P.S. 1](https://www.wsj.com/articles/ian-chengs-videogames-take-on-a-life-of-their-own-1504631079?mg=prod/accounts-wsj)
    - [Computer Color](http://www.w3schools.com/colors/colors_picker.asp)
    - [Map of Programming Languages](http://www.digibarn.com/collections/posters/tongues/tongues.jpg)
 * SET UP:
