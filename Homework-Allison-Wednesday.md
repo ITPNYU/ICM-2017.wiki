@@ -469,8 +469,8 @@ line](http://creative-coding.decontextualize.com/node/). Prepare by downloading
 
 ## Final Project Documentation
 
-* Final project presentations are **Thursday, December 8th**. In class presentations will be approximately 7 minutes each, I will be strict about the time.
-* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **Friday, December 16**.
+* Final project presentations are **December TK**. In class presentations will be approximately 7 minutes each, I will be strict about the time.
+* Please post your final project documentation to a web page (blog post is fine) and link next to your name below. This is due **December TK**.
 * It's up to you to figure out how to best document your project, here are some loose guidelines if you aren't sure what to include.
     * Title
     * Brief written description
