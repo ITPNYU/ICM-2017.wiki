@@ -2,6 +2,7 @@
 * LINKS FROM CLASS:
    - [Week 1 Quiz](http://bit.ly/2bYGOi7)
    - [Albers Example](http://alpha.editor.p5js.org/projects/H1vt4-oi)
+   - [Processing.org Gallery](https://processing.org/exhibition/)
    - [Precision: 1 Perfect Cube](http://florianjenett.de/one-perfect-cube-making-of/)
    - [Scale: 108](http://nilsvoelker.com/content/onehundredandeight/index.html)
    - [Dwarf-Eating Carp](http://www.nytimes.com/2011/07/24/magazine/the-brilliance-of-dwarf-fortress.html?_r=0)
