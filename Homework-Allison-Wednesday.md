@@ -6,6 +6,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## How to turn in your homework assignments
+
+Assignments are due *before class begins* each week. I will not give credit for assignments that are turned in late. Keeping in mind that I want you to succeed, and that the material can sometimes be challenging, I *infinitely* prefer inchoate or tentative work to work that is turned in late.
+
 [Use this form](https://goo.gl/forms/ibu38bkKwNjdhPlj2) to turn in your homework assignments.
 
 The spreadsheet with everyone's responses is [here](https://docs.google.com/a/nyu.edu/spreadsheets/d/1nr-Y5SmTwGNMniark9zmLCf1j_xKf-QM8dU-IeA8d1s/edit?usp=sharing).
