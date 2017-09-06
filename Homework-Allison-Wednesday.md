@@ -8,6 +8,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 [Use this form](https://goo.gl/forms/ibu38bkKwNjdhPlj2) to turn in your homework assignments.
 
+The spreadsheet with everyone's responses is [here](https://docs.google.com/a/nyu.edu/spreadsheets/d/1nr-Y5SmTwGNMniark9zmLCf1j_xKf-QM8dU-IeA8d1s/edit?usp=sharing).
+
 ## Week 1
 
 Make sure to set up the following:
