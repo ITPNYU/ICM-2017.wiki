@@ -6,6 +6,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+[Use this form](https://goo.gl/forms/ibu38bkKwNjdhPlj2) to turn in your homework assignments.
+
 ## Week 1
 
 Make sure to set up the following:
