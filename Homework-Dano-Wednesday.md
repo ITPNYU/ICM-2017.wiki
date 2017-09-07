@@ -1,3 +1,8 @@
+### Contact
+ * [Wednesday, 3:20-5:50 Homework](https://github.com/ITPNYU/ICM-2017/wiki/Homework-Dano-Wednesday)  
+  - [Office Hours](https://calendar.google.com/calendar/selfsched?sstoken=UVBlTFZhOVNCTmF0fGRlZmF1bHR8MmU2NTM4NjJmOTJiNTUwM2M0YTBmMzcyZDM4NjRkNmQ)
+  - Email: dan.osullivan@nyu.edu
+
 ### Guidelines
 A big part of learning at ITP is learning from each other. So share your work and in exchange you'll get to see everyone else's!
 
