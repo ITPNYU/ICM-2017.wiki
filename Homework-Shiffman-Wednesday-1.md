@@ -30,4 +30,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* YANG YANG -- [my blog](http://yangyang.blog], [A SPACE MELLON ENTHUSIASTER](http://alpha.editor.p5js.org/yangyang/sketches/SkzAn-Rtbasdf)
+* YANG YANG -- [my blog](http://yangyang.blog], [A SPACE MELLON ENTHUSIASTER](http://alpha.editor.p5js.org/yangyang/sketches/SkzAn-Rtb)
