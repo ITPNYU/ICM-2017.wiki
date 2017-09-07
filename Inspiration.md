@@ -68,6 +68,8 @@
 * [OMOTE - real-time face tracking & projection mapping](https://vimeo.com/103425574)
 * [Miguel Chevalier](http://www.fubiz.net/2014/11/13/interactive-carpets-in-italian-castle/)
 * [Patrick Hübner](https://www.patrik-huebner.com/portfolio-item/wooden-drum-audio-reactive-live-projection/)
+* [NOTA BENE Visual](http://www.notabenevisual.com/#/works/in-order-to-control/)
+
 
 ### Performance
 * [Superposition](http://www.creativeapplications.net/events/superposition-5-84-quintillion-facets-of-the-digital-sublime/), Ryoji Ikeda
