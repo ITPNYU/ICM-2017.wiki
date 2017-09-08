@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. 
 
 ### Questions | [Examples](Example-Questions)
-* your question here
+* Can variables be floats? --Carrie
 
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [martian moon man](http://alpha.editor.p5js.org/shawn/sketches/BklPEB_3) -- any other comments
