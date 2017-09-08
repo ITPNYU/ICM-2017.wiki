@@ -32,3 +32,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
 * YANG YANG -- [my blog](http://yangyang.blog/2017/09/computation-and-my-interests/), [my sketch](http://alpha.editor.p5js.org/yangyang/sketches/SkzAn-Rtb)
+* Chelsea Chen Chen -- [my blog](https://wordpress.com/post/itploveschelsea.wordpress.com/58), [my sketch](http://alpha.editor.p5js.org/ChelseaChenC/sketches/ByBkMFx9Z)
