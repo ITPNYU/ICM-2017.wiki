@@ -30,3 +30,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Shawn Van Every -- [blog post](url to blog), [martian moon man](http://alpha.editor.p5js.org/shawn/sketches/BklPEB_3) -- any other comments
 * Joe Schmoe -- [My Great Blog Post](http://www.google.com/myblog/), [My Great Sketch](http://alpha.editor.p5js.org/shawn/sketches/H1cGTnTtW) -- I loved loved loved ICM this week, you are amazing!
 * Terrick Gutierrez -- [My Blog](terrickgutierrez.com), [1st Sketch] (https://alpha.editor.p5js.org/Terrick03/sketches/S1NpiApFW) -- Much harder that it seems! Fun tho!
+* Carrie Wang -- [My Great Blog Post](http://carriesijiawang.com/icmweek1/), [Geometric Boat](http://alpha.editor.p5js.org/re7l/sketches/rkE6bQycb) -- Can't wait to learn more!
