@@ -145,3 +145,6 @@
 * [Catalog](https://www.youtube.com/watch?v=TbV7loKp69s&feature=relmfu), John Whitney (1961)
 * [Permutations](https://www.youtube.com/watch?v=BzB31mD4NmA), John Whitney (1966)
 * [Stan Vanderbeek](https://www.youtube.com/watch?v=VTrKWJe6CS4) (1972)
+
+### Other
+* [Telescope Dome Control](http://astro.neutral.org/arduino/how-to-write-arduino-telescope-goto-mount-controller.shtml) - Arduino Motor Control, Computation of Astral Coordinates
