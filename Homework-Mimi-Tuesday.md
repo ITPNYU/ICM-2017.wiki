@@ -39,3 +39,4 @@
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Haiyi Huang -- [Computational Media 101: Week One!](http://www.haiyihuangblog.com/2017/09/08/computational-media-101-week-one/), [Self-Portrait](http://alpha.editor.p5js.org/haiyiii/sketches/BkbvLBkcb) 
+* Azalea Vaseghi --[ICM Week 1](http://azaleavaseghi.com/ITP_blog/2017/09/10/icm-week-1/), [RICK!](http://alpha.editor.p5js.org/avaseghi/sketches/ByZ93Uz9b)
