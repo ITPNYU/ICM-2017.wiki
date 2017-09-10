@@ -33,3 +33,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * NAME -- [my blog](http://blank), [my sketch](http://blank)
 * YANG YANG -- [my blog](http://yangyang.blog/2017/09/computation-and-my-interests/), [my sketch](http://alpha.editor.p5js.org/yangyang/sketches/SkzAn-Rtb)
 * Chelsea Chen Chen -- [my blog](https://itploveschelsea.wordpress.com/category/icm/), [my sketch](http://alpha.editor.p5js.org/ChelseaChenC/sketches/ByBkMFx9Z)
+* Roland Arnoldt -- [my blog](http://ouiouioui.space/itp?category=ICM), [my sketch](https://alpha.editor.p5js.org/full/ryXpYEkqb)
