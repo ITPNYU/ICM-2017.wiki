@@ -34,4 +34,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Xiao Ma(Shawn) -- [my blog](), [my sketch](http://alpha.editor.p5js.org/ShawnMa/sketches/HyoQA6GqW)
 * Fanni Fazakas - Rumex -- [my blog](https://rumexinaction.wordpress.com/), [my sketch](http://alpha.editor.p5js.org/rumexinaction/sketches/S1hEew15Z)
 * Lauren Race -- [my blog](http://itp.laurenrace.life/2017/09/07/icm-96-computation-self-portrait/), [my sketch](http://alpha.editor.p5js.org/lauren_race/sketches/BkmFQ7AFZ)
-* Yiiyao Nie -- [my blog](https://www.yiyaonieblog.com/single-post/2017/09/11/Week1-Assignment-ICM), [my sketch](http://alpha.editor.p5js.org/yiyao/sketches/r1ZSVK7qZ)
+* Yiyao Nie -- [my blog](https://www.yiyaonieblog.com/single-post/2017/09/11/Week1-Assignment-ICM), [my sketch](http://alpha.editor.p5js.org/yiyao/sketches/r1ZSVK7qZ)
