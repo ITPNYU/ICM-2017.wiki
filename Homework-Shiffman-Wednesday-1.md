@@ -35,4 +35,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chelsea Chen Chen -- [my blog](https://itploveschelsea.wordpress.com/category/icm/), [my sketch](http://alpha.editor.p5js.org/ChelseaChenC/sketches/ByBkMFx9Z)
 * Roland Arnoldt -- [my blog](http://ouiouioui.space/itp?category=ICM), [my sketch](https://alpha.editor.p5js.org/rollasoul/sketches/ryXpYEkqb)
 * Ilana Bonder -- [my blog](http://www.bonder.tech/2017/09/11/my-first-p5-js-sketch/), [my sketch](http://alpha.editor.p5js.org/bonder/sketches/SkXcZd7qZ)
+
 *Chengtao Yi -- [my blog](http://www.chengtaoyi.com/computational-media/), [my sketch](https://alpha.editor.p5js.org/PeachYi/sketches/S1NqLOQcZ)
