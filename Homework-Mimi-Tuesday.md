@@ -41,4 +41,4 @@
 * Haiyi Huang -- [Computational Media 101: Week One!](http://www.haiyihuangblog.com/2017/09/08/computational-media-101-week-one/), [Self-Portrait](http://alpha.editor.p5js.org/haiyiii/sketches/BkbvLBkcb) 
 * Azalea Vaseghi -- [ICM Week 1](http://azaleavaseghi.com/ITP_blog/2017/09/10/icm-week-1/), [RICK!](http://alpha.editor.p5js.org/avaseghi/sketches/ByZ93Uz9b)
 * Aidan Nelson -- [p5.js Drawing](http://www.aidanjnelson.com/category/itp/icm/), [Eagle Eyes](http://alpha.editor.p5js.org/AidanNelson/sketches/HyYvUJX9b)
-* Simon Jensen -- [http://www.simonmarqvard.com/2017/09/11/icm-blogpost-week-1/][Alien][http://alpha.editor.p5js.org/Simonmarqvard/sketches/HkTEYvX9Z]
+* Simon Jensen -- [ICM blogpost week 1](http://www.simonmarqvard.com/2017/09/11/icm-blogpost-week-1/),[Alien](http://alpha.editor.p5js.org/Simonmarqvard/sketches/HkTEYvX9Z)
