@@ -32,4 +32,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * your name -- [my blog](http://shiffman.net), [my sketch](http/asfasdfasdfasdf)
 * Xiao Ma(Shawn) -- [my blog](), [my sketch](http://alpha.editor.p5js.org/ShawnMa/sketches/HyoQA6GqW)
-* Fanni Fazakas - Rumex -- [my blog] (https://rumexinaction.wordpress.com/), [my sketch](http://alpha.editor.p5js.org/rumexinaction/sketches/S1hEew15Z)
+* Fanni Fazakas - Rumex -- [my blog](https://rumexinaction.wordpress.com/), [my sketch](http://alpha.editor.p5js.org/rumexinaction/sketches/S1hEew15Z)
