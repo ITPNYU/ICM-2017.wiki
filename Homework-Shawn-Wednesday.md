@@ -32,3 +32,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Terrick Gutierrez -- [My Blog](terrickgutierrez.com), [1st Sketch] (https://alpha.editor.p5js.org/Terrick03/sketches/S1NpiApFW) -- Much harder that it seems! Fun tho!
 * Carrie Wang -- [My Great Blog Post](http://carriesijiawang.com/icmweek1/), [Geometric Boat](http://alpha.editor.p5js.org/re7l/sketches/rkE6bQycb) -- Can't wait to learn more!
 * Rebecca Skurnik -- [Interests in Comp Media](https://wp.nyu.edu/tisch-rebeccaskurnik/category/intro-to-computational-media/), [Pizzaog](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/B1gQawl5-) --Any way around coordinates? 
+* Mohammad Hafiyyandi -- [On Computation & Sketching Exercises] (https://www.hfyynd.com/single-post/2017/09/10/ICM-Week-1), [planet for alien habitation] (http://alpha.editor.p5js.org/hafiyyandi/sketches/BJh_6rQcb) --Drawing organic shape using coordinates is the worst 
