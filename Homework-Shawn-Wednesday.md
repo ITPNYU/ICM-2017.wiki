@@ -31,3 +31,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Joe Schmoe -- [My Great Blog Post](http://www.google.com/myblog/), [My Great Sketch](http://alpha.editor.p5js.org/shawn/sketches/H1cGTnTtW) -- I loved loved loved ICM this week, you are amazing!
 * Terrick Gutierrez -- [My Blog](terrickgutierrez.com), [1st Sketch] (https://alpha.editor.p5js.org/Terrick03/sketches/S1NpiApFW) -- Much harder that it seems! Fun tho!
 * Carrie Wang -- [My Great Blog Post](http://carriesijiawang.com/icmweek1/), [Geometric Boat](http://alpha.editor.p5js.org/re7l/sketches/rkE6bQycb) -- Can't wait to learn more!
+* Rebecca Skurnik -- [Interests in Comp Media](https://wp.nyu.edu/tisch-rebeccaskurnik/category/intro-to-computational-media/), [Pizzaog](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/B1gQawl5-) --Any way around coordinates? 
