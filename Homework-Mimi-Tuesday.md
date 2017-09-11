@@ -35,6 +35,7 @@
 
 ### Questions | [Examples](Example-Questions)
 * Question...
+* What is the axis that something rotates around? And how can you use translate() to fix that without wrecking the rest of the drawing?
 
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -44,3 +45,4 @@
 * Simon Jensen -- [ICM blogpost week 1](http://www.simonmarqvard.com/2017/09/11/icm-blogpost-week-1/), [Alien](http://alpha.editor.p5js.org/Simonmarqvard/sketches/HkTEYvX9Z)
 * Chengchao Zhu -- [ICM WEEK ONE](http://www.chengchao.tech/2017/09/11/icm-week-one/), [The Face](http://alpha.editor.p5js.org/ChaoChris/sketches/H1tTzKXcb)
 * Kimberly Lin -- [ICM Week 1](http://www.madbunnykim.com/category/icm/), [mini aquarium](http://alpha.editor.p5js.org/madbunnykim/sketches/SyFYezQ9W)
+* Kathy Wu -- [ICM Week 1](https://kaaaaathy.wordpress.com/2017/09/11/icm-week-1/),[nyan nyan nyan](http://alpha.editor.p5js.org/kathymakes/sketches/S1V8DQfqb)
