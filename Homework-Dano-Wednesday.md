@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. 
 
 ### Questions | [Examples](Example-Questions)
-* your question here
+* Is there an alternative function to draw triangles and how to move them along axis without doing simple math?
 
 ### Add Your Homework
 * Dan O'Sullivan -- [blog post](url to blog), [url of in editor](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
