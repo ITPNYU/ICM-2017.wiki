@@ -46,3 +46,4 @@
 * Chengchao Zhu -- [ICM WEEK ONE](http://www.chengchao.tech/2017/09/11/icm-week-one/), [The Face](http://alpha.editor.p5js.org/ChaoChris/sketches/H1tTzKXcb)
 * Kimberly Lin -- [ICM Week 1](http://www.madbunnykim.com/category/icm/), [mini aquarium](http://alpha.editor.p5js.org/madbunnykim/sketches/SyFYezQ9W)
 * Kathy Wu -- [ICM Week 1](https://kaaaaathy.wordpress.com/2017/09/11/icm-week-1/),[nyan nyan nyan](http://alpha.editor.p5js.org/kathymakes/sketches/S1V8DQfqb)
+* Yeonhee Lee -- [ICM Week 1](http://www.yeonheelee.com/icm-week-1/), [Miozio](http://alpha.editor.p5js.org/yeony102/sketches/H1luVQGq-)
