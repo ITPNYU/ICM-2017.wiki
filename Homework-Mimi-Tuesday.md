@@ -36,6 +36,7 @@
 ### Questions | [Examples](Example-Questions)
 * Question...
 * What is the axis that something rotates around? And how can you use translate() to fix that without wrecking the rest of the drawing?
+* How can I create repeating patterns/shapes without using several shape functions and individually placing them? Can I use some kind of loop function?
 
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
