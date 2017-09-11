@@ -35,3 +35,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Dan O'Sullivan -- [blog post](url to blog), [url of in editor](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Andrew Urodov – [How to draw bears instead of dogs with p5.js](https://medium.com/@andrewurodov/how-to-draw-bears-instead-of-dogs-with-p5-js-3282365db2ef), [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/HypyqUQ5-)
