@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. 
 
 ### Questions | [Examples](Example-Questions)
-* Can variables be floats? --Carrie
+* Can variables be floats? -- Carrie
 * Why does a scaled object move? -- Michael
 
 ### Add Your Homework
