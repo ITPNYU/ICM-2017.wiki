@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can variables be floats? -- Carrie
 * Why does a scaled object move? -- Michael
 * How can we manipulate objects? --Rebecca
-* Is there an easy way to rotate change dimensions after you've already gotten the object(s) you need? - Steph
+* Is there an easy way to rotate/change dimensions after you've already gotten the object(s) you need? - Steph
 
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [martian moon man](http://alpha.editor.p5js.org/shawn/sketches/BklPEB_3) -- any other comments
@@ -38,6 +38,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mohammad Hafiyyandi -- [On Computation & Sketching Exercises](https://www.hfyynd.com/single-post/2017/09/10/ICM-Week-1), [Planet for alien habitation](http://alpha.editor.p5js.org/hafiyyandi/sketches/BJh_6rQcb) --Drawing organic shape using coordinates is...tricky
 * Michael Fuller --  http://www.michaelfuller56.com/2017/09/08/link/ 1st sketch... glad I got that out of the way
 * Weiluen (Alan) Peng -- [My Blog](https://medium.com/computational-media-by-boys-on-hudson), [Random Geometry](https://alpha.editor.p5js.org/boysonhudson/sketches/rkBDXwQcb), [Burger for Your Brain](https://alpha.editor.p5js.org/boysonhudson/sketches/HyuoweX5Z) -- Having more gray hair!
-* Stephanie P Chambers -- [MyFirstSketch(es)](https://wp.nyu.edu/skyfullof_sp/2017/09/12/my-first-sketch/), [pacman](https://alpha.editor.p5js.org/full/HJDtnfJc-) -- A little challenging but worth it. Excited to learn more!
-
+* Stephanie P Chambers -- [MyBlog](https://wp.nyu.edu/skyfullof_sp/2017/09/12/my-first-sketch/), [MySortaPacmans](https://alpha.editor.p5js.org/stephaniepaige/sketches/HJDtnfJc-) -- A little challenging but worth it. Excited to learn more!
 * Itay Niv -- [My first blog post)](http://blog.itayniv.com/category/icm), (https://alpha.editor.p5js.org/ItayNiv/sketches/rkOrlUV5-) -- 1st Sketch - Self Portrait. 
