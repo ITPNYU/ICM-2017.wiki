@@ -55,3 +55,4 @@
 * Marco Wylie -- [ICM Week Uno](http://www.chattinoutloud.com/2017/09/12/icm-week-uno/), [Tired Sad Bot](http://alpha.editor.p5js.org/marcowylie/sketches/rylZon49b)
 * Hye Ryeong Shin -- [ICM Week 1](https://hrs284.tumblr.com/tagged/icm), [Mommy Alien](http://alpha.editor.p5js.org/hyershin/sketches/B1wygrm9b)
 * Joohyun Park -- [ICM Week 1](http://www.parkjoohyun.com/2017/09/08/week-1/), [Curious Alien](http://alpha.editor.p5js.org/JoohyunPark/sketches/rkz8Evy5Z ) 
+* Stephanie Hagemeister -- [ICM Week 1] (http://www.itpsteph.com/2017/09/10/robo-biotic/), [Wolfie] (http://www.itpsteph.com/2017/09/09/trial-error/)
