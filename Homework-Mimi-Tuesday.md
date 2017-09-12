@@ -57,6 +57,7 @@
 * Hye Ryeong Shin -- [ICM Week 1](https://hrs284.tumblr.com/tagged/icm), [Mommy Alien](http://alpha.editor.p5js.org/hyershin/sketches/B1wygrm9b)
 * Joohyun Park -- [ICM Week 1](http://www.parkjoohyun.com/2017/09/08/week-1/), [Curious Alien](http://alpha.editor.p5js.org/JoohyunPark/sketches/rkz8Evy5Z ) 
 * Stephanie Hagemeister -- [ICM Week 1](http://www.itpsteph.com/2017/09/10/robo-biotic/), [Wolfie](http://alpha.editor.p5js.org/stephanierenee/sketches/HkNyvugcb)
+* Eva Chen -- [First Glimpse of Code](https://wp.nyu.edu/evachen/2017/09/12/icm-assignment1-first-glimpse-of-code/), [Pizza](http://alpha.editor.p5js.org/EvaYipeng/sketches/SkKMwyBqZ)
 
 ***
 ## Week 2
@@ -100,3 +101,4 @@ Create a sketch that includes (all of these):
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   
