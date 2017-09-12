@@ -59,6 +59,7 @@
 * Joohyun Park -- [ICM Week 1](http://www.parkjoohyun.com/2017/09/08/week-1/), [Curious Alien](http://alpha.editor.p5js.org/JoohyunPark/sketches/rkz8Evy5Z ) 
 * Stephanie Hagemeister -- [ICM Week 1](http://www.itpsteph.com/2017/09/10/robo-biotic/), [Wolfie](http://alpha.editor.p5js.org/stephanierenee/sketches/HkNyvugcb)
 * Eva Chen -- [First Glimpse of Code](https://wp.nyu.edu/evachen/2017/09/12/icm-assignment1-first-glimpse-of-code/), [Pizza](http://alpha.editor.p5js.org/EvaYipeng/sketches/SkKMwyBqZ)
+* Effy Fan  -- [ICM week 1](https://effyfan.wordpress.com/2017/09/09/icm-week-1/), [SpongeBob](http://alpha.editor.p5js.org/effyfan/sketches/BJiAbS0t-)
 
 ***
 ## Week 2
