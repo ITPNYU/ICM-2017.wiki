@@ -38,4 +38,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chengtao Yi -- [my blog](http://www.chengtaoyi.com/computational-media/), [my sketch](https://alpha.editor.p5js.org/PeachYi/sketches/S1NqLOQcZ)
 * Danxiaomeng Huang -- [my blog](https://wp.nyu.edu/ivycookiemonster/), [my sketch](https://alpha.editor.p5js.org/xmhany/sketches/BymjV_EqW)
 * Ella Chung -- [my blog](http://www.ellachung.tech/category/comp-media/), [my sketch](https://alpha.editor.p5js.org/ellacyt/sketches/HJGw-h7cb)
-*Anita Mbabazi-- [my blog](https://wp.nyu.edu/anita17/), [my sketch](https://alpha.editor.p5js.org/Anita1nyu/sketches/rytmTUGq-)
+* Anita Mbabazi-- [my blog](https://wp.nyu.edu/anita17/), [my sketch](https://alpha.editor.p5js.org/Anita1nyu/sketches/rytmTUGq-)
