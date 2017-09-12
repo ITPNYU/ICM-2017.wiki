@@ -60,7 +60,7 @@
 * Stephanie Hagemeister -- [ICM Week 1](http://www.itpsteph.com/2017/09/10/robo-biotic/), [Wolfie](http://alpha.editor.p5js.org/stephanierenee/sketches/HkNyvugcb)
 * Eva Chen -- [First Glimpse of Code](https://wp.nyu.edu/evachen/2017/09/12/icm-assignment1-first-glimpse-of-code/), [Pizza](http://alpha.editor.p5js.org/EvaYipeng/sketches/SkKMwyBqZ)
 * Effy Fan  -- [ICM week 1](https://effyfan.wordpress.com/2017/09/09/icm-week-1/), [SpongeBob](http://alpha.editor.p5js.org/effyfan/sketches/BJiAbS0t-)
-* Jesse Simpson -- [ICM week 1](https://jessesimpson.tumblr.com/tagged/ICM), [aging alien]
+* Jesse Simpson -- [ICM week 1](https://jessesimpson.tumblr.com/tagged/ICM), [Aging Alien](https://alpha.editor.p5js.org/full/By89EHCFW)
 
 ***
 ## Week 2
