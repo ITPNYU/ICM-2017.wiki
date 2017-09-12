@@ -38,7 +38,8 @@
 * What is the axis that something rotates around? And how can you use translate() to fix that without wrecking the rest of the drawing?
 * How can I create repeating patterns/shapes without using several shape functions and individually placing them? Can I use some kind of loop function?
 * Is there a grid function that can be laid out on the canvas as a temporary ruler so that you can locate x & y points with greater ease? (Marco)
-* Is there a way to create gradation in color? 
+* Is there a way to create gradation in color?
+* How do you start and stop an arc at different points along a circle using PI, HALF_PI, QUARTER_PI and PI_TWO? 
 
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
