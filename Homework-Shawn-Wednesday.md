@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can variables be floats? -- Carrie
 * Why does a scaled object move? -- Michael
 * How can we manipulate objects? --Rebecca
-* Is there an easy way to rotate/change dimensions after you've already gotten the object(s) you need? - Steph
+* Is there an easy way to rotate/change dimensions after you've already gotten the object(s) you need? - Steph + Asha
 
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [martian moon man](http://alpha.editor.p5js.org/shawn/sketches/BklPEB_3) -- any other comments
@@ -40,3 +40,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Weiluen (Alan) Peng -- [My Blog](https://medium.com/computational-media-by-boys-on-hudson), [Random Geometry](https://alpha.editor.p5js.org/boysonhudson/sketches/rkBDXwQcb), [Burger for Your Brain](https://alpha.editor.p5js.org/boysonhudson/sketches/HyuoweX5Z) -- Having more gray hair!
 * Stephanie P Chambers -- [MyBlog](https://wp.nyu.edu/skyfullof_sp/2017/09/12/my-first-sketch/), [MySortaPacmans](https://alpha.editor.p5js.org/stephaniepaige/sketches/HJDtnfJc-) -- A little challenging but worth it. Excited to learn more!
 * Itay Niv -- [My first blog post)](http://blog.itayniv.com/category/icm), (https://alpha.editor.p5js.org/ItayNiv/sketches/rkOrlUV5-) -- 1st Sketch - Self Portrait. 
+* Asha Veeraswamy -- [My Great Blog Post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/09/10/class-1-hw-my-great-blog-post-my-great-sketch/), [Flower of Life](http://alpha.editor.p5js.org/AshAvenue/sketches/Hklx1Wr9Z) -- Can't wait to see everyone's creations grow between Week 1 & Week 14! 
