@@ -49,7 +49,7 @@
 * Kimberly Lin -- [ICM Week 1](http://www.madbunnykim.com/category/icm/), [mini aquarium](http://alpha.editor.p5js.org/madbunnykim/sketches/SyFYezQ9W)
 * Kathy Wu -- [ICM Week 1](https://kaaaaathy.wordpress.com/2017/09/11/icm-week-1/),[nyan nyan nyan](http://alpha.editor.p5js.org/kathymakes/sketches/S1V8DQfqb)
 * Yeonhee Lee -- [ICM Week 1](http://www.yeonheelee.com/icm-week-1/), [Miozio](http://alpha.editor.p5js.org/yeony102/sketches/H1luVQGq-)
-* Yifan Liu -- [Self Portrait](https://wp.nyu.edu/yifan_liu/2017/09/09/self-portrait/), [Self Portrait](http://alpha.editor.p5js.org/YifanLiu/sketches/ByefCvxq-)
+* Yifan Liu -- [ICM Week 1](https://wp.nyu.edu/yifan_liu/2017/09/09/self-portrait/), [Self Portrait](http://alpha.editor.p5js.org/YifanLiu/sketches/ByefCvxq-)
 * Beverly Chou -- [ICM Week 1](https://beverlychou.com/itp/2017/09/10/icm-week-1/), [Flower](http://alpha.editor.p5js.org/bevchou/sketches/BysNCYg5Z)
 * Marco Wylie -- [ICM Week Uno](http://www.chattinoutloud.com/2017/09/12/icm-week-uno/), [Tired Sad Bot](http://alpha.editor.p5js.org/marcowylie/sketches/rylZon49b)
 * Hye Ryeong Shin -- [ICM Week 1](https://hrs284.tumblr.com/tagged/icm), [Mommy Alien](http://alpha.editor.p5js.org/hyershin/sketches/B1wygrm9b)
