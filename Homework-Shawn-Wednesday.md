@@ -26,6 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * Can variables be floats? -- Carrie
 * Why does a scaled object move? -- Michael
+* How can we manipulate objects? --Rebecca
 
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [martian moon man](http://alpha.editor.p5js.org/shawn/sketches/BklPEB_3) -- any other comments
