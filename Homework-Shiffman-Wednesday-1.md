@@ -26,7 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * ASK QUESTIONS: Contribute at least 1 question below. 
 
 ### Questions | [Examples](Example-Questions)
-* your question here
+* Perhaps an easy one: I had trouble with colorMode() and instead used color(). - Elizabeth
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -41,3 +41,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Anita Mbabazi-- [my blog](https://wp.nyu.edu/anita17/), [my sketch](https://alpha.editor.p5js.org/Anita1nyu/sketches/rytmTUGq-)
 * Ayal Rosenberg-- [my blog](http://www.ayalrosenberg.com/category/icm/), [my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Syet4ppt-)
 * Ellen Nickles-- [my blog](https://ellennickles.com/itpblog?category=Computational%20Media), [my sketch1](http://alpha.editor.p5js.org/enickles/sketches/ByCw6EE5-), [my sketch2](http://alpha.editor.p5js.org/enickles/sketches/BJKqFKV9-)
+* Elizabeth Ferguson-- [my 2 blog posts](http://www.itpblogelizabethferguson.com/category/introduction-to-computational-media/), [my sketch](https://alpha.editor.p5js.org/full/HJXyQTE5W)
