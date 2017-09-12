@@ -39,3 +39,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Danxiaomeng Huang -- [my blog](https://wp.nyu.edu/ivycookiemonster/), [my sketch](https://alpha.editor.p5js.org/xmhany/sketches/BymjV_EqW)
 * Ella Chung -- [my blog](http://www.ellachung.tech/category/comp-media/), [my sketch](https://alpha.editor.p5js.org/ellacyt/sketches/HJGw-h7cb)
 * Anita Mbabazi-- [my blog](https://wp.nyu.edu/anita17/), [my sketch](https://alpha.editor.p5js.org/Anita1nyu/sketches/rytmTUGq-)
+* Ayal Rosenberg-- [my blog](http://www.ayalrosenberg.com/category/icm/), [my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Syet4ppt-)
