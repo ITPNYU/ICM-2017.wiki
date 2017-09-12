@@ -37,6 +37,7 @@
 * Question...
 * What is the axis that something rotates around? And how can you use translate() to fix that without wrecking the rest of the drawing?
 * How can I create repeating patterns/shapes without using several shape functions and individually placing them? Can I use some kind of loop function?
+* Is there a grid function that can be laid out on the canvas as a temporary ruler so that you can locate x & y points with greater ease? (Marco)
 
 ### Add Your Homework
 * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -50,3 +51,4 @@
 * Yeonhee Lee -- [ICM Week 1](http://www.yeonheelee.com/icm-week-1/), [Miozio](http://alpha.editor.p5js.org/yeony102/sketches/H1luVQGq-)
 * Yifan Liu -- [Self Portrait](https://wp.nyu.edu/yifan_liu/2017/09/09/self-portrait/), [Self Portrait](http://alpha.editor.p5js.org/YifanLiu/sketches/ByefCvxq-)
 * Beverly Chou -- [ICM Week 1](https://beverlychou.com/itp/2017/09/10/icm-week-1/), [Flower](http://alpha.editor.p5js.org/bevchou/sketches/BysNCYg5Z)
+* Marco Wylie -- [ICM Week Uno](http://www.chattinoutloud.com/2017/09/12/icm-week-uno/), [Tired Sad Bot](http://alpha.editor.p5js.org/marcowylie/sketches/rylZon49b)
