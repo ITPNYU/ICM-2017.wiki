@@ -39,3 +39,5 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Michael Fuller --  http://www.michaelfuller56.com/2017/09/08/link/ 1st sketch... glad I got that out of the way
 * Weiluen (Alan) Peng -- [My Blog](https://medium.com/computational-media-by-boys-on-hudson), [Random Geometry](https://alpha.editor.p5js.org/boysonhudson/sketches/rkBDXwQcb), [Burger for Your Brain](https://alpha.editor.p5js.org/boysonhudson/sketches/HyuoweX5Z) -- Having more gray hair!
 * Stephanie P Chambers -- [MyFirstSketch(es)](https://wp.nyu.edu/skyfullof_sp/2017/09/12/my-first-sketch/), [pacman](https://alpha.editor.p5js.org/full/HJDtnfJc-) -- A little challenging but worth it. Excited to learn more!
+
+* Itay Niv -- [My first blog post)](http://blog.itayniv.com/category/icm), (https://alpha.editor.p5js.org/ItayNiv/sketches/rkOrlUV5-) -- 1st Sketch - Self Portrait. 
