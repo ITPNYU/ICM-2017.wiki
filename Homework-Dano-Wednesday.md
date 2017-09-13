@@ -34,6 +34,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there an alternative function to draw triangles and how to move them along axis without doing simple math?
 * Is there a way to label the different shapes and lines you are making without changing the code itself?
 * Is there a way to figure out the coordinate of the points I want to know? (like in some 3D modeling softwares)
+* Is there a way to animate my drawing?
+* Is there a way to have an interactive drawing? (i.e. with if, then statements etc.)
   
 
 ### Add Your Homework
