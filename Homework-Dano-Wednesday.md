@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Is there a way to figure out the coordinate of the points I want to know? (like in some 3D modeling softwares)
 * Is there a way to animate my drawing?
 * Is there a way to have an interactive drawing? (i.e. with if, then statements etc.)
+* Is there a way to rotate objects around a specific axis point as opposed to the canvas origin?
   
 
 ### Add Your Homework
@@ -45,3 +46,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Adekemi Sijuwade - [Creeper from Minecraft](http://adekemi.itp.afrikatoday.com/blog/creeper-minecraft), [Creeper](http://alpha.editor.p5js.org/Kemlove/sketches/SJ1ClYNqZ)
 * Blair Simmons -- [Why I Want to Code](https://wp.nyu.edu/blairsimmons/why-do-i-want-to-code/), [a sketched recreation of a Picasso line drawing](http://alpha.editor.p5js.org/blairsimmons/sketches/Sy2NKi49-)
 * Dom Chang -- [Nested Cubes](https://patchbae.github.io/Nested-Cubes/), [Rainbow Cubes](https://alpha.editor.p5js.org/patchbae/sketches/H1p2bLI5b), [Why Code?](https://patchbae.github.io/Why-Code/)
+* Sam Chasan -- [Why to Code](http://www.samuelchasan.com/icm/2017/9/1/why-to-code)
