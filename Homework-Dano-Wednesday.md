@@ -44,4 +44,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mengzhen Xiao – [Get start with p5.js](https://www.mengzhenxiao.com/single-post/2017/09/12/Get-start-with-P5js), [My Sketch](http://alpha.editor.p5js.org/amyxiao/sketches/SkKGbXNcZ)
 * Luna Olavarría Gallegos — [Why I want to Code](https://wp.nyu.edu/luna/2017/09/13/why-i-want-to-code/), [Sketch!](http://alpha.editor.p5js.org/luna.og/sketches/S1e2KMIc-)
 * Adekemi Sijuwade - [Creeper from Minecraft](http://adekemi.itp.afrikatoday.com/blog/creeper-minecraft), [Creeper](http://alpha.editor.p5js.org/Kemlove/sketches/SJ1ClYNqZ)
-* Blair Simmons [a sketched recreation of a Picasso line drawing](http://alpha.editor.p5js.org/blairsimmons/sketches/Sy2NKi49-), [Why I Want to Code](https://wp.nyu.edu/blairsimmons/why-do-i-want-to-code/)
+* Blair Simmons -- [Why I Want to Code](https://wp.nyu.edu/blairsimmons/why-do-i-want-to-code/), [a sketched recreation of a Picasso line drawing](http://alpha.editor.p5js.org/blairsimmons/sketches/Sy2NKi49-)
