@@ -41,6 +41,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Anita Mbabazi-- [my blog](https://wp.nyu.edu/anita17/), [my sketch](https://alpha.editor.p5js.org/Anita1nyu/sketches/rytmTUGq-)
 * Ayal Rosenberg-- [my blog](http://www.ayalrosenberg.com/category/icm/), [my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Syet4ppt-)
 * Ellen Nickles-- [my blog](https://ellennickles.com/itpblog?category=Computational%20Media), [my sketch1](http://alpha.editor.p5js.org/enickles/sketches/ByCw6EE5-), [my sketch2](http://alpha.editor.p5js.org/enickles/sketches/BJKqFKV9-)
-* Elizabeth Ferguson-- [my 2 blog posts](http://www.itpblogelizabethferguson.com/category/introduction-to-computational-media/), [my sketch](https://alpha.editor.p5js.org/full/HJXyQTE5W)
+* Elizabeth Ferguson-- [my blog posts](http://www.itpblogelizabethferguson.com/category/introduction-to-computational-media/), [my sketch](https://alpha.editor.p5js.org/full/HJXyQTE5W)
 * Kellee Massey-- [my blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [my sketch](http://alpha.editor.p5js.org/full/BJ9Hgv19b)
 * Gabriel Brasil-- [my blog posts](http://brasilvr.com.br/icm-assignment-01-drawing-a-face/), [my sketch](https://alpha.editor.p5js.org/Brasil.Gabriel/sketches/BJ-aUW85b)
