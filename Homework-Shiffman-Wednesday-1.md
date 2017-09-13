@@ -27,6 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * Perhaps an easy one: I had trouble with colorMode() and instead used color(). - Elizabeth
+* Is there an easy way to make a nice pattern? -- Chelsea
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
