@@ -47,3 +47,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Blair Simmons -- [Why I Want to Code](https://wp.nyu.edu/blairsimmons/why-do-i-want-to-code/), [a sketched recreation of a Picasso line drawing](http://alpha.editor.p5js.org/blairsimmons/sketches/Sy2NKi49-)
 * Dom Chang -- [Nested Cubes](https://patchbae.github.io/Nested-Cubes/), [Rainbow Cubes](https://alpha.editor.p5js.org/patchbae/sketches/H1p2bLI5b), [Why Code?](https://patchbae.github.io/Why-Code/)
 * Sam Chasan -- [Why to Code](http://www.samuelchasan.com/icm/2017/9/1/why-to-code)
+* Martin Calvino -- [draw with numbers + why to code] (https://www.martincalvino.co/single-post/2017/09/07/intro-computational-media)
