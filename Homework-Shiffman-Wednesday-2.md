@@ -11,6 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
    - Sign up for our [ICM Section's Announcement List](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm-shiffman-afternoon-fall2017)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
+   - Can I use the OpenCV in the p5.js?
 
 * DO:
    - Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week1-drawing/).  We'll be releasing one of these each week for self-study.  We'll discuss answers next week in class.  
