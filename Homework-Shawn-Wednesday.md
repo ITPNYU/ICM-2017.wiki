@@ -28,6 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Why does a scaled object move? -- Michael
 * How can we manipulate objects? --Rebecca
 * Is there an easy way to rotate/change dimensions after you've already gotten the object(s) you need? - Steph + Asha
+* Is there any way to get the exact coordinates of your objects other than guessing+calculating? (Maybe a plugin that can show a coordinate system on the canvas?) --Huiyi
 
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [martian moon man](http://alpha.editor.p5js.org/shawn/sketches/BklPEB_3) -- any other comments
