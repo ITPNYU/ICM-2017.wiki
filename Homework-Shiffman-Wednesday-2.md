@@ -40,6 +40,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tong Wu -- [my blog](http://www.tongwu.io/2017/09/05/icm-week-1/), [my sketch](http://alpha.editor.p5js.org/tongwu_/sketches/ByGihH8cZ)
 * Meicheng Jia -- [my blog](https://meichengjiablog.wordpress.com/2017/09/12/icm-01/),[my sketch](http://alpha.editor.p5js.org/mj1999/sketches/B1C7fdVcW)
 * Dongphil Yoo -- [my blog](http://www.dongphilyoo.com/blog/category/itp/icm/), [my sketch](http://alpha.editor.p5js.org/dongphilyoo/sketches/BJBO4Okc-)
-* Yinghua Yang -- [my blog](https://www.yangyinghua.xyz/computational-media/), [my sketch](https://www.yangyinghua.xyz/computational-media/2017/9/12/p5js-sketch-flipword-logo)
+* Yinghua Yang -- [my blog](https://www.yangyinghua.xyz/computational-media/), [my sketch](https://alpha.editor.p5js.org/yy909/sketches/BJ8_0c89-)
 * YuHao Ko -- [my blog](http://www.yuhaoko.com/category/icm/), [my sketch](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HJtgb9Bq-)
 * Mai Arakida Izsak -- [my blog](http://www.maispace.space/category/computational-media/), [my sketch](http://alpha.editor.p5js.org/mai/sketches/r1mrjkM5W)
