@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to do the tangent of two shapes, such as the rectangle and the ellipse in the last images of the quiz?
 * How to do spin in P5js, i.e. rotate without changing the location of a shape?
 * How to add more than one color and control the ratio of different colors within one shape? 
+* How to and pattern on shapes?
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
