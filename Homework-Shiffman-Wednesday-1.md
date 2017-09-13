@@ -46,3 +46,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kellee Massey-- [my blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [my sketch](http://alpha.editor.p5js.org/full/BJ9Hgv19b)
 * Gabriel Brasil-- [my blog posts](http://brasilvr.com.br/icm-assignment-01-drawing-a-face/), [my sketch](https://alpha.editor.p5js.org/Brasil.Gabriel/sketches/BJ-aUW85b)  
 * Kai-Che Hung-- [my blog posts](http://www.hungkaiche.com/2017/09/13/how-computation-applies-to-my-interests/),[my sketch](http://www.hungkaiche.com/2017/09/10/icm-0906/)
+* Keerthana Pareddy-- [my blog](https://keerthanapareddy.com/category/computational-media/), [my sketch](https://alpha.editor.p5js.org/keerthanapareddy/sketches/rk3v5hSq-)
