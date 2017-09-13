@@ -39,10 +39,9 @@ A big part of learning at ITP is learning from each other. So share your work an
   
 
 ### Add Your Homework
-* Dan O'Sullivan -- [blog post](url to blog), [url of in editor](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Andrew Urodov – [How to draw bears instead of dogs with p5.js](https://medium.com/@andrewurodov/how-to-draw-bears-instead-of-dogs-with-p5-js-3282365db2ef), [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/HypyqUQ5-)
-* Mengzhen Xiao – [Get start with p5.js](https://www.mengzhenxiao.com/single-post/2017/09/12/Get-start-with-P5js), [My Sketch](http://alpha.editor.p5js.org/amyxiao/sketches/SkKGbXNcZ)
-* Luna Olavarría Gallegos — [Why I want to Code](https://wp.nyu.edu/luna/2017/09/13/why-i-want-to-code/), [Sketch!](http://alpha.editor.p5js.org/luna.og/sketches/S1e2KMIc-)
-* Adekemi Sijuwade - [Creeper from Minecraft](http://adekemi.itp.afrikatoday.com/blog/creeper-minecraft), [Creeper](http://alpha.editor.p5js.org/Kemlove/sketches/SJ1ClYNqZ)
-* Blair Simmons -- [Why I Want to Code](https://wp.nyu.edu/blairsimmons/why-do-i-want-to-code/), [a sketched recreation of a Picasso line drawing](http://alpha.editor.p5js.org/blairsimmons/sketches/Sy2NKi49-)
-* Dom Chang -- [Nested Cubes](https://patchbae.github.io/Nested-Cubes/), [Rainbow Cubes](https://alpha.editor.p5js.org/patchbae/sketches/H1p2bLI5b), [Why Code?](https://patchbae.github.io/Why-Code/)
+# Andrew Urodov – [How to draw bears instead of dogs with p5.js](https://medium.com/@andrewurodov/how-to-draw-bears-instead-of-dogs-with-p5-js-3282365db2ef), [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/HypyqUQ5-)
+# Mengzhen Xiao – [Get start with p5.js](https://www.mengzhenxiao.com/single-post/2017/09/12/Get-start-with-P5js), [My Sketch](http://alpha.editor.p5js.org/amyxiao/sketches/SkKGbXNcZ)
+# Luna Olavarría Gallegos — [Why I want to Code](https://wp.nyu.edu/luna/2017/09/13/why-i-want-to-code/), [Sketch!](http://alpha.editor.p5js.org/luna.og/sketches/S1e2KMIc-)
+# Adekemi Sijuwade - [Creeper from Minecraft](http://adekemi.itp.afrikatoday.com/blog/creeper-minecraft), [Creeper](http://alpha.editor.p5js.org/Kemlove/sketches/SJ1ClYNqZ)
+# Blair Simmons -- [Why I Want to Code](https://wp.nyu.edu/blairsimmons/why-do-i-want-to-code/), [a sketched recreation of a Picasso line drawing](http://alpha.editor.p5js.org/blairsimmons/sketches/Sy2NKi49-)
+# Dom Chang -- [Nested Cubes](https://patchbae.github.io/Nested-Cubes/), [Rainbow Cubes](https://alpha.editor.p5js.org/patchbae/sketches/H1p2bLI5b), [Why Code?](https://patchbae.github.io/Why-Code/)
