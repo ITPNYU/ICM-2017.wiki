@@ -32,6 +32,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * Is there an alternative function to draw triangles and how to move them along axis without doing simple math?
+* Is there a way to label the different shapes and lines you are making without changing the code itself?
+  
 
 ### Add Your Homework
 * Dan O'Sullivan -- [blog post](url to blog), [url of in editor](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
