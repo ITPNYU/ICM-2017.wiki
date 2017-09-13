@@ -29,6 +29,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * your question here
 * Would it be possible for p5.js editor to have other input methods like using tablet? 
+* Can I group all the shapes and move them at the same distance meanwhile? How?
+* How to do the tangent of two shapes, such as the rectangle and the ellipse in the last images of the quiz?
+* How to do spin in P5js, i.e. rotate without changing the location of a shape?
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
