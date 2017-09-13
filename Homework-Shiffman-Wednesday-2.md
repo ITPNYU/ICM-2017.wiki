@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - If you prefer books, I suggest Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW). If you are logged into the NYU network you can read it [via safari books online](https://www.safaribooksonline.com/library/view/make-getting-started/9781457186769/).
 
 * ASK QUESTIONS: Contribute at least 1 question below. 
+-How can I add patterns in the shapes?
 
 ### Questions | [Examples](Example-Questions)
 * your question here
