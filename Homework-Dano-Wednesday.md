@@ -41,3 +41,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew Urodov – [How to draw bears instead of dogs with p5.js](https://medium.com/@andrewurodov/how-to-draw-bears-instead-of-dogs-with-p5-js-3282365db2ef), [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/HypyqUQ5-)
 * Mengzhen Xiao – [Get start with p5.js](https://www.mengzhenxiao.com/single-post/2017/09/12/Get-start-with-P5js), [My Sketch](http://alpha.editor.p5js.org/amyxiao/sketches/SkKGbXNcZ)
 * Luna Olavarría Gallegos — [Why I want to Code](https://wp.nyu.edu/luna/2017/09/13/why-i-want-to-code/), [Sketch!](http://alpha.editor.p5js.org/luna.og/sketches/S1e2KMIc-)
+* Adekemi Sijuwade -- [Creeper from Minecraft] (http://adekemi.itp.afrikatoday.com/blog/creeper-minecraft), [Creeper] (http://alpha.editor.p5js.org/Kemlove/sketches/SJ1ClYNqZ)
