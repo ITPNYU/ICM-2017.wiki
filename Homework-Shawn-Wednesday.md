@@ -51,4 +51,4 @@ Loading images larger than 100X100 cause sketch to brake, any ideas why?
 * Jenna Xu —— [Blog Posts](http://www.xujenna.com/itp_blog/category/icm/), [Shiny Diamond](https://alpha.editor.p5js.org/xujenna/sketches/Skr7EsS9-)
 * Huiyi Chen -- [My Great Blog](https://goo.gl/MU3dKT), [Doraemon](https://alpha.editor.p5js.org/Huiyi/sketches/BkZnBSRF-) -- Feeling like retrieving my high-school maths, working with the coordinate system.
 * Lu Wang --[Moving Speaker](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/13/Moving-speaker) [Moving Speaker] (http://alpha.editor.p5js.org/techlu/sketches/r1W1z8Iqb)
-* Arnav Wagh -- [ICM First class blog post](https://arnavwaghblog.wordpress.com/2017/09/13/computational-media-and-my-first-sketch-with-p5-js/)[First P5.js sketch](https://alpha.editor.p5js.org/Arnav/sketches/HJ1hF4RY-)
+* Arnav Wagh -- [ICM First class blog post](https://arnavwaghblog.wordpress.com/2017/09/13/computational-media-and-my-first-sketch-with-p5-js/)_[First P5.js sketch](https://alpha.editor.p5js.org/Arnav/sketches/HJ1hF4RY-)
