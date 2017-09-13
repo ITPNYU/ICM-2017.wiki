@@ -11,8 +11,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    - Sign up for the [ITP ICM Google Group](https://groups.google.com/a/itp.nyu.edu/group/icm)
    - Sign up for our [ICM Section's Announcement List](https://groups.google.com/a/itp.nyu.edu/forum/#!forum/icm-shiffman-afternoon-fall2017)
    - Sign up for a [Github Account](http://github.com).  You need it to edit this wiki page.
-   - Can I use the OpenCV in the p5.js?
-
 * DO:
    - Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week1-drawing/).  We'll be releasing one of these each week for self-study.  We'll discuss answers next week in class.  
    - Create your own screen drawing: self-portrait, alien, monster, etc. Use 2D primitive shapes – `arc()`, `curve()`, `ellipse()`, `line()`, `point()`, `quad()`, `rect()`, `triangle()` – and basic color functions – `background()`, `colorMode()`, `fill()`, `noFill()`, `noStroke()`, `stroke()`. Remember to use `createCanvas()` to specify the dimensions of your window and wrap all of your code inside a `setup()` function. Here's a sample example: [Zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews)
@@ -35,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to do spin in P5js, i.e. rotate without changing the location of a shape?
 * How to add more than one color and control the ratio of different colors within one shape? 
 * How to and pattern on shapes?
+* Can I use the OpenCV in p5.js?
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
