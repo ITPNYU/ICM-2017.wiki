@@ -30,9 +30,6 @@ Create a sketch that varies and is a little interesting (for instance):
   * e.g. Do the above but change color, alpha, and/or strokeWeight instead of position. 
   * Or do something completely different!
 
-1. OPTIONAL TEST YOURSELF: 
-[Finish the In-Class Quiz](https://docs.google.com/document/d/1G1meCVRtZg-uYF-tyEi6bjArw9r4AXJEBEmXEIyVZ4M/edit?usp=sharing) Post a url to your sketch on the Google Doc.
-
 4. READ AND WATCH:
    * Videos
       * Conditionals [3.1 - 3.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
