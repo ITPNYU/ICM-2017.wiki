@@ -15,14 +15,14 @@ A big part of learning at ITP is learning from each other. So share your work an
    * [Home grown variable (if statements are really next week)](http://alpha.editor.p5js.org/dano/sketches/BJyWcmD5-)
    * [Mouse Dragged and Lines](http://alpha.editor.p5js.org/dano/sketches/r1C7KMw9-)
    * [Translate Rotate](http://alpha.editor.p5js.org/dano/sketches/SJ08EMw9b)
-   * [Image Thing, Had To Import Image First])(http://alpha.editor.p5js.org/dano/sketches/SJwF2Wv9Z)
+   * [Image Thing, Had To Import Image First](http://alpha.editor.p5js.org/dano/sketches/SJwF2Wv9Z)
 
 2. REVIEW - If you haven't already...
   * Variables [videos 2.1-2.3](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) and 1st half of Chapter 4 of Getting Started with p5 (up to Example 4-5).
   * map() and random() videos [2.4 - 2.5](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
 
 3. DO: 
-Create a sketch that includes (all of these):
+Create a sketch that varies and is a little interesting (for instance):
   * Start fresh, don't use last week's drawing
   * One element controlled by the mouse.
   * One element that changes over time, independently of the mouse.
@@ -46,17 +46,12 @@ Create a sketch that includes (all of these):
    * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
    * Learning Processing Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
    * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
-   * Examples from Class:
-      * [Rotate](https://alpha.editor.p5js.org/projects/rkvrz-S2)
-      * [Resizable rectangle](https://alpha.editor.p5js.org/projects/Syxmmt2o)
-      * [Drawing with the mouse](https://alpha.editor.p5js.org/projects/BkK4QPe2)
-      * [Moving ball](https://alpha.editor.p5js.org/projects/HJAbn-r2)
 
-#### Questions ([example questions](Example-Questions))
-* Why would you use x++ instead of x = x + 1?
+#### Questions 
+* What do computers call their fathers
 
 ### Add Your Homework
-* Andrew Urodov – [
+* Andrew Urodov – 
 * Mengzhen Xiao – 
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade - 
