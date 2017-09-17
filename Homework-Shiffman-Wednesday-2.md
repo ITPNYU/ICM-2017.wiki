@@ -89,3 +89,4 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruilin Liu -- [my blog](https://ruilinliu.wordpress.com/2017/09/13/itp-icm-documentation-week-1/), [my sketch](http://alpha.editor.p5js.org/Really/sketches/BkNahLU9-)
 * Namsoo Kim(Vincent) -- [my blog](http://www.vinskim.com/category/fall-2017/i-c-m/), [my sketch](https://alpha.editor.p5js.org/vinskim/sketches/BybeLoHcb)
 * Nicolas Sanin -- [my blog](http://www.nicosanin.co/blog/), [my sketch](http://alpha.editor.p5js.org/full/HJ-mpxU9b)
+* Sandy Hsieh -- [my blog](http://www.sandyhsieh.com/blog/category/icm/), [my sketch](http://alpha.editor.p5js.org/yhh305/sketches/H1Xb-zsqW)
