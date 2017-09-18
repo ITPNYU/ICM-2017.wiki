@@ -41,6 +41,7 @@ Create a sketch that includes (all of these):
 
 #### Questions ([example questions](Example-Questions))
 * Why would you use x++ instead of x = x + 1?
+* Why does it matter that certain words are capitalized in parenthesis? e.g. angleMode(DEGREES)
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
