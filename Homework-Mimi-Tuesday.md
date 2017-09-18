@@ -47,6 +47,7 @@ Create a sketch that includes (all of these):
 * Chengchao Zhu -- [ICM week 2](http://www.chengchao.tech/2017/09/17/icm-week-2/), [Kill the orange](http://alpha.editor.p5js.org/ChaoChris/sketches/rJUAEvh9W)
 * Haiyi Huang -- [ICM week 2](http://www.haiyihuangblog.com/2017/09/18/icm_week-2/), [GalaxyPulse](http://alpha.editor.p5js.org/haiyiii/sketches/B1Ibo_3cZ)
 * Yeonhee Lee -- [ICM Week 2](http://www.yeonheelee.com/icm-week-2/), [A Bird](http://alpha.editor.p5js.org/yeony102/sketches/BkYVKYw5b)
+* Marco Wylie -- [ICM - Week 2] (http://www.chattinoutloud.com/2017/09/18/icm-week-2/), [tired sad bot with frills](http://alpha.editor.p5js.org/marcowylie/sketches/SkPVHTY9-)
 ***
    
 ## Week 1
@@ -88,7 +89,7 @@ Create a sketch that includes (all of these):
 * Question...
 * What is the axis that something rotates around? And how can you use translate() to fix that without wrecking the rest of the drawing?
 * How can I create repeating patterns/shapes without using several shape functions and individually placing them? Can I use some kind of loop function?
-* Is there a grid function that can be laid out on the canvas as a temporary ruler so that you can locate x & y points with greater ease? (Marco)
+* Is there a grid function that can be laid out on the canvas as a temporary ruler so that you can locate x & y points with greater ease? 
 * Is there a way to create gradation in color within a shape?
 * How do you start and stop an arc at different points along a circle using PI, HALF_PI, QUARTER_PI, and PI_TWO? 
 * Can I make the first two parameters of rect() as the lower-right corner of the shape when I draw it?
