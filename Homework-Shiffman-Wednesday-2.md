@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
 
 ### Questions | [Examples](Example-Questions)
-* your question here
+* your question here: 
 Is it ever possible to draw a canvas in a shape other than a rectangle?
 
 ### Add Your Homework
