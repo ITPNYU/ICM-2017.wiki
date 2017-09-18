@@ -44,7 +44,7 @@ Create a sketch that includes (all of these):
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-
+* Chengchao Zhu -- [ICM week 2](http://www.chengchao.tech/2017/09/17/icm-week-2/), [Kill the orange](http://alpha.editor.p5js.org/ChaoChris/sketches/rJUAEvh9W)
 ***
    
 ## Week 1
