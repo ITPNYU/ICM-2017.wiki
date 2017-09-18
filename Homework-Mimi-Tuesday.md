@@ -46,6 +46,7 @@ Create a sketch that includes (all of these):
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Chengchao Zhu -- [ICM week 2](http://www.chengchao.tech/2017/09/17/icm-week-2/), [Kill the orange](http://alpha.editor.p5js.org/ChaoChris/sketches/rJUAEvh9W)
 * Haiyi Huang -- [ICM week 2](http://www.haiyihuangblog.com/2017/09/18/icm_week-2/), [GalaxyPulse](http://alpha.editor.p5js.org/haiyiii/sketches/B1Ibo_3cZ)
+* Yeonhee Lee -- [ICM Week 2](http://www.yeonheelee.com/icm-week-2/), [A Bird](http://alpha.editor.p5js.org/yeony102/sketches/BkYVKYw5b)
 ***
    
 ## Week 1
