@@ -16,6 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
        * One element that changes over time, independently of the mouse.
        * One element that is different every time you run the sketch.
        * _(You can choose to build off of your week 1 design, but I might suggest starting over and working with one or two simple shapes in order to emphasize practicing with variables.  See if you can eliminate all (or as much as you can) hard-coded numbers from the sketch.)_
+    * If you are struggling for an idea, take a look at this [clock assignment from Golan Levin's CMU course](http://cmuems.com/2016/60212/deliverables/deliverables-02/) as well as [this video tutorial on making a clock in p5](https://youtu.be/E4RyStef-gY).
     * Here is an optional ["take-home" quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week2-variables/).
 2. READ AND WATCH:
     * Videos
