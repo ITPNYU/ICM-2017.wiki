@@ -95,6 +95,7 @@ Allison's notes:
   loops](http://creative-coding.decontextualize.com/expressions-variables-and-loops/)
 * [Interaction](http://creative-coding.decontextualize.com/interaction/)
   (scroll down for relational expressions and conditionals)
+* [Changes over time](http://creative-coding.decontextualize.com/changes-over-time/)
 
 Re-watch Shiffman's [videos for loops and
 conditionals](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
