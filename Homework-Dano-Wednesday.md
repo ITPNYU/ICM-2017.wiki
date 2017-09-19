@@ -50,7 +50,7 @@ Create a sketch that varies and is a little interesting (for instance):
 ### Add Your Homework
 * Andrew Urodov – 
 * Mengzhen Xiao – 
-* Luna Olavarría Gallegos — 
+* Luna Olavarría Gallegos — https://wp.nyu.edu/luna/2017/09/19/boat/
 * Adekemi Sijuwade - 
 * Blair Simmons -- 
 * Dom Chang -- 
