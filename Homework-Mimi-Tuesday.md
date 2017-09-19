@@ -53,6 +53,7 @@ Create a sketch that includes (all of these):
 * Simon Jensen -- [ICM - Week 2](http://www.simonmarqvard.com/2017/09/19/icm-blogpost-week-2-conditionals-and-functions/), [adjustable shape](http://alpha.editor.p5js.org/Simonmarqvard/sketches/HJdrsz0qW)
 * Jesse Simpson -- [ICM - Week 2](https://jessesimpson.tumblr.com/post/165498386634/week-2-for-loops-and-conditionals), [bouncing stroke](https://alpha.editor.p5js.org/jps723/sketches/HkrfsjT9W)
 * Joohyun Park -- [ICM Week 2](http://www.parkjoohyun.com/2017/09/14/week-2/), [Annoying Friends](http://alpha.editor.p5js.org/JoohyunPark/sketches/Sy7qQvu9b)
+* Yifan Liu -- [ICM Week 2](https://wp.nyu.edu/yifan_liu/2017/09/19/icm-week-2/), [Self Portrait Animated](http://alpha.editor.p5js.org/YifanLiu/sketches/rkQwnihc-)
   
 ***
 
@@ -121,4 +122,3 @@ Create a sketch that includes (all of these):
 * Jesse Simpson -- [ICM week 1](https://jessesimpson.tumblr.com/tagged/ICM), [Aging Alien](http://alpha.editor.p5js.org/jps723/sketches/By89EHCFW)
 
 ***
-
