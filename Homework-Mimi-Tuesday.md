@@ -58,6 +58,7 @@ Create a sketch that includes (all of these):
 * Beverly Chou -- [ICM Week 2](https://beverlychou.com/itp/2017/09/19/icm-week-2/), [Fly A Kite!](http://alpha.editor.p5js.org/bevchou/sketches/ByG9hjTqZ)
 * Kathy Wu -- [ICM Week 2](https://kaaaaathy.wordpress.com/2017/09/19/icm-week-2-banana-death/), [banana death](http://alpha.editor.p5js.org/embed/r1lpiJ09-)
 * Maria Shin -- [ICM Week 2](https://hrs284.tumblr.com/post/165502687656/icm-week-2-sunsetsunrise), [Sunset/Sunrise](http://alpha.editor.p5js.org/hyershin/sketches/B1km7EAqZ)
+* Kimberly Lin -- [ICM Week 2](http://www.madbunnykim.com/2017/09/19/icm-week-2/#more-136), [neon aquarium](http://alpha.editor.p5js.org/madbunnykim/sketches/HJY8KDa9Z)
 
 ## Week 1
 * LINKS FROM CLASS:
