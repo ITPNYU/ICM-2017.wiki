@@ -51,6 +51,7 @@ Create a sketch that includes (all of these):
 * Marco Wylie -- [ICM - Week 2](http://www.chattinoutloud.com/2017/09/18/icm-week-2/), [tired sad bot with frills](http://alpha.editor.p5js.org/marcowylie/sketches/SkPVHTY9-)
 * Stephanie Hagemeister -- [ICM - week 2][Phi-chedelic Spiral](http://alpha.editor.p5js.org/stephanierenee/sketches/SJLDsptcW)
 * Simon Jensen -- [ICM - Week 2](http://www.simonmarqvard.com/2017/09/19/icm-blogpost-week-2-conditionals-and-functions/), [adjustable shape](http://alpha.editor.p5js.org/Simonmarqvard/sketches/HJdrsz0qW)
+* Jesse Simpson -- [ICM - Week 2](https://jessesimpson.tumblr.com/post/165498386634/week-2-for-loops-and-conditionals), [bouncing stroke](https://alpha.editor.p5js.org/jps723/sketches/HkrfsjT9W)
   
 ***
 
