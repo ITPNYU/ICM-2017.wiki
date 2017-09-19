@@ -53,7 +53,7 @@ Create a sketch that includes (all of these):
 * Joohyun Park -- [ICM Week 2](http://www.parkjoohyun.com/2017/09/14/week-2/), [Annoying Friends](http://alpha.editor.p5js.org/JoohyunPark/sketches/Sy7qQvu9b)
 * Yifan Liu -- [ICM Week 2](https://wp.nyu.edu/yifan_liu/2017/09/19/icm-week-2/), [Self Portrait Animated](http://alpha.editor.p5js.org/YifanLiu/sketches/rkQwnihc-)
 * Beverly Chou -- [ICM Week 2](https://beverlychou.com/itp/2017/09/19/icm-week-2/), [Fly A Kite!](http://alpha.editor.p5js.org/bevchou/sketches/ByG9hjTqZ)
-* Kathy Wu -- [ICM Week 2](https://kaaaaathy.wordpress.com/2017/09/19/icm-week-2-banana-death/), [banana death](http://alpha.editor.p5js.org/embed/r1lpiJ09-)
+* Kathy Wu -- [ICM Week 2](https://kaaaaathy.wordpress.com/2017/09/19/icm-week-2-banana-death/), [banana death](https://alpha.editor.p5js.org/kathymakes/sketches/r1lpiJ09-)
 * Maria Shin -- [ICM Week 2](https://hrs284.tumblr.com/post/165502687656/icm-week-2-sunsetsunrise), [Sunset/Sunrise](http://alpha.editor.p5js.org/hyershin/sketches/B1km7EAqZ)
 * Kimberly Lin -- [ICM Week 2](http://www.madbunnykim.com/2017/09/19/icm-week-2/#more-136), [neon aquarium](http://alpha.editor.p5js.org/madbunnykim/sketches/HJY8KDa9Z)
 * Azalea Vaseghi -- [ANIMATED RICK!](http://alpha.editor.p5js.org/avaseghi/sketches/BkYqizA9-)
