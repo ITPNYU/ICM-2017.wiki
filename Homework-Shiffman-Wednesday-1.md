@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chengtao Yi -- [blog post](http://www.chengtaoyi.com/computational-media/2017/9/17/week02), [my sketch1](http://alpha.editor.p5js.org/PeachYi/sketches/By5I3ms5b), [my sketch2](
 http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Ellen Nickles -- [blog post](https://ellennickles.com/itpblog/2017/9/18/week-2-animation-variables), [my sketch](http://alpha.editor.p5js.org/enickles/sketches/r1I6PDa5-)
-* Chelsea Chen Chen --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/Sy378kkiZ)
+* Chelsea Chen Chen --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1_z0kysb)
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
