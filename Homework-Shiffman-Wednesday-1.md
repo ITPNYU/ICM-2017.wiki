@@ -38,13 +38,13 @@ A big part of learning at ITP is learning from each other. So share your work an
     * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
 
 ### Questions | [Examples](Example-Questions)
-* your question here
+* At the end of Video 3.4 on boolean variables you talk about changing the state of a program (example: on = !on). If there's time, can we clarify what is happening in the video example, please? (Ellen)
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Chengtao Yi -- [blog post](http://www.chengtaoyi.com/computational-media/2017/9/17/week02), [my sketch1](http://alpha.editor.p5js.org/PeachYi/sketches/By5I3ms5b), [my sketch2](
 http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
-
+* Ellen Nickles -- [blog post](https://ellennickles.com/itpblog/2017/9/18/week-2-animation-variables), [my sketch](http://alpha.editor.p5js.org/enickles/sketches/r1I6PDa5-)
 *Chelsea Chen Chen --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/Sy378kkiZ)
 ## Week 1
 * SET UP:
