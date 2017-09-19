@@ -42,6 +42,7 @@ Create a sketch that includes (all of these):
 #### Questions ([example questions](Example-Questions))
 * Why would you use x++ instead of x = x + 1?
 * Why does it matter that certain words are capitalized in parenthesis? e.g. angleMode(DEGREES)
+* It is possible to make more wavy/curvy movements? 
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -54,6 +55,7 @@ Create a sketch that includes (all of these):
 * Jesse Simpson -- [ICM - Week 2](https://jessesimpson.tumblr.com/post/165498386634/week-2-for-loops-and-conditionals), [bouncing stroke](https://alpha.editor.p5js.org/jps723/sketches/HkrfsjT9W)
 * Joohyun Park -- [ICM Week 2](http://www.parkjoohyun.com/2017/09/14/week-2/), [Annoying Friends](http://alpha.editor.p5js.org/JoohyunPark/sketches/Sy7qQvu9b)
 * Yifan Liu -- [ICM Week 2](https://wp.nyu.edu/yifan_liu/2017/09/19/icm-week-2/), [Self Portrait Animated](http://alpha.editor.p5js.org/YifanLiu/sketches/rkQwnihc-)
+* Beverly Chou -- [ICM Week 2](https://beverlychou.com/itp/2017/09/19/icm-week-2/), [Fly A Kite!](http://alpha.editor.p5js.org/bevchou/sketches/ByG9hjTqZ)
   
 ***
 
