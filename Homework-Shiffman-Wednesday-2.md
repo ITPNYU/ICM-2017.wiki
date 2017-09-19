@@ -44,6 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
+* Lauren Race -- [Blog: Reverse Painting](http://itp.laurenrace.life/2017/09/19/icm-reverse-painting/), [Reverse MacPaint](http://alpha.editor.p5js.org/lauren_race/sketches/Bk_b61Ccb)
 
 ## Week 1
 * SET UP:
