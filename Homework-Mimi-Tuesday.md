@@ -49,9 +49,10 @@ Create a sketch that includes (all of these):
 * Haiyi Huang -- [ICM week 2](http://www.haiyihuangblog.com/2017/09/18/icm_week-2/), [GalaxyPulse](http://alpha.editor.p5js.org/haiyiii/sketches/B1Ibo_3cZ)
 * Yeonhee Lee -- [ICM Week 2](http://www.yeonheelee.com/icm-week-2/), [A Bird](http://alpha.editor.p5js.org/yeony102/sketches/BkYVKYw5b)
 * Marco Wylie -- [ICM - Week 2](http://www.chattinoutloud.com/2017/09/18/icm-week-2/), [tired sad bot with frills](http://alpha.editor.p5js.org/marcowylie/sketches/SkPVHTY9-)
-***
 * Stephanie Hagemeister -- [ICM - week 2][Rainbow Vortex](http://alpha.editor.p5js.org/stephanierenee/sketches/SJLDsptcW)
-   
+  
+***
+
 ## Week 1
 * LINKS FROM CLASS:
    - [Week 1 Quiz](http://bit.ly/2bYGOi7)
