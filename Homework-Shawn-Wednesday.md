@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [Something](http://alpha.editor.p5js.org/) -- any other comments
+* Carrie Wang-- [Trippy Geometric Boat](http://carriesijiawang.com/trippy-geometric-boat/), [My p5 Sketch](http://alpha.editor.p5js.org/re7l/sketches/By9nzew9Z) -- Loops are great!
 
 ## Week 1
 * SET UP:
