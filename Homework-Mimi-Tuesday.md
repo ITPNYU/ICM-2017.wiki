@@ -2,7 +2,7 @@
 
 0. LINKS FROM CLASS:
    * [Rectangle in 4 lines](http://alpha.editor.p5js.org/mimi/sketches/r1sb4LNc-)
-   * [Drawing with the mouse])(http://alpha.editor.p5js.org/mimi/sketches/H1r0_IE9Z)
+   * [Drawing with the mouse](http://alpha.editor.p5js.org/mimi/sketches/H1r0_IE9Z)
 
 1. TEST YOURSELF: 
 [Finish the In-Class Quiz](https://docs.google.com/document/d/1G1meCVRtZg-uYF-tyEi6bjArw9r4AXJEBEmXEIyVZ4M/edit?usp=sharing) Post a url to your sketch on the Google Doc.
@@ -33,11 +33,6 @@ Create a sketch that includes (all of these):
    * Getting Started with p5 Examples: [04, 05, 06, 08](https://github.com/lmccart/gswp5.js-code).
    * Learning Processing Examples: [chp03-06] (https://github.com/shiffman/LearningProcessing-p5.js)
    * [Animation examples from ICM 2015](https://github.com/ITPNYU/ICM-2015/tree/master/02_animation)
-   * Examples from Class:
-      * [Rotate](https://alpha.editor.p5js.org/projects/rkvrz-S2)
-      * [Resizable rectangle](https://alpha.editor.p5js.org/projects/Syxmmt2o)
-      * [Drawing with the mouse](https://alpha.editor.p5js.org/projects/BkK4QPe2)
-      * [Moving ball](https://alpha.editor.p5js.org/projects/HJAbn-r2)
 
 #### Questions ([example questions](Example-Questions))
 * Why would you use x++ instead of x = x + 1?
