@@ -44,6 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Chengtao Yi -- [blog post](http://www.chengtaoyi.com/computational-media/2017/9/17/week02), [my sketch1](http://alpha.editor.p5js.org/PeachYi/sketches/By5I3ms5b), [my sketch2](
 http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
+*Chelsea Chen Chen --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/Sy378kkiZ)
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
