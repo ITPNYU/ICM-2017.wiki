@@ -1,3 +1,33 @@
+## Week 3
+1. TEST YOURSELF: Complete [Quiz 3](https://docs.google.com/a/nyu.edu/document/d/1-jPRY-w-74My0Hy1sa-JpPw1UWs3i79JwgcXLOjWcOA/edit?usp=sharing)
+
+2. DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+   * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
+   * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
+   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+
+3. READ / WATCH
+   * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
+   * Getting Started with p5.js chapters 9-10
+
+4. RUN CODE
+   - Examples from Class:
+      - [Randomizer](http://alpha.editor.p5js.org/mimi/sketches/r1DzyTA9b)
+      - [Bouncing Ball](http://alpha.editor.p5js.org/mimi/sketches/Bk1laa0qb)
+      - [3 Verticals with pmouseX](http://alpha.editor.p5js.org/mimi/sketches/rJSJDRC5Z)
+      - [3 Verticals with hasLeft](http://alpha.editor.p5js.org/mimi/sketches/SJlGePuqZ)
+      - [Loop Counter](http://alpha.editor.p5js.org/mimi/sketches/HkizKLdq-)
+      - [10 columns](http://alpha.editor.p5js.org/mimi/sketches/BJG29y1sb)
+   - [Examples for Videos 5.1-5.4](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
+   - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
+
+#### Questions ([example questions](Example-Questions))
+   * Your question here.
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
 ## Week 2
 
 0. LINKS FROM CLASS:
