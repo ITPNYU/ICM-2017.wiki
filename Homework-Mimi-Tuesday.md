@@ -59,6 +59,7 @@ Create a sketch that includes (all of these):
 * Azalea Vaseghi -- [ANIMATED RICK!](http://alpha.editor.p5js.org/avaseghi/sketches/BkYqizA9-)
 * Aidan Nelson -- [ICM Week 2](http://www.aidanjnelson.com/2017/09/19/icm-week-2/), [Balloon Game](http://alpha.editor.p5js.org/AidanNelson/sketches/Bk4jJnF5-)
 * Eva Y Chen -- [ICM Week 2](https://wp.nyu.edu/evachen/2017/09/19/icm-assignment2-snowman/), [Snowman](http://alpha.editor.p5js.org/EvaYipeng/sketches/HkjBHi0cZ)
+* Effy Fan -- [ICM week 2](https://effyfan.wordpress.com/2017/09/19/icm-week-2/), [Color Illusion](https://alpha.editor.p5js.org/effyfan/sketches/SJKo8jKcW)
 
 ## Week 1
 * LINKS FROM CLASS:
