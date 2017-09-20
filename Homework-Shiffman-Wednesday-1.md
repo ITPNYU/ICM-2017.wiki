@@ -42,12 +42,24 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
-* Chengtao Yi -- [blog post](http://www.chengtaoyi.com/computational-media/2017/9/17/week02), [my sketch1](http://alpha.editor.p5js.org/PeachYi/sketches/By5I3ms5b), [my sketch2](
+* Chengtao -- [blog post](http://www.chengtaoyi.com/computational-media/2017/9/17/week02), [my sketch1](http://alpha.editor.p5js.org/PeachYi/sketches/By5I3ms5b), [my sketch2](
 http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
-* Ellen Nickles -- [blog post](https://ellennickles.com/itpblog/2017/9/18/week-2-animation-variables), [my sketch](http://alpha.editor.p5js.org/enickles/sketches/r1I6PDa5-)
-* Chelsea Chen Chen --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1_z0kysb)
-* Ayal Rosenberg --[my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Hy3U4I_qW)
-* Kellee Massey -- [blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [sketch one](http://alpha.editor.p5js.org/kdmassey2/sketches/Sk8b2e55Z), [sketch two](http://alpha.editor.p5js.org/kdmassey2/sketches/SJa5GR65b)
+* Ellen -- [blog post](https://ellennickles.com/itpblog/2017/9/18/week-2-animation-variables), [my sketch](http://alpha.editor.p5js.org/enickles/sketches/r1I6PDa5-)
+* Chelsea --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1_z0kysb)
+* Ayal --[my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Hy3U4I_qW)
+* Kellee -- [blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [sketch one](http://alpha.editor.p5js.org/kdmassey2/sketches/Sk8b2e55Z), [sketch two](http://alpha.editor.p5js.org/kdmassey2/sketches/SJa5GR65b)
+* Yang --
+* Roland --
+* Ilana --
+* Ivy -- 
+* Ella --
+* Anita -- 
+* Ayal --
+* Elizabeth --
+* Gabriel --
+* Kai-Che --
+* Keerthana --
+
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
