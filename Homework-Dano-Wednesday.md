@@ -55,7 +55,7 @@ Create a sketch that varies and is a little interesting (for instance):
 * Mengzhen Xiao – [Blog](https://www.mengzhenxiao.com/single-post/2017/09/20/Varies), ["I want fish!"](http://alpha.editor.p5js.org/amyxiao/sketches/r1N4tXxjb)
 * Luna Olavarría Gallegos — https://wp.nyu.edu/luna/2017/09/19/boat/
 * Adekemi Sijuwade - http://alpha.editor.p5js.org/Kemlove/sketches/S15E0nA9Z
-* Blair Simmons -- [get laid: a chicken walks across the screen](http://alpha.editor.p5js.org/full/ByJQ7Tpc-)
+* Blair Simmons -- [get laid: a chicken walks across the screen](http://alpha.editor.p5js.org/blairsimmons/sketches/ByJQ7Tpc-)
 * Dom Chang -- 
 * Sam Chasan -- [Blog - Learning Logic](http://www.samuelchasan.com/icm/2017/9/19/learning-logic), [Shapes Appear]
 (http://alpha.editor.p5js.org/samchasan/sketches/ByCqL9a9-), [Gradient](http://alpha.editor.p5js.org/samchasan/sketches/Hy4FFTCcZ), [Rainbow with cloud](http://alpha.editor.p5js.org/samchasan/sketches/rJRvYKTq-), [Scroll over the box](http://alpha.editor.p5js.org/samchasan/sketches/BJ7gb9a9b), [Click the box](http://alpha.editor.p5js.org/samchasan/sketches/Sy8i1vaqW), [Responsive generative animation](http://alpha.editor.p5js.org/samchasan/sketches/SklFEEp5-) 
