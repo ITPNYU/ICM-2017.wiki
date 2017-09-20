@@ -59,7 +59,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Huiyi Chen -- [Blog Post](https://chillchillchillblog.wordpress.com/2017/09/20/icm-week2/), [New Doraemon](https://alpha.editor.p5js.org/Huiyi/sketches/SyqIfqs5Z),[A Random Abstraction](http://alpha.editor.p5js.org/Huiyi/sketches/r1sFAggsb) -- Tough but fun.
 * Lu Wang -- [Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/20/When-you-clean-your-speaker), [Washing!](http://alpha.editor.p5js.org/techlu/sketches/r1E_7KksZ)
 * Alan Peng -- [Blog](https://medium.com/computational-media-by-boys-on-hudson/make-things-move-d6f59e1089c3), [Fuji Rocks](https://alpha.editor.p5js.org/boysonhudson/sketches/r1ACXpA5-)
-* Michael Fuller -- http-//alpha.editor.p5js.org/mfuller/sketches/rkaye9p9Z can a balloon pull an object -- http://alpha.editor.p5js.org/mfuller/sketches/BJJel5Tc- can a balloon lift an object
+* Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rkaye9p9Z  can a balloon pull an object -- http://alpha.editor.p5js.org/mfuller/sketches/BJJel5Tc- can a balloon lift an object
 
 
 ## Week 1
