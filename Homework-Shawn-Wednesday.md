@@ -55,6 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Itay Niv -- [Blog Post](https://wp.nyu.edu/itayniv/2017/09/20/p5-js-versions-on-halftone-camera/
 ), [Sketch1 - video](https://alpha.editor.p5js.org/ItayNiv/sketches/Bk9bUTpqb), [Sketch2 - interactivity](https://alpha.editor.p5js.org/ItayNiv/sketches/S1pWA3TcZ), [Sketch3 - evolving color](https://alpha.editor.p5js.org/ItayNiv/sketches/SkU1SPJoZ)
+* Huiyi Chen -- [Blog Post](https://chillchillchillblog.wordpress.com/2017/09/20/icm-week2/), [New Doraemon](https://alpha.editor.p5js.org/Huiyi/sketches/SyqIfqs5Z),[A Random Abstraction](http://alpha.editor.p5js.org/Huiyi/sketches/r1sFAggsb) -- Tough but fun.
 * Lu Wang -- [Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/20/When-you-clean-your-speaker), [Washing!](http://alpha.editor.p5js.org/techlu/sketches/r1E_7KksZ)
 
 
