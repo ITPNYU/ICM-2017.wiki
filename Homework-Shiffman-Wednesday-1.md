@@ -57,7 +57,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Ilana -- [my sketch](http://alpha.editor.p5js.org/bonder/sketches/SyIVYB6cZ)
 * Ivy -- [My Sketch](https://alpha.editor.p5js.org/xmhany/sketches/BJLCXHysW), [blog post](https://wp.nyu.edu/ivycookiemonster/2017/09/20/icm-week2-liked-home/)
 * Ella --[blog post](http://www.ellachung.tech/category/phy-comp/),[My Sketch](http://alpha.editor.p5js.org/ellacyt/sketches/rJm9yhyob)
-* Anita -- 
+* Anita -- Anita Mbabazi -- ICM week 2, flashing lights-press me
 * Elizabeth --
 * Gabriel --
 * Kai-Che -- [my sketch](https://alpha.editor.p5js.org/kaichehung/sketches/H15aRLJsW),[my blog]not yet done :P
