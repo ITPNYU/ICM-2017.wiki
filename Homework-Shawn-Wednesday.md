@@ -48,6 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jenna Xu —— [Blog Post](http://www.xujenna.com/itp_blog/), [New Diamond](http://alpha.editor.p5js.org/xujenna/sketches/S1xEbBJsZ)
 * James Huang -- [Blog Post](http://www.jhjameshuang.com/blog/icm/transformers/), [Transformer](http://alpha.editor.p5js.org/pondjames007/sketches/H1079xw5-), [Transformer Part2](http://alpha.editor.p5js.org/pondjames007/sketches/ByLjqgD5W) -- mouseX & mouseY are so convenient!
 * Asha Veeraswamy -- [Blog Post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/09/20/icm-week-2-hour-of-flower-power/m), [Hour of Flower Power](http://alpha.editor.p5js.org/AshAvenue/sketches/B15AIlP5Z), -- Love HSB Color Mode!
+* Terrick Gutierrez -- [Blog Post] (), [Random Circles] (http://alpha.editor.p5js.org/Terrick03/sketches/rkKXdfvqZ)
 
 ## Week 1
 * SET UP:
