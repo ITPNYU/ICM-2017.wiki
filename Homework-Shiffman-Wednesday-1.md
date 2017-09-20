@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * In my sketch, I used the map() function for the change of day and night. But how to make the stars only appear at night and then faded at the daytime while I move the mouse?(Ivy)
 * How can I make the running text background run smoothly and without any space between each letter? Why some texts cover on the top of others now? I typed (copied+pasted) all those texts line by line, is there any easier way to finish that work? Why the speed of my flowing text background became super slow after I click my mouse? How to make the fuzzy purple thing on [P5.JS](https://p5js.org/)? (Chelsea)
 * Is it possible to group several objects and move it while I drag my mouse? (Ella)
+* How can I make a group of lines move together? (Anita)
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
