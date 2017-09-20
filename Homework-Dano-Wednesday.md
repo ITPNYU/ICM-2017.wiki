@@ -48,6 +48,7 @@ Create a sketch that varies and is a little interesting (for instance):
 * What do computers call their fathers
 * Is there a way to unite simple shapes and their styles in a complex shape to animate the whole thing?
 * How can I make something like snowing with P5.js.(Maybe someone can help me to optimize my code for the homework.Thanks!)
+* Is there a way to make a looping animation using millis(), or is there an alternate route (see shapes appear)
 
 ### Add Your Homework
 * Andrew Urodov – [Blog](https://medium.com/@itpfall2017a/tv-is-dead-d6620ff10617), [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/ByLf0z0cZ)
