@@ -58,7 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Namsoo Kim(Vincent) -- [Blog:ICM Documentation Week 2](http://www.vinskim.com/category/fall-2017/i-c-m/), [An Interactive Artwork](http://alpha.editor.p5js.org/vinskim/sketches/SkCpSKkjb)
 * YuHao Ko -- [Blog:Drawing with Rotating Rectangles](http://www.yuhaoko.com/2017/09/20/drawing-with-rotating-rectangles/), [Drawing with Rotating Rectangles](http://alpha.editor.p5js.org/yuhaokosteven/sketches/BJJk4wa9-)
 * Mai Arakida Izsak -- [mewp](http://alpha.editor.p5js.org/mai/sketches/rJLx0h39-)
-* Tawania Reggler -- [Blog: INTERACTIVE](http://www.iamreggler.com/week-2-interactive/), [Smile- where are my eyes!](http://alpha.editor.p5js.org/TeeReggler/sketches/ByCenwJsb)
+* Tawania Reggler -- [Blog: INTERACTIVE](http://www.iamreggler.com/week-2-interactive/), [Smile- where are my eyes?!](http://alpha.editor.p5js.org/TeeReggler/sketches/ByCenwJsb)
 
 
 ## Week 1
