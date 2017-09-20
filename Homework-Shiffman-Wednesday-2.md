@@ -40,8 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * your question here: 
 
-- Is it ever possible to draw a canvas in a shape other than a rectangle?
-- How can I make a group of lines move together? 
+- Is it ever possible to draw a canvas in a shape other than a rectangle? 
 - How to make the circle change its color when someone click the mouse? Should I / Can I put the “function mousePress()” inside the “function draw()”?
 - How to define the digits for random(0, certain number)? and how to control how often it generate a random output? 
 - How to rotate single shape instead of affecting all the elements listed after it? 
@@ -52,7 +51,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Shawn Ma -- [Blog: He is moving](https://shawnmasite.wordpress.com/2017/09/18/he-is-moving/), [Try to control me](http://alpha.editor.p5js.org/ShawnMa/sketches/HyoQA6GqW)
 * Meicheng Jia -- [Blog: Under the Sea](https://meichengjiablog.wordpress.com/2017/09/18/icm-02/), [I Got MyEyes on You!](http://alpha.editor.p5js.org/mj1999/sketches/H1yRwS29b)
 * Dongphil Yoo -- [Blog: Color Spray Effect](http://www.dongphilyoo.com/blog/itp/icm/make-a-color-paint-spray-effect-with-p5-js/), [Rainbow Spray](http://alpha.editor.p5js.org/dongphilyoo/sketches/rJkib9RcZ)
-
 * Tong Wu --[Blog: A mouse-controlled clock](http://www.tongwu.io/2017/09/19/icm-week-2/), [A day of a duck](https://alpha.editor.p5js.org/tongwu_/sketches/HynWTDysb)
 * Sandy Hsieh --[Blog: Homage to Homage to the Square](http://www.sandyhsieh.com/blog/2017/09/20/paying-homage-to-homage-to-the-square/), [Square Alpha by Josef Albers](http://alpha.editor.p5js.org/yhh305/sketches/B10irrJib)
 * Ruilin Liu -- [Blog:ICM Documentation Week 2](https://ruilinliu.wordpress.com/2017/09/20/itp-icm-documentation-week-2/), [An owl and its bubble world](http://alpha.editor.p5js.org/Really/sketches/HJbHjN1sW)
