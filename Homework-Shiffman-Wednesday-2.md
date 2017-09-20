@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dongphil Yoo -- [Blog: Color Spray Effect](http://www.dongphilyoo.com/blog/itp/icm/make-a-color-paint-spray-effect-with-p5-js/), [Rainbow Spray](http://alpha.editor.p5js.org/dongphilyoo/sketches/rJkib9RcZ)
 * Anita Mbabazi -- [ICM week 2](https://wp.nyu.edu/anita17/2017/09/20/icm-week-2-2/), [flashing lights-press me](https://alpha.editor.p5js.org/Anita1nyu/sketches/H1C2R8JsZ)
 * Tong Wu --[Blog: A mouse-controlled clock](http://www.tongwu.io/2017/09/19/icm-week-2/), [A day of a duck](https://alpha.editor.p5js.org/tongwu_/sketches/HynWTDysb)
+* Sandy Hsieh --[Blog: Homage to Homage to the Square](http://www.sandyhsieh.com/blog/2017/09/20/paying-homage-to-homage-to-the-square/), [Square Alpha by Josef Albers](http://alpha.editor.p5js.org/yhh305/sketches/B10irrJib)
 
 
 
