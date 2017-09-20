@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 - Is it ever possible to draw a canvas in a shape other than a rectangle? 
 - How to make the circle change its color when someone click the mouse? Should I / Can I put the “function mousePress()” inside the “function draw()”?
-- How to define the digits for random(0, certain number)? and how to control how often it generate a random output? 
+- How to define the digits for random(0, certain number)? and how to control the frequency for a random output to be generated? 
 - How to rotate single shape instead of affecting all the elements listed after it? 
 
 ### Add Your Homework
