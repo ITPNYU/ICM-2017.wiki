@@ -57,6 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ), [Sketch1 - video](https://alpha.editor.p5js.org/ItayNiv/sketches/Bk9bUTpqb), [Sketch2 - interactivity](https://alpha.editor.p5js.org/ItayNiv/sketches/S1pWA3TcZ), [Sketch3 - evolving color](https://alpha.editor.p5js.org/ItayNiv/sketches/SkU1SPJoZ)
 * Huiyi Chen -- [Blog Post](https://chillchillchillblog.wordpress.com/2017/09/20/icm-week2/), [New Doraemon](https://alpha.editor.p5js.org/Huiyi/sketches/SyqIfqs5Z),[A Random Abstraction](http://alpha.editor.p5js.org/Huiyi/sketches/r1sFAggsb) -- Tough but fun.
 * Lu Wang -- [Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/20/When-you-clean-your-speaker), [Washing!](http://alpha.editor.p5js.org/techlu/sketches/r1E_7KksZ)
+* Alan Peng -- [Blog](https://medium.com/computational-media-by-boys-on-hudson/make-things-move-d6f59e1089c3), [Fuji Rocks](https://alpha.editor.p5js.org/boysonhudson/sketches/r1ACXpA5-)
 
 
 ## Week 1
