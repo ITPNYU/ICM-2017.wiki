@@ -53,7 +53,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Yang --  [my sketch](http://yangyang.blog/pages/DodgeEyeball/index.html), [Blog Post](http://yangyang.blog/2017/09/icm-assignment-week-2/)
 * Roland -- [my sketch](https://alpha.editor.p5js.org/full/rk4gvRR9W)
 * Ilana --
-* Ivy -- [My Sketch](https://alpha.editor.p5js.org/xmhany/sketches/BJLCXHysW)
+* Ivy -- [My Sketch](https://alpha.editor.p5js.org/xmhany/sketches/BJLCXHysW)[blog post](https://wp.nyu.edu/ivycookiemonster/2017/09/20/icm-week2-liked-home/)
 * Ella --
 * Anita -- 
 * Elizabeth --
