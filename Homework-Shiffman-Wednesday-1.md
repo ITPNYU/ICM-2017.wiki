@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to do a random function that can output only a few options?(Ayal)
 * In my sketch, I used the map() function for the change of day and night. But how to make the stars only appear at night and then faded at the daytime while I move the mouse?(Ivy)
 * How can I make the running text background run smoothly and without any space between each letter? Why some texts cover on the top of others now? I typed (copied+pasted) all those texts line by line, is there any easier way to finish that work? Why the speed of my flowing text background became super slow after I click my mouse?(Chelsea)
+* Is it possible to group several objects and move it while I drag my mouse? (Ella)
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
