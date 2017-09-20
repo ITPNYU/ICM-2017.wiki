@@ -48,7 +48,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Chelsea --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1_z0kysb)
 * Ayal --[my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Hy3U4I_qW), [Blog Post](http://www.ayalrosenberg.com/2017/09/20/class-2-assignment/)
 * Kellee -- [blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [sketch one](http://alpha.editor.p5js.org/kdmassey2/sketches/Sk8b2e55Z), [sketch two](http://alpha.editor.p5js.org/kdmassey2/sketches/SJa5GR65b)
-* Yang --
+* Yang --  [my sketch](http://yangyang.blog/pages/DodgeEyeball/index.html), [Blog Post](http://yangyang.blog/2017/09/icm-assignment-week-2/)
 * Roland -- [my sketch](https://alpha.editor.p5js.org/full/rk4gvRR9W)
 * Ilana --
 * Ivy -- 
