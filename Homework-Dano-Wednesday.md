@@ -57,7 +57,7 @@ Create a sketch that varies and is a little interesting (for instance):
 * Luna Olavarría Gallegos — https://wp.nyu.edu/luna/2017/09/19/boat/
 * Adekemi Sijuwade - http://alpha.editor.p5js.org/Kemlove/sketches/S15E0nA9Z
 * Blair Simmons -- [get laid: a chicken walks across the screen](http://alpha.editor.p5js.org/blairsimmons/sketches/ByJQ7Tpc-)
-* Dom Chang -- [Ellipticals Editor](http://alpha.editor.p5js.org/patchbae/sketches/HJ12nVxoZ), [Ellipticals](https://patchbae.github.io/Ellipticals/)
+* Dom Chang -- [Ellipticals Editor](http://alpha.editor.p5js.org/patchbae/sketches/r11z6HejZ), [Ellipticals](https://patchbae.github.io/Ellipticals/)
 * Sam Chasan -- [Blog - Learning Logic](http://www.samuelchasan.com/icm/2017/9/19/learning-logic), [Shapes Appear](http://alpha.editor.p5js.org/samchasan/sketches/ByCqL9a9-), [Gradient](http://alpha.editor.p5js.org/samchasan/sketches/Hy4FFTCcZ), [Rainbow with cloud](http://alpha.editor.p5js.org/samchasan/sketches/rJRvYKTq-), [Scroll over the box](http://alpha.editor.p5js.org/samchasan/sketches/BJ7gb9a9b), [Click the box](http://alpha.editor.p5js.org/samchasan/sketches/Sy8i1vaqW), [Responsive generative animation](http://alpha.editor.p5js.org/samchasan/sketches/SklFEEp5-) 
 * Jason Yung - http://itp.jasonyung.ca/2017/09/17/icm-week-2-dano/
 ***
