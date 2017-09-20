@@ -55,6 +55,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Itay Niv -- [Blog Post](https://wp.nyu.edu/itayniv/2017/09/20/p5-js-versions-on-halftone-camera/
 ), [Sketch1 - video](https://alpha.editor.p5js.org/ItayNiv/sketches/Bk9bUTpqb), [Sketch2 - interactivity](https://alpha.editor.p5js.org/ItayNiv/sketches/S1pWA3TcZ), [Sketch3 - evolving color](https://alpha.editor.p5js.org/ItayNiv/sketches/SkU1SPJoZ)
+* Lu Wang -- [Blog](), [Washing!](http://alpha.editor.p5js.org/techlu/sketches/r1E_7KksZ)
+
 
 ## Week 1
 * SET UP:
