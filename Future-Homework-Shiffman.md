@@ -46,3 +46,14 @@
 	* Yang, Anita
 	* Roland, Ella
 	* Ilana, Ivy
+
+### Afternoon
+Shawn, Erin
+Fanni, Sandy
+Lauren, Nicolas
+T, Vince
+Tong, Ruilin
+Meicheng, Mai
+YuHao, Phil
+David, Yinghua
+
