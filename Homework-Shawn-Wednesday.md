@@ -8,7 +8,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 # Week 3
 
 #### Assignment
-1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as specified below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
+1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs/groups as determined in class.  Try pair programming, 1 person at keyboard, the other keeping overall picture.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
    * Try making a rollover, button, or slider from scratch.  Compare your code to [the examples below](#examples). Later we'll look at how this compare to interface elements we'll get for free from the browser.
    * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), see: [10PRINT example](https://alpha.editor.p5js.org/projects/rkHKL962).
    * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
@@ -20,11 +20,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Getting Started with p5.js chapters 9-10
 
 #### Examples
-* from class:
-    * [mouseClicked vs mouseReleased](https://alpha.editor.p5js.org/projects/HJuAyPbp)
-    * [mousePressed vs mouseIsPressed](https://alpha.editor.p5js.org/projects/B1je7wbT)
-    * [loadImage](https://alpha.editor.p5js.org/projects/BJmGiw-a)
-    * [bouncing ball](https://alpha.editor.p5js.org/projects/BJ9nxubT)
 * Motion
     * [bouncing ball](https://alpha.editor.p5js.org/projects/BJKWv5Tn)
     * [10PRINT](https://alpha.editor.p5js.org/projects/rkHKL962)
