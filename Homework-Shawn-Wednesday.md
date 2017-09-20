@@ -39,6 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * your question here
+* Why mouseX and mouseY can no more get to 0 after moved? -- James
 
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [Something](http://alpha.editor.p5js.org/) -- any other comments
