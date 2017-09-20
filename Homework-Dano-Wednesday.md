@@ -46,10 +46,10 @@ Create a sketch that varies and is a little interesting (for instance):
 
 #### Questions 
 * What do computers call their fathers
-* Is there a way to unite simple shapes and their styles in a complex shape to then animate the whole thing?
+* Is there a way to unite simple shapes and their styles in a complex shape to animate the whole thing?
 
 ### Add Your Homework
-* Andrew Urodov – [Blog](TK), [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/ByLf0z0cZ)
+* Andrew Urodov – [Blog](), [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/ByLf0z0cZ)
 * Mengzhen Xiao – 
 * Luna Olavarría Gallegos — https://wp.nyu.edu/luna/2017/09/19/boat/
 * Adekemi Sijuwade - http://alpha.editor.p5js.org/Kemlove/sketches/S15E0nA9Z
