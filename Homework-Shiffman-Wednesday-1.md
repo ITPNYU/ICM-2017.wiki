@@ -49,7 +49,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Ayal --[my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Hy3U4I_qW), [Blog Post](http://www.ayalrosenberg.com/2017/09/20/class-2-assignment/)
 * Kellee -- [blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [sketch one](http://alpha.editor.p5js.org/kdmassey2/sketches/Sk8b2e55Z), [sketch two](http://alpha.editor.p5js.org/kdmassey2/sketches/SJa5GR65b)
 * Yang --
-* Roland --
+* Roland -- [my sketch](https://alpha.editor.p5js.org/full/rk4gvRR9W)
 * Ilana --
 * Ivy -- 
 * Ella --
