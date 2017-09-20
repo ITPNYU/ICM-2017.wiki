@@ -38,3 +38,11 @@
 #### Questions ([example questions](Example-Questions))
 
 #### Homework Links
+	* Chengtao, MH
+	* Ellen, Keerthana
+	* Chelsea, Kai-Che
+	* Ayal, Gabriel --
+	* Kellee, Elizabeth
+	* Yang, Anita
+	* Roland, Ella
+	* Ilana, Ivy
