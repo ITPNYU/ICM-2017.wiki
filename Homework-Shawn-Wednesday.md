@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Asha Veeraswamy -- [Blog Post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/09/20/icm-week-2-hour-of-flower-power/m), [Hour of Flower Power](http://alpha.editor.p5js.org/AshAvenue/sketches/B15AIlP5Z), -- Love HSB Color Mode!
 * Terrick Gutierrez -- [Blog Post] (), [Random Circles] (http://alpha.editor.p5js.org/Terrick03/sketches/rkKXdfvqZ)
 
-* Stephanie Paige -- [Blog Post], [Pacman in Motion](http://alpha.editor.p5js.org/stephaniepaige/sketches/HyyP611ob) -- This was tough but with help, I am appreciating the progress through the process. :)
+* Stephanie Paige -- [Blog Post] (https://wp.nyu.edu/skyfullof_sp/2017/09/19/pacmaninmotion/), [Pacman:inMotion](http://alpha.editor.p5js.org/stephaniepaige/sketches/HyyP611ob) -- This was tough but with help, I am appreciating the progress through the process. :)
 
 ## Week 1
 * SET UP:
