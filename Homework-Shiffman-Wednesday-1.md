@@ -62,6 +62,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Gabriel --
 * Kai-Che --
 * Keerthana -- [my blog](https://keerthanapareddy.com/category/computational-media/), [MySketch](https://alpha.editor.p5js.org/keerthanapareddy/sketches/BJYC8R1iZ)
+* MH --
 
 ## Week 1
 * SET UP:
