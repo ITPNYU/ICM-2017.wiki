@@ -60,7 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mai Arakida Izsak -- [mewp](http://alpha.editor.p5js.org/mai/sketches/rJLx0h39-)
 * Tawania Reggler -- [Blog: INTERACTIVE](http://www.iamreggler.com/week-2-interactive/), [Smile- where are my eyes?!](http://alpha.editor.p5js.org/TeeReggler/sketches/ByCenwJsb)
 * Yinghua Yang -- [FlipWord Demo](https://alpha.editor.p5js.org/yy909/sketches/SJkpFXxsW)
-* Nicolas Sanin -- [neon-dice] (https://alpha.editor.p5js.org/nicosanin/sketches/B1oWTVxjZ)
+* Nicolas Sanin -- [neon-dice](https://alpha.editor.p5js.org/nicosanin/sketches/B1oWTVxjZ)
 * Fanchi Rumex Fazakas -- [my blog](https://wordpress.com/post/rumexinaction.wordpress.com/247/), [my sketch](http://alpha.editor.p5js.org/rumexinaction/sketches/S1_TBEes-)
 
 ## Week 1
