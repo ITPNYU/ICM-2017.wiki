@@ -56,7 +56,8 @@ Create a sketch that varies and is a little interesting (for instance):
 * Adekemi Sijuwade - http://alpha.editor.p5js.org/Kemlove/sketches/S15E0nA9Z
 * Blair Simmons -- [get laid: a chicken walks across the screen](http://alpha.editor.p5js.org/full/ByJQ7Tpc-)
 * Dom Chang -- 
-* Sam Chasan -- [Learning Logic](http://www.samuelchasan.com/icm/2017/9/19/learning-logic), [gradient](http://alpha.editor.p5js.org/samchasan/sketches/Hy4FFTCcZ), [rainbow with cloud](http://alpha.editor.p5js.org/samchasan/sketches/rJRvYKTq-), [scroll over the box](http://alpha.editor.p5js.org/samchasan/sketches/BJ7gb9a9b), [click the box](http://alpha.editor.p5js.org/samchasan/sketches/Sy8i1vaqW), [responsive generative animation](http://alpha.editor.p5js.org/samchasan/sketches/SklFEEp5-) 
+* Sam Chasan -- [Blog - Learning Logic](http://www.samuelchasan.com/icm/2017/9/19/learning-logic), [Shapes Appear]
+(http://alpha.editor.p5js.org/samchasan/sketches/ByCqL9a9-), [Gradient](http://alpha.editor.p5js.org/samchasan/sketches/Hy4FFTCcZ), [Rainbow with cloud](http://alpha.editor.p5js.org/samchasan/sketches/rJRvYKTq-), [Scroll over the box](http://alpha.editor.p5js.org/samchasan/sketches/BJ7gb9a9b), [Click the box](http://alpha.editor.p5js.org/samchasan/sketches/Sy8i1vaqW), [Responsive generative animation](http://alpha.editor.p5js.org/samchasan/sketches/SklFEEp5-) 
 * Jason Yung -
 ***
    
