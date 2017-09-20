@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [Something](http://alpha.editor.p5js.org/) -- any other comments
 * Carrie Wang-- [Trippy Geometric Boat](http://carriesijiawang.com/trippy-geometric-boat/), [My p5 Sketch](http://alpha.editor.p5js.org/re7l/sketches/By9nzew9Z) -- Loops are great!
+*Rebecca Skurnik-- [Recondite Crayon](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/09/18/recondite-crayon/), [Recondite Crayon](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/r1-yJj3qW)--Can't wait to explore different projects with code!
 
 ## Week 1
 * SET UP:
