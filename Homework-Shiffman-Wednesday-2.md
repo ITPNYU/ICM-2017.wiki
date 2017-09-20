@@ -44,6 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 - How to make the circle change its color when someone click the mouse? Should I / Can I put the “function mousePress()” inside the “function draw()”?
 - How to define the digits for random(0, certain number)? and how to control the frequency for a random output to be generated? 
 - How to rotate single shape instead of affecting all the elements listed after it? 
+-How do you actually use Gist?! 
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -57,7 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Namsoo Kim(Vincent) -- [Blog:ICM Documentation Week 2](http://www.vinskim.com/category/fall-2017/i-c-m/), [An Interactive Artwork](http://alpha.editor.p5js.org/vinskim/sketches/SkCpSKkjb)
 * YuHao Ko -- [Blog:Drawing with Rotating Rectangles](http://www.yuhaoko.com/2017/09/20/drawing-with-rotating-rectangles/), [Drawing with Rotating Rectangles](http://alpha.editor.p5js.org/yuhaokosteven/sketches/BJJk4wa9-)
 * Mai Arakida Izsak -- [mewp](http://alpha.editor.p5js.org/mai/sketches/rJLx0h39-)
-
+* Tawania Reggler -- [blog post](url to blog), [http://www.iamreggler.com/week-2-interactive/](http://alpha.editor.p5js.org/TeeReggler/sketches/ByCenwJsb)
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
