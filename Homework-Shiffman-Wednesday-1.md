@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chengtao -- [blog post](http://www.chengtaoyi.com/computational-media/2017/9/17/week02), [my sketch1](http://alpha.editor.p5js.org/PeachYi/sketches/By5I3ms5b), [my sketch2](
 http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Ellen -- [blog post](https://ellennickles.com/itpblog/2017/9/18/week-2-animation-variables), [my sketch](http://alpha.editor.p5js.org/enickles/sketches/r1I6PDa5-)
-* Chelsea --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1_z0kysb)
+* Chelsea --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1_z0kysb), [Blog Post](https://itploveschelsea.wordpress.com/2017/09/20/week2-variables-yay/)
 * Ayal --[my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Hy3U4I_qW), [Blog Post](http://www.ayalrosenberg.com/2017/09/20/class-2-assignment/)
 * Kellee -- [blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [sketch one](http://alpha.editor.p5js.org/kdmassey2/sketches/Sk8b2e55Z), [sketch two](http://alpha.editor.p5js.org/kdmassey2/sketches/SJa5GR65b)
 * Yang --  [my sketch](http://yangyang.blog/pages/DodgeEyeball/index.html), [Blog Post](http://yangyang.blog/2017/09/icm-assignment-week-2/)
