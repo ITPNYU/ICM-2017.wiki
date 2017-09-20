@@ -47,10 +47,11 @@ Create a sketch that varies and is a little interesting (for instance):
 #### Questions 
 * What do computers call their fathers
 * Is there a way to unite simple shapes and their styles in a complex shape to animate the whole thing?
+* How can I make something like snowing with P5.js.(Maybe someone can help me to optimize my code for the homework.Thanks!)
 
 ### Add Your Homework
 * Andrew Urodov – [Blog](https://medium.com/@itpfall2017a/tv-is-dead-d6620ff10617), [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/ByLf0z0cZ)
-* Mengzhen Xiao – ["I want fish!"](http://alpha.editor.p5js.org/amyxiao/sketches/S1-5Mwyo-)
+* Mengzhen Xiao – [Blog](https://www.mengzhenxiao.com/single-post/2017/09/20/Varies)["I want fish!"](http://alpha.editor.p5js.org/amyxiao/sketches/S1-5Mwyo-)
 * Luna Olavarría Gallegos — https://wp.nyu.edu/luna/2017/09/19/boat/
 * Adekemi Sijuwade - http://alpha.editor.p5js.org/Kemlove/sketches/S15E0nA9Z
 * Blair Simmons -- 
