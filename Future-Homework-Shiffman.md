@@ -38,22 +38,22 @@
 #### Questions ([example questions](Example-Questions))
 
 #### Homework Links
-	* Chengtao, MH
-	* Ellen, Keerthana
-	* Chelsea, Kai-Che
-	* Ayal, Gabriel --
-	* Kellee, Elizabeth
-	* Yang, Anita
-	* Roland, Ella
-	* Ilana, Ivy
+* Chengtao, MH
+* Ellen, Keerthana
+* Chelsea, Kai-Che
+* Ayal, Gabriel --
+* Kellee, Elizabeth
+* Yang, Anita
+* Roland, Ella
+* Ilana, Ivy
 
 ### Afternoon
-Shawn, Erin
-Fanni, Sandy
-Lauren, Nicolas
-T, Vince
-Tong, Ruilin
-Meicheng, Mai
-YuHao, Phil
-David, Yinghua
+* Shawn, Erin
+* Fanni, Sandy
+* Lauren, Nicolas
+* T, Vince
+* Tong, Ruilin
+* Meicheng, Mai
+* YuHao, Phil
+* David, Yinghua
 
