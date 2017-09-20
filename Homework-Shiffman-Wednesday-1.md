@@ -39,14 +39,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Questions | [Examples](Example-Questions)
 * At the end of Video 3.4 on boolean variables you talk about changing the state of a program (example: on = !on). If there's time, can we clarify what is happening in the video example, please? (Ellen)
-
+* How to do a random function that can output only a few options?(Ayal)
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * Chengtao -- [blog post](http://www.chengtaoyi.com/computational-media/2017/9/17/week02), [my sketch1](http://alpha.editor.p5js.org/PeachYi/sketches/By5I3ms5b), [my sketch2](
 http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Ellen -- [blog post](https://ellennickles.com/itpblog/2017/9/18/week-2-animation-variables), [my sketch](http://alpha.editor.p5js.org/enickles/sketches/r1I6PDa5-)
 * Chelsea --[my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1_z0kysb)
-* Ayal --[my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Hy3U4I_qW)
+* Ayal --[my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Hy3U4I_qW), [Blog Post](http://www.ayalrosenberg.com/2017/09/20/class-2-assignment/)
 * Kellee -- [blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [sketch one](http://alpha.editor.p5js.org/kdmassey2/sketches/Sk8b2e55Z), [sketch two](http://alpha.editor.p5js.org/kdmassey2/sketches/SJa5GR65b)
 * Yang --
 * Roland --
@@ -54,7 +54,6 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Ivy -- 
 * Ella --
 * Anita -- 
-* Ayal --
 * Elizabeth --
 * Gabriel --
 * Kai-Che --
