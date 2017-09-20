@@ -61,7 +61,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Elizabeth --
 * Gabriel --
 * Kai-Che --
-* Keerthana --
+* Keerthana -- [my blog](https://keerthanapareddy.com/category/computational-media/), [MySketch](https://alpha.editor.p5js.org/keerthanapareddy/sketches/BJYC8R1iZ)
 
 ## Week 1
 * SET UP:
@@ -104,4 +104,4 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Kellee Massey-- [my blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [my sketch](http://alpha.editor.p5js.org/full/BJ9Hgv19b)
 * Gabriel Brasil-- [my blog posts](http://brasilvr.com.br/icm-assignment-02-yes-simulator-2017/), [my sketch](http://alpha.editor.p5js.org/Brasil.Gabriel/sketches/BJRU1SJjW)  
 * Kai-Che Hung-- [my blog posts](http://www.hungkaiche.com/2017/09/13/how-computation-applies-to-my-interests/),[my sketch](http://www.hungkaiche.com/2017/09/10/icm-0906/)
-* Keerthana Pareddy-- [my blog](https://keerthanapareddy.com/category/computational-media/), [my sketch](https://alpha.editor.p5js.org/keerthanapareddy/sketches/BJYC8R1iZ)
+* Keerthana Pareddy-- [my blog](https://keerthanapareddy.com/category/computational-media/), [my sketch](https://alpha.editor.p5js.org/keerthanapareddy/sketches/rk3v5hSq-)
