@@ -51,7 +51,7 @@ Create a sketch that varies and is a little interesting (for instance):
 * Andrew Urodov – 
 * Mengzhen Xiao – 
 * Luna Olavarría Gallegos — https://wp.nyu.edu/luna/2017/09/19/boat/
-* Adekemi Sijuwade - 
+* Adekemi Sijuwade - http://alpha.editor.p5js.org/Kemlove/sketches/S15E0nA9Z
 * Blair Simmons -- 
 * Dom Chang -- 
 * Sam Chasan -- 
