@@ -55,7 +55,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Roland -- [my sketch](https://alpha.editor.p5js.org/full/rk4gvRR9W), [blog post](http://ouiouioui.space/itp?category=ICM)
 * Ilana --
 * Ivy -- [My Sketch](https://alpha.editor.p5js.org/xmhany/sketches/BJLCXHysW), [blog post](https://wp.nyu.edu/ivycookiemonster/2017/09/20/icm-week2-liked-home/)
-* Ella --
+* Ella --[blog post](http://www.ellachung.tech/category/phy-comp/),[My Sketch](http://alpha.editor.p5js.org/ellacyt/sketches/rJm9yhyob)
 * Anita -- 
 * Elizabeth --
 * Gabriel --
