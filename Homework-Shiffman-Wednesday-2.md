@@ -61,6 +61,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tawania Reggler -- [Blog: INTERACTIVE](http://www.iamreggler.com/week-2-interactive/), [Smile- where are my eyes?!](http://alpha.editor.p5js.org/TeeReggler/sketches/ByCenwJsb)
 * Yinghua Yang -- [FlipWord Demo](https://alpha.editor.p5js.org/yy909/sketches/SJkpFXxsW)
 * Nicolas Sanin -- [neon-dice] (https://alpha.editor.p5js.org/nicosanin/sketches/B1oWTVxjZ)
+* Fanchi Rumex Fazakas -- [my blog](https://wordpress.com/post/rumexinaction.wordpress.com/247/), [my sketch](http://alpha.editor.p5js.org/rumexinaction/sketches/S1_TBEes-)
 
 ## Week 1
 * SET UP:
@@ -110,4 +111,3 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Namsoo Kim(Vincent) -- [my blog](http://www.vinskim.com/category/fall-2017/i-c-m/), [my sketch](https://alpha.editor.p5js.org/vinskim/sketches/BybeLoHcb)
 * Nicolas Sanin -- [my blog](http://www.nicosanin.co/blog/), [my sketch](http://alpha.editor.p5js.org/full/HJ-mpxU9b)
 * Sandy Hsieh -- [my blog](http://www.sandyhsieh.com/blog/category/icm/), [my sketch](http://alpha.editor.p5js.org/yhh305/sketches/H1Xb-zsqW)
-* Fanchi Rumex Fazakas -- [my blog](https://wordpress.com/post/rumexinaction.wordpress.com/247/), [my sketch](http://alpha.editor.p5js.org/rumexinaction/sketches/S1_TBEes-)
