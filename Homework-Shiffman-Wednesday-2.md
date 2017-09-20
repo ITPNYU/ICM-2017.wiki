@@ -42,6 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 - Is it ever possible to draw a canvas in a shape other than a rectangle?
 - How can I make a group of lines move together? 
+- How to make the circle change its color when someone click the mouse? Should I / Can I put the “function mousePress()” inside the “function draw()”?
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
