@@ -52,7 +52,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Ayal --[my sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/Hy3U4I_qW), [Blog Post](http://www.ayalrosenberg.com/2017/09/20/class-2-assignment/)
 * Kellee -- [blog posts](http://www.kellee.tech/category/introduction-to-computational-media/), [sketch one](http://alpha.editor.p5js.org/kdmassey2/sketches/Sk8b2e55Z), [sketch two](http://alpha.editor.p5js.org/kdmassey2/sketches/SJa5GR65b)
 * Yang --  [my sketch](http://yangyang.blog/pages/DodgeEyeball/index.html), [Blog Post](http://yangyang.blog/2017/09/icm-assignment-week-2/)
-* Roland -- [my sketch](https://alpha.editor.p5js.org/full/rk4gvRR9W)
+* Roland -- [my sketch](https://alpha.editor.p5js.org/full/rk4gvRR9W), [blog post](http://ouiouioui.space/itp?category=ICM)
 * Ilana --
 * Ivy -- [My Sketch](https://alpha.editor.p5js.org/xmhany/sketches/BJLCXHysW), [blog post](https://wp.nyu.edu/ivycookiemonster/2017/09/20/icm-week2-liked-home/)
 * Ella --
