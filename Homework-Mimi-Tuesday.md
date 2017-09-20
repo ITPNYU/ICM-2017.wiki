@@ -13,6 +13,7 @@
 4. RUN CODE
    - Examples from Class:
       - [Randomizer](http://alpha.editor.p5js.org/mimi/sketches/r1DzyTA9b)
+      - [Random Partner Generator](http://alpha.editor.p5js.org/mimi/sketches/SJVWsykjZ)
       - [Bouncing Ball](http://alpha.editor.p5js.org/mimi/sketches/Bk1laa0qb)
       - [3 Verticals with pmouseX](http://alpha.editor.p5js.org/mimi/sketches/rJSJDRC5Z)
       - [3 Verticals with hasLeft](http://alpha.editor.p5js.org/mimi/sketches/SJlGePuqZ)
