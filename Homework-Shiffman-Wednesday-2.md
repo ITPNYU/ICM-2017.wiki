@@ -54,6 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tong Wu --[Blog: A mouse-controlled clock](http://www.tongwu.io/2017/09/19/icm-week-2/), [A day of a duck](https://alpha.editor.p5js.org/tongwu_/sketches/HynWTDysb)
 * Sandy Hsieh --[Blog: Homage to Homage to the Square](http://www.sandyhsieh.com/blog/2017/09/20/paying-homage-to-homage-to-the-square/), [Square Alpha by Josef Albers](http://alpha.editor.p5js.org/yhh305/sketches/B10irrJib)
 * Ruilin Liu -- [Blog:ICM Documentation Week 2](https://ruilinliu.wordpress.com/2017/09/20/itp-icm-documentation-week-2/), [An owl and its bubble world](http://alpha.editor.p5js.org/Really/sketches/HJbHjN1sW)
+* Namsoo Kim(Vincent) -- [Blog:ICM Documentation Week 2](http://www.vinskim.com/category/fall-2017/i-c-m/), [An Interactive Artwork](http://alpha.editor.p5js.org/vinskim/sketches/SkCpSKkjb)
 
 
 
