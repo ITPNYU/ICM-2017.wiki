@@ -52,6 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Terrick Gutierrez -- [Blog Post] (), [Random Circles] (http://alpha.editor.p5js.org/Terrick03/sketches/rkKXdfvqZ)
 * Stephanie Paige -- [Blog Post](https://wp.nyu.edu/skyfullof_sp/2017/09/19/pacmaninmotion/), [Pacman:inMotion](http://alpha.editor.p5js.org/stephaniepaige/sketches/HyyP611ob) -- This was tough but with help, I made it happen! Appreciating the progress through the process. :)
 * Heng Tang -- [Blog Post](), [Goal! Goal! Goal!](http://alpha.editor.p5js.org/Normandanny/sketches/H12BvlA9Z), -- Will add blog link soon!
+* Arnav Wagh -- [some new sketches](https://arnavwaghblog.wordpress.com/2017/09/20/class-2_some-more-sketches/)
 
 * Itay Niv -- [Blog Post](https://wp.nyu.edu/itayniv/2017/09/20/p5-js-versions-on-halftone-camera/
 ), [Sketch1 - video](https://alpha.editor.p5js.org/ItayNiv/sketches/Bk9bUTpqb), [Sketch2 - interactivity](https://alpha.editor.p5js.org/ItayNiv/sketches/S1pWA3TcZ), [Sketch3 - evolving color](https://alpha.editor.p5js.org/ItayNiv/sketches/SkU1SPJoZ)
