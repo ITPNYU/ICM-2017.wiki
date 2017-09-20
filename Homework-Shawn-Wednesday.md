@@ -40,6 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * your question here
 * Why mouseX and mouseY can no more get to 0 after moved? -- James
+* Can the frameRate function be used more than once in one draw function? If so, how? -- Steph
 
 ### Add Your Homework
 * Shawn Van Every -- [blog post](url to blog), [Something](http://alpha.editor.p5js.org/) -- any other comments
@@ -49,6 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * James Huang -- [Blog Post](http://www.jhjameshuang.com/blog/icm/transformers/), [Transformer](http://alpha.editor.p5js.org/pondjames007/sketches/H1079xw5-), [Transformer Part2](http://alpha.editor.p5js.org/pondjames007/sketches/ByLjqgD5W) -- mouseX & mouseY are so convenient!
 * Asha Veeraswamy -- [Blog Post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/09/20/icm-week-2-hour-of-flower-power/m), [Hour of Flower Power](http://alpha.editor.p5js.org/AshAvenue/sketches/B15AIlP5Z), -- Love HSB Color Mode!
 * Terrick Gutierrez -- [Blog Post] (), [Random Circles] (http://alpha.editor.p5js.org/Terrick03/sketches/rkKXdfvqZ)
+*Stephanie Paige -- [Blog Post], [Pacman in Motion](http://alpha.editor.p5js.org/stephaniepaige/sketches/HyyP611ob) -- This was tough but with help, I am appreciating the progress through the process. :)
 
 ## Week 1
 * SET UP:
