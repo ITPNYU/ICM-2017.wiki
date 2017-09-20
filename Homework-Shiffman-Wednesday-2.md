@@ -43,6 +43,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 - Is it ever possible to draw a canvas in a shape other than a rectangle?
 - How can I make a group of lines move together? 
 - How to make the circle change its color when someone click the mouse? Should I / Can I put the “function mousePress()” inside the “function draw()”?
+- How to define the digits for random(0, certain number)? and how to control how often it generate a random output? 
+- How to rotate single shape instead of affecting all the elements listed after it? 
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
