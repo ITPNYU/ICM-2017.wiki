@@ -59,7 +59,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * YuHao Ko -- [Blog:Drawing with Rotating Rectangles](http://www.yuhaoko.com/2017/09/20/drawing-with-rotating-rectangles/), [Drawing with Rotating Rectangles](http://alpha.editor.p5js.org/yuhaokosteven/sketches/BJJk4wa9-)
 * Mai Arakida Izsak -- [mewp](http://alpha.editor.p5js.org/mai/sketches/rJLx0h39-)
 * Tawania Reggler -- [Blog: INTERACTIVE](http://www.iamreggler.com/week-2-interactive/), [Smile- where are my eyes?!](http://alpha.editor.p5js.org/TeeReggler/sketches/ByCenwJsb)
-
+* Yinghua Yang -- [FlipWord Demo](https://alpha.editor.p5js.org/yy909/sketches/SJkpFXxsW)
 
 ## Week 1
 * SET UP:
