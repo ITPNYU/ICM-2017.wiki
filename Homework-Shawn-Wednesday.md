@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 *Rebecca Skurnik-- [Recondite Crayon](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/09/18/recondite-crayon/), [Recondite Crayon](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/r1-yJj3qW)--Can't wait to explore different projects with code!
 * Jenna Xu —— [Blog Post](http://www.xujenna.com/itp_blog/), [New Diamond](http://alpha.editor.p5js.org/xujenna/sketches/S1xEbBJsZ)
-
+* James Huang -- [Blog Post](http://www.jhjameshuang.com/blog/icm/transformers/), [Transformer](http://alpha.editor.p5js.org/pondjames007/sketches/H1079xw5-), [Transformer Part2](http://alpha.editor.p5js.org/pondjames007/sketches/ByLjqgD5W) -- mouseX & mouseY are so convenient!
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
