@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * your question here: 
 
 - Is it ever possible to draw a canvas in a shape other than a rectangle?
+- How can I make a group of lines move together? 
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
@@ -81,7 +82,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * How to add more than one color and control the ratio of different colors within one shape? 
 * How to and pattern on shapes?
 * Can I use the OpenCV in p5.js?
-* How can I make a group of lines move together? 
+
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
 * your name -- [my blog](http://shiffman.net), [my sketch](http/asfasdfasdfasdf)
