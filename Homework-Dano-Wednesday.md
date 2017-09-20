@@ -54,7 +54,7 @@ Create a sketch that varies and is a little interesting (for instance):
 * Mengzhen Xiao – [Blog](https://www.mengzhenxiao.com/single-post/2017/09/20/Varies), ["I want fish!"](http://alpha.editor.p5js.org/amyxiao/sketches/S1-5Mwyo-)
 * Luna Olavarría Gallegos — https://wp.nyu.edu/luna/2017/09/19/boat/
 * Adekemi Sijuwade - http://alpha.editor.p5js.org/Kemlove/sketches/S15E0nA9Z
-* Blair Simmons -- 
+* Blair Simmons -- [get laid: a chicken walks across the screen] http://alpha.editor.p5js.org/full/ByJQ7Tpc-
 * Dom Chang -- 
 * Sam Chasan -- 
 * Jason Yung -
