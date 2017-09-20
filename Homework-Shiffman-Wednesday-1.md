@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Questions | [Examples](Example-Questions)
 * At the end of Video 3.4 on boolean variables you talk about changing the state of a program (example: on = !on). If there's time, can we clarify what is happening in the video example, please? (Ellen)
 * How to do a random function that can output only a few options?(Ayal)
-* In my sketch, I used the map() function for the change of day and night. But how to make the stars only appear at night and then faded at the daytime while I move the mouse?
+* In my sketch, I used the map() function for the change of day and night. But how to make the stars only appear at night and then faded at the daytime while I move the mouse?(Ivy)
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
