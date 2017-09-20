@@ -60,7 +60,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Anita -- 
 * Elizabeth --
 * Gabriel --
-* Kai-Che --
+* Kai-Che -- [my sketch](https://alpha.editor.p5js.org/kaichehung/sketches/H15aRLJsW),[my blog]not yet done :P
 * Keerthana -- [my blog](https://keerthanapareddy.com/category/computational-media/), [MySketch](https://alpha.editor.p5js.org/keerthanapareddy/sketches/BJYC8R1iZ)
 * MH --
 
