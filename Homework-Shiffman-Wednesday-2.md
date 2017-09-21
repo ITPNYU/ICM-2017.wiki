@@ -41,6 +41,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
 * [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
+#### Questions ([example questions](Example-Questions))
+ * question, name (if you don't mind!)
+
 #### Homework Pairs and Links
 * Shawn, Erin
 * Fanni, Sandy
