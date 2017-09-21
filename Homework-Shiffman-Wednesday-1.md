@@ -41,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
  * question, name (if you don't mind!)
+
 #### Homework Pairs and Links
 * Chengtao, MH
 * Ellen, Keerthana
