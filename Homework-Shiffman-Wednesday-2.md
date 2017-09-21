@@ -20,10 +20,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Examples
 * from class:
-    * [mouseClicked vs mouseReleased](https://alpha.editor.p5js.org/projects/HJuAyPbp)
-    * [mousePressed vs mouseIsPressed](https://alpha.editor.p5js.org/projects/B1je7wbT)
-    * [loadImage](https://alpha.editor.p5js.org/projects/BJmGiw-a)
-    * [bouncing ball](https://alpha.editor.p5js.org/projects/BJ9nxubT)
+    * [Gravity bouncing ball](http://alpha.editor.p5js.org/icm/sketches/H13SkwxoZ)
+    * [10PRINT](http://alpha.editor.p5js.org/icm/sketches/SkLf38gjZ)
+    * [Dice roll](http://alpha.editor.p5js.org/icm/sketches/B1Htk8xsb) -- try to make this roll only when you press the mouse and add 6 possibilities!
+    * [http://alpha.editor.p5js.org/icm/sketches/BJO3KSxsZ](Mouse interaction)
 * Motion
     * [bouncing ball](https://alpha.editor.p5js.org/projects/BJKWv5Tn)
     * [10PRINT](https://alpha.editor.p5js.org/projects/rkHKL962)
