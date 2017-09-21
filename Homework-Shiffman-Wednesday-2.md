@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Shawn, Erin
 * Fanni, Sandy
 * Lauren, Nicolas
-* T, Vince
+* Tee, Vince
 * Tong, Ruilin
 * Meicheng, Mai
 * YuHao, Phil
