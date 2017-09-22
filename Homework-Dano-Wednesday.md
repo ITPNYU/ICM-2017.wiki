@@ -18,6 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * [Timer](http://alpha.editor.p5js.org/dano/sketches/rkMzjLejW)
     * [Sine "Wave"](http://alpha.editor.p5js.org/dano/sketches/ByFrWIlib)
     * [Angles and Snow](http://alpha.editor.p5js.org/dano/sketches/r1BlyIliZ)
+    * [Use Translate to Move Drawing Around As A Whole](http://alpha.editor.p5js.org/dano/sketches/ryb5zsfoZ)
 
 
 1. DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
