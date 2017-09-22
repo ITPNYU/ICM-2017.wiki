@@ -23,8 +23,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 1. DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
    * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
-   * Create an algorithmic design with simple parameters.  (One example is [10PRINT](htt://10print.org/), [example code](https://gist.github.com/shiffman/e683b93f5600dbb7495f)). 
-   * Tie the above two together and have an interface element control the visual design or behavior of other elements in your sketch.
+   * Try to use the scale of a for loop to make many of something.
+   * Or you could use the scale of a for loop to check on many things.
 
 2. READ / WATCH
    * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
