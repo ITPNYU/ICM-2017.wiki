@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
    * Try making a rollover, button, or slider from scratch.  Compare your code to the [examples on github](https://github.com/ITPNYU/ICM-2015/tree/master/03_interaction/GUI).  Later we'll look at how this compare to interface elements we'll get for free from the browser.
    * Try to use the scale of a for loop to make many of something.
-   * Or you could use the scale of a for loop to check on many things.
+   * Or you could use the scale of a for loop to check on many things ([Like Pixels Perhaps](https://github.com/ITPNYU/ICM-2015/tree/master/09_video_sound/03_video))
 
 2. READ / WATCH
    * [Videos 5.1-5.4](https://vimeo.com/channels/learningp5js/139587733) in the learning p5.js series.
