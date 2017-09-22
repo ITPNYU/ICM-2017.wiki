@@ -17,7 +17,7 @@ A big part of learning at ITP is learning from each other. So share your work an
          * Added Challenge 2) Make multiple rows of dots.
     * [Timer](http://alpha.editor.p5js.org/dano/sketches/rkMzjLejW)
     * [Sine "Wave"](http://alpha.editor.p5js.org/dano/sketches/ByFrWIlib)
-    * 
+    * [Angles and Snow](http://alpha.editor.p5js.org/dano/sketches/r1BlyIliZ)
 
 
 1. DO: In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs as below.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
