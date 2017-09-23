@@ -32,14 +32,6 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Getting Started with p5.js chapters 9-10
 
 3. RUN CODE
-   - Examples from Class:
-      - [Randomizer](http://alpha.editor.p5js.org/mimi/sketches/r1DzyTA9b)
-      - [Random Partner Generator](http://alpha.editor.p5js.org/mimi/sketches/SJVWsykjZ)
-      - [Bouncing Ball](http://alpha.editor.p5js.org/mimi/sketches/Bk1laa0qb)
-      - [3 Verticals with pmouseX](http://alpha.editor.p5js.org/mimi/sketches/rJSJDRC5Z)
-      - [3 Verticals with hasLeft](http://alpha.editor.p5js.org/mimi/sketches/SJlGePuqZ)
-      - [Loop Counter](http://alpha.editor.p5js.org/mimi/sketches/HkizKLdq-)
-      - [10 columns](http://alpha.editor.p5js.org/mimi/sketches/BJG29y1sb)
    - [Examples for Videos 5.1-5.4](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5 Examples Chapters 9-10](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
