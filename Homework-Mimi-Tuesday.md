@@ -24,7 +24,7 @@
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here.
+   * Why can't we just use Adobe Dreamweaver to do what we do in p5? Isn't there any easier way to do all of this?!
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
