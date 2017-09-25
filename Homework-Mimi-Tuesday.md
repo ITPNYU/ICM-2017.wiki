@@ -34,7 +34,7 @@
    * Jesse Simpson -- [Sketch trade - blog](https://jessesimpson.tumblr.com/post/165735743759/buttons-conditionals-and-collaboration), [Partner edit](http://alpha.editor.p5js.org/jps723/sketches/ByLg2o8iW)
    * Yifan Liu -- [ICM Week 3](https://wp.nyu.edu/yifan_liu/2017/09/25/icm-week-3/), [Push Button](http://alpha.editor.p5js.org/YifanLiu/sketches/rkZdyMLoZ)
    * Kimberly Lin -- [ICM Week 3](http://www.madbunnykim.com/2017/09/25/icm-week-3/#more-186), [Rainbow Polka Dots](http://alpha.editor.p5js.org/madbunnykim/sketches/SJW22eDiW)
-   * Beverly Chou -- [ICM Week 3](https://beverlychou.com/itp/2017/09/25/icm-week-3-part-1/), [Color Slider](https://alpha.editor.p5js.org/bevchou/sketches/HyH3haBsb), [Chenchao's sketch with color](http://alpha.editor.p5js.org/bevchou/sketches/SyyHz-PoW)
+   * Beverly Chou -- [ICM Week 3](https://beverlychou.com/itp/2017/09/25/icm-week-3-part-1/), [Color Slider](https://alpha.editor.p5js.org/bevchou/sketches/HyH3haBsb), [Chengchao's sketch with color](http://alpha.editor.p5js.org/bevchou/sketches/SyyHz-PoW)
 
 
 
