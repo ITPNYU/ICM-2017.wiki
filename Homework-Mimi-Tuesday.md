@@ -29,6 +29,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Kathy Wu – [sketch trade pt. 1](https://kaaaaathy.wordpress.com/2017/09/24/icm-week-3-part-one-lewitt-maker/), [sketch trade pt. 2](https://kaaaaathy.wordpress.com/2017/09/24/azaleas-drawing-adding-night-mode/), [azalea's sketch with NIGHT MODE](http://alpha.editor.p5js.org/kathymakes/sketches/SJQg5vSiW)
+   * Marco Wylie -- [ICM - Week 3](http://www.chattinoutloud.com/2017/09/24/icm-week-3/), [Week 3 HW](http://alpha.editor.p5js.org/marcowylie/sketches/S1qKkurjW), [Week3 HW1-Eva & Marco](http://alpha.editor.p5js.org/marcowylie/sketches/HkNZ728oZ)
 
 
 ## Week 2
