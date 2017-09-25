@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
 * Shawn Van Every -- [blog post](url to blog), [Rainbow Fish - Array in Array](http://alpha.editor.p5js.org/shawn/sketches/SJ_wbVeoZ), [!Full Waste Button - Bouncing ball with button](http://alpha.editor.p5js.org/shawn/sketches/Skae57xob) -- any other comments
 
-* Asha Veeraswamy & Carrie Wang -- [Carrie's Blog Post](http://carriesijiawang.com/fake-mondrian/), [Fake Mondrian](http://alpha.editor.p5js.org/re7l/sketches/HJH8a2zi-)-- Arrays are magical!
+* Asha Veeraswamy & Carrie Wang -- [Carrie's Blog Post](http://carriesijiawang.com/fake-mondrian/), [Asha's Blog Post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/09/25/icm-week-3-fake-mondrian/), [Fake Mondrian](http://alpha.editor.p5js.org/re7l/sketches/HJH8a2zi-)-- Arrays are magical!
 
 
 ## Week 2
