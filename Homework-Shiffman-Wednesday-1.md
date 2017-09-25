@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
  * question, name (if you don't mind!)
-1. Can I give certain rect a name and control its value? - Kai
+1. Can I give rects a name and control them not by parameter and declaration of variable? (or should I just writee in the HTML doc?) - Kai
 #### Homework Pairs and Links
 * Chengtao, MH
 * Ellen, Keerthana
