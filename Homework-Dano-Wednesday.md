@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew Urodov – 
 * Mengzhen Xiao – 
 * Luna Olavarría Gallegos — 
-* Adekemi Sijuwade --
+* Adekemi Sijuwade -- [http://alpha.editor.p5js.org/Kemlove/sketches/BkGNwswiZ]
 * Blair Simmons -- 
 * Dom Chang -- 
 * Sam Chasan -- 
