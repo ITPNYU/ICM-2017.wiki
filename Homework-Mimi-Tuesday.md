@@ -42,6 +42,8 @@
    * Joohyun Park -- [ICM week3](http://www.parkjoohyun.com/2017/09/23/week-3-group-assignment-using-button-and-algorithmic-function/), [Matrix](http://alpha.editor.p5js.org/JoohyunPark/sketches/r1tUeXGib), [Beverly's sketch on color slider](http://alpha.editor.p5js.org/JoohyunPark/sketches/HJX0hzDib)
 * Azalea Vaseghi -- [Make it Raaaaaaiiiiin](http://alpha.editor.p5js.org/avaseghi/sketches/B1JxNjEoW)
 * Yeonhee Lee -- [ICM Week 3](http://www.yeonheelee.com/icm-week3/), [Fractal](http://alpha.editor.p5js.org/yeony102/sketches/BJLZLVMoZ), [Jesse's Sketch](http://alpha.editor.p5js.org/yeony102/sketches/BkCsWLPsb)
+ * Chengchao Zhu -- [ICM Week 3-1](http://www.chengchao.tech/2017/09/26/icm-week3/), [ICM Week 3-2](http://www.chengchao.tech/2017/09/26/icm-week3-2/), [Slider](http://alpha.editor.p5js.org/ChaoChris/sketches/BJcUZG8sb), [Joohyun's sketch](http://alpha.editor.p5js.org/ChaoChris/sketches/SkI-j_PiW)
+
 
 ## Week 2
 
