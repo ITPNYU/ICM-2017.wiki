@@ -39,6 +39,8 @@
    * Effy Fan -- [ICM week 3](https://effyfan.wordpress.com/2017/09/26/icm-week-3/), [Deciduous Leaves](https://alpha.editor.p5js.org/effyfan/sketches/HkIA1vHs-)
    * Hye Ryeong Shin -- [ICM week 3: Slider](https://hrs284.tumblr.com/post/165743190851/icm-week-3-slider), [ICM week 3: Partner Swap](https://hrs284.tumblr.com/post/165743749876/icm-week-3-partner-swap), [Hexagon Slider](http://alpha.editor.p5js.org/hyershin/sketches/SykyBfvo-)
    * Haiyi Huang -- [repetition and interaction](http://www.haiyihuangblog.com/2017/09/23/repetition-and-interaction/),[Partner Swap with Kim](http://alpha.editor.p5js.org/haiyiii/sketches/HJXVHAUob)
+   * Joohyun Park -- [ICM week3](http://www.parkjoohyun.com/2017/09/23/week-3-group-assignment-using-button-and-algorithmic-function/), [Matrix](http://alpha.editor.p5js.org/JoohyunPark/sketches/r1tUeXGib), [Beverly's sketch on color slider](http://alpha.editor.p5js.org/JoohyunPark/sketches/HJX0hzDib)
+
 
 ## Week 2
 
