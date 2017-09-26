@@ -41,7 +41,7 @@
    * Haiyi Huang -- [repetition and interaction](http://www.haiyihuangblog.com/2017/09/23/repetition-and-interaction/),[Partner Swap with Kim](http://alpha.editor.p5js.org/haiyiii/sketches/HJXVHAUob)
    * Joohyun Park -- [ICM week3](http://www.parkjoohyun.com/2017/09/23/week-3-group-assignment-using-button-and-algorithmic-function/), [Matrix](http://alpha.editor.p5js.org/JoohyunPark/sketches/r1tUeXGib), [Beverly's sketch on color slider](http://alpha.editor.p5js.org/JoohyunPark/sketches/HJX0hzDib)
 * Azalea Vaseghi -- [Make it Raaaaaaiiiiin](http://alpha.editor.p5js.org/avaseghi/sketches/B1JxNjEoW)
-
+* Yeonhee Lee -- [ICM Week 3](http://www.yeonheelee.com/icm-week3/), [Fractal](http://alpha.editor.p5js.org/yeony102/sketches/BJLZLVMoZ), [Jesse's Sketch](http://alpha.editor.p5js.org/yeony102/sketches/BkCsWLPsb)
 
 ## Week 2
 
