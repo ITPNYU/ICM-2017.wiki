@@ -43,7 +43,7 @@
 * Azalea Vaseghi -- [Make it Raaaaaaiiiiin](http://alpha.editor.p5js.org/avaseghi/sketches/B1JxNjEoW)
 * Yeonhee Lee -- [ICM Week 3](http://www.yeonheelee.com/icm-week3/), [Fractal](http://alpha.editor.p5js.org/yeony102/sketches/BJLZLVMoZ), [Jesse's Sketch](http://alpha.editor.p5js.org/yeony102/sketches/BkCsWLPsb)
  * Chengchao Zhu -- [ICM Week 3-1](http://www.chengchao.tech/2017/09/26/icm-week3/), [ICM Week 3-2](http://www.chengchao.tech/2017/09/26/icm-week3-2/), [Slider](http://alpha.editor.p5js.org/ChaoChris/sketches/BJcUZG8sb), [Joohyun's sketch](http://alpha.editor.p5js.org/ChaoChris/sketches/SkI-j_PiW)
-
+ * Eva Chen -- [ICM Week 3](https://wp.nyu.edu/evachen/2017/09/26/icm-assignment3-partnerbutton/), [ICM Week 3-button](http://alpha.editor.p5js.org/EvaYipeng/sketches/B1J0TUvjW), [Marco's Sketch](http://alpha.editor.p5js.org/EvaYipeng/sketches/Byw80JLob)
 
 ## Week 2
 
