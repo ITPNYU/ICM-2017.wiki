@@ -36,6 +36,7 @@
    * Yifan Liu -- [ICM Week 3](https://wp.nyu.edu/yifan_liu/2017/09/25/icm-week-3/), [Play Button](http://alpha.editor.p5js.org/YifanLiu/sketches/rkZdyMLoZ)
    * Kimberly Lin -- [ICM Week 3](http://www.madbunnykim.com/2017/09/25/icm-week-3/#more-186), [Rainbow Polka Dots](http://alpha.editor.p5js.org/madbunnykim/sketches/SJW22eDiW)
    * Beverly Chou -- [ICM Week 3 - Pt. 1](https://beverlychou.com/itp/2017/09/25/icm-week-3-part-1/), [ICM Week 3 - Pt. 2](https://beverlychou.com/itp/2017/09/25/icm-week-3-part-2/), [Color Slider](https://alpha.editor.p5js.org/bevchou/sketches/HyH3haBsb), [Chengchao's sketch with color](http://alpha.editor.p5js.org/bevchou/sketches/SyyHz-PoW)
+   * Effy Fan -- [ICM week 3](https://effyfan.wordpress.com/2017/09/26/icm-week-3/), [Deciduous Leaves](https://alpha.editor.p5js.org/effyfan/sketches/HkIA1vHs-)
 
 
 
