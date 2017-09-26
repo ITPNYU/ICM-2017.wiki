@@ -45,7 +45,7 @@
  * Chengchao Zhu -- [ICM Week 3-1](http://www.chengchao.tech/2017/09/26/icm-week3/), [ICM Week 3-2](http://www.chengchao.tech/2017/09/26/icm-week3-2/), [Slider](http://alpha.editor.p5js.org/ChaoChris/sketches/BJcUZG8sb), [Joohyun's sketch](http://alpha.editor.p5js.org/ChaoChris/sketches/SkI-j_PiW)
  * Eva Chen -- [ICM Week 3](https://wp.nyu.edu/evachen/2017/09/26/icm-assignment3-partnerbutton/), [ICM Week 3-button](http://alpha.editor.p5js.org/EvaYipeng/sketches/B1J0TUvjW), [Marco's Sketch](http://alpha.editor.p5js.org/EvaYipeng/sketches/Byw80JLob)
 * Stephanie Hagemeister -- [ICM Week 3 - My sketch](http://alpha.editor.p5js.org/stephanierenee/sketches/BkNW2Gvo-), [Simon's sketch]
-* Simon Jensen -- [ICM Week 3](http://www.simonmarqvard.com/2017/09/26/icm-week-3-swapping-sketches/),[flower](http://www.simonmarqvard.com/2017/09/26/icm-week-3-swapping-sketches/),[Slider] (http://alpha.editor.p5js.org/Simonmarqvard/sketches/rJ7vz4Pjb)
+* Simon Jensen -- [ICM Week 3](http://www.simonmarqvard.com/2017/09/26/icm-week-3-swapping-sketches/),[flower](https://alpha.editor.p5js.org/Simonmarqvard/sketches/BkLTb1OsW),[Slider](http://alpha.editor.p5js.org/Simonmarqvard/sketches/rJ7vz4Pjb)
 
 
 
