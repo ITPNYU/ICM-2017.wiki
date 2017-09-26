@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Pairs and Links
 * Chengtao, MH
-* Ellen, Keerthana
+* Ellen, Keerthana [our sketch](http://alpha.editor.p5js.org/enickles/sketches/HyQr7WdjZ), [Ellen blog post](https://ellennickles.com/itpblog/2017/9/24/week-3-interaction-if-statements-repeat-loops)
 * Chelsea, Kai-Che
 * Ayal, Gabriel
 * Kellee, Elizabeth
