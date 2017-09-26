@@ -38,7 +38,7 @@
    * Beverly Chou -- [ICM Week 3 - Pt. 1](https://beverlychou.com/itp/2017/09/25/icm-week-3-part-1/), [ICM Week 3 - Pt. 2](https://beverlychou.com/itp/2017/09/25/icm-week-3-part-2/), [Color Slider](https://alpha.editor.p5js.org/bevchou/sketches/HyH3haBsb), [Chengchao's sketch with color](http://alpha.editor.p5js.org/bevchou/sketches/SyyHz-PoW)
    * Effy Fan -- [ICM week 3](https://effyfan.wordpress.com/2017/09/26/icm-week-3/), [Deciduous Leaves](https://alpha.editor.p5js.org/effyfan/sketches/HkIA1vHs-)
    * Hye Ryeong Shin -- [ICM week 3: Slider](https://hrs284.tumblr.com/post/165743190851/icm-week-3-slider), [ICM week 3: Partner Swap](https://hrs284.tumblr.com/post/165743749876/icm-week-3-partner-swap), [Hexagon Slider](http://alpha.editor.p5js.org/hyershin/sketches/SykyBfvo-)
-   * Haiyi Huang--[repetition and interaction] (http://www.haiyihuangblog.com/2017/09/23/repetition-and-interaction/),[Partner Swap with Kim](http://alpha.editor.p5js.org/haiyiii/sketches/HJXVHAUob)
+   * Haiyi Huang -- [repetition and interaction](http://www.haiyihuangblog.com/2017/09/23/repetition-and-interaction/),[Partner Swap with Kim](http://alpha.editor.p5js.org/haiyiii/sketches/HJXVHAUob)
 
 ## Week 2
 
