@@ -111,6 +111,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yinghua Yang -- [FlipWord Demo](https://alpha.editor.p5js.org/yy909/sketches/SJkpFXxsW)
 * Nicolas Sanin -- [neon-dice](https://alpha.editor.p5js.org/nicosanin/sketches/B1oWTVxjZ)
 * Fanchi Rumex Fazakas -- [my blog](https://wordpress.com/post/rumexinaction.wordpress.com/247/), [my sketch](http://alpha.editor.p5js.org/rumexinaction/sketches/S1_TBEes-)
+* Erin Cooney -- [void bubble] (https://voidbubble.com/2017/09/20/icm-2-painstaking-cemetary/), [painstaking ceremony] (http://alpha.editor.p5js.org/Nire/sketches/SJ6l7EliZ)
 
 ## Week 1
 * SET UP:
