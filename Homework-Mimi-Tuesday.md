@@ -30,7 +30,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Kathy Wu – [blog pt. 1](https://kaaaaathy.wordpress.com/2017/09/24/icm-week-3-part-one-lewitt-maker/), [my sketch], (http://alpha.editor.p5js.org/kathymakes/sketches/H1N0NQQob), [blog pt. 2](https://kaaaaathy.wordpress.com/2017/09/24/azaleas-drawing-adding-night-mode/), [azalea's sketch](http://alpha.editor.p5js.org/kathymakes/sketches/SJQg5vSiW)
+   * Kathy Wu – [blog pt. 1](https://kaaaaathy.wordpress.com/2017/09/24/icm-week-3-part-one-lewitt-maker/), [my sketch] (http://alpha.editor.p5js.org/kathymakes/sketches/H1N0NQQob), [blog pt. 2](https://kaaaaathy.wordpress.com/2017/09/24/azaleas-drawing-adding-night-mode/), [azalea's sketch](http://alpha.editor.p5js.org/kathymakes/sketches/SJQg5vSiW)
    * Marco Wylie -- [ICM - Week 3](http://www.chattinoutloud.com/2017/09/24/icm-week-3/), [Week 3 HW](http://alpha.editor.p5js.org/marcowylie/sketches/S1qKkurjW), [Week3 HW1-Eva & Marco](http://alpha.editor.p5js.org/marcowylie/sketches/HkNZ728oZ)
    * Jesse Simpson -- [Sketch trade - blog](https://jessesimpson.tumblr.com/post/165735743759/buttons-conditionals-and-collaboration), [Partner edit](http://alpha.editor.p5js.org/jps723/sketches/ByLg2o8iW)
    * Yifan Liu -- [ICM Week 3](https://wp.nyu.edu/yifan_liu/2017/09/25/icm-week-3/), [Play Button](http://alpha.editor.p5js.org/YifanLiu/sketches/rkZdyMLoZ)
