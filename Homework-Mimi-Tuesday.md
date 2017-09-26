@@ -37,7 +37,7 @@
    * Kimberly Lin -- [ICM Week 3](http://www.madbunnykim.com/2017/09/25/icm-week-3/#more-186), [Rainbow Polka Dots](http://alpha.editor.p5js.org/madbunnykim/sketches/SJW22eDiW)
    * Beverly Chou -- [ICM Week 3 - Pt. 1](https://beverlychou.com/itp/2017/09/25/icm-week-3-part-1/), [ICM Week 3 - Pt. 2](https://beverlychou.com/itp/2017/09/25/icm-week-3-part-2/), [Color Slider](https://alpha.editor.p5js.org/bevchou/sketches/HyH3haBsb), [Chengchao's sketch with color](http://alpha.editor.p5js.org/bevchou/sketches/SyyHz-PoW)
    * Effy Fan -- [ICM week 3](https://effyfan.wordpress.com/2017/09/26/icm-week-3/), [Deciduous Leaves](https://alpha.editor.p5js.org/effyfan/sketches/HkIA1vHs-)
-   * Hye Ryeong Shin -- [ICM week 3: Slider](https://hrs284.tumblr.com/post/165743190851/icm-week-3-slider), [ICM week 3: Partner Swap](https://hrs284.tumblr.com/post/165743190851/icm-week-3-slider), [Hexagon Slider](http://alpha.editor.p5js.org/hyershin/sketches/SykyBfvo-)
+   * Hye Ryeong Shin -- [ICM week 3: Slider](https://hrs284.tumblr.com/post/165743190851/icm-week-3-slider), [ICM week 3: Partner Swap](https://hrs284.tumblr.com/post/165743749876/icm-week-3-partner-swap), [Hexagon Slider](http://alpha.editor.p5js.org/hyershin/sketches/SykyBfvo-)
 
 
 ## Week 2
