@@ -14,6 +14,11 @@
 
 4. Examples
    - In Class:
+      * [Loop counter](http://alpha.editor.p5js.org/mimi/sketches/HkizKLdq-)
+      * [Loop columns](http://alpha.editor.p5js.org/mimi/sketches/BJG29y1sb)
+      * [Spotlight](http://alpha.editor.p5js.org/mimi/sketches/H1vGbDd9W)
+      * [bounce()](http://alpha.editor.p5js.org/mimi/sketches/SJzbT7PT)
+   - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
    - [Video Examples for 6.1-6.11](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
