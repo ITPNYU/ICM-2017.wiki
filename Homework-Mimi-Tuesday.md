@@ -26,6 +26,7 @@
 #### Questions ([example questions](Example-Questions))
    * Why can't we just use Adobe Dreamweaver to do what we do in p5? Isn't there any easier way to do all of this?!
    * I used the round function in my rework of my partners sketch, but the reference page did not have any information on how it works.  Does it round up? round down?  
+   * Is there a way to change the background without erasing previously drawn shapes?
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
