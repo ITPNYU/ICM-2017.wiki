@@ -37,8 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    - [Learning Processing examples ported to p5.js Chapters 7-8](https://github.com/shiffman/LearningProcessing-p5.js)
 
 #### Questions ([example questions](Example-Questions))
-   * Your question here.
- 
+   * Do you need to use arrays to create multiple instances of an object that have uniquely assignable parameters? 
 
 ### Add Your Homework
 * Andrew Urodov – [Tinder drugs](http://alpha.editor.p5js.org/andrewurodov/sketches/H1rgb5uiW)
