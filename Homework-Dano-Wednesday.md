@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- [Conditionals](http://alpha.editor.p5js.org/Kemlove/sketches/BkGNwswiZ)
 * Blair Simmons -- 
-* Dom Chang -- 
+* Dom Chang -- [Hueshifter](https://patchbae.github.io/Inverse-Color-Slider/)
 * Sam Chasan -- 
 * Jason Yung - [Turrell Slider](http://alpha.editor.p5js.org/jsy360/sketches/SyVZB5_jb)
 
