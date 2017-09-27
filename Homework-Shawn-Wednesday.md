@@ -16,7 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 2. READ / WATCH 
    - [The Coming Software Apocalypse](https://www.theatlantic.com/amp/article/540393/)
-   - [Videos 5.1-5.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover functions. If you want to get started on what we'll discuss next week, you can't just yet! There are a 6.x series of videos about objects, but I'm making new tutorials this Friday with something called `classes`.  Last year, I emphasized "JavaScript object literals" and the "JavaScript Constructor function" for making objects, but this is no longer the current way to do object-oriented programming in JS. I'll discuss more about this in class.
+   - [Videos 5.1-5.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover functions. 
 
 3. Examples
   - p5.js editor
@@ -33,7 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 
 #### Homework Links
-* Shawn Van Every -- [blog post](url to blog), [Rainbow Fish - Array in Array](http://alpha.editor.p5js.org/shawn/sketches/SJ_wbVeoZ), [!Full Waste Button - Bouncing ball with button](http://alpha.editor.p5js.org/shawn/sketches/Skae57xob) -- any other comments
+* Shawn Van Every -- [blog post](url to blog), [Fun Stuff](http://alpha.editor.p5js.org/shawn/sketches/ryDzLPFjb), [!Full Waste Func - Bouncing ball functions](http://alpha.editor.p5js.org/shawn/sketches/H1AOkmgsb), [Optimal States - Each Screen in a function](http://alpha.editor.p5js.org/shawn/sketches/SylPqwKib) -- any other comments
 
 
 # Week 3
