@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * James Huang & Alan Peng -- [James's Blog Post](http://www.jhjameshuang.com/blog/icm/object-debut/), [Alan's Blog Post](https://medium.com/computational-media-by-boys-on-hudson/a-random-galaxy-87a475c42bc4), [A Random Galaxy](http://alpha.editor.p5js.org/pondjames007/sketches/S1hiykvjZ) -- 🤔
 
-* Huiyi Chen & Lu Wang --[Lu's Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/27/TV--itp-TV), [Huiyi's Blog](https://chillchillchillblog.wordpress.com/2017/09/27/icm-week-3-tv/), [ ITP TV ](http://alpha.editor.p5js.org/techlu/sketches/SkFIKoujb)
+* Huiyi Chen & Lu Wang --[Lu's Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/27/TV--itp-TV), [Huiyi's Blog](https://chillchillchillblog.wordpress.com/2017/09/27/icm-week-3-tv/), [ ITP TV ](http://alpha.editor.p5js.org/Huiyi/sketches/BJf0uhujW)
 
 * Michael Fuller & Itay Niv -- [button/slider](https://alpha.editor.p5js.org/ItayNiv/sketches/B1rnv2djb) & [Sketch](https://alpha.editor.p5js.org/ItayNiv/sketches/ByK982ujb)
 
