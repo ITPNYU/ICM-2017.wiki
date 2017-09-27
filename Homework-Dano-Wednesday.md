@@ -41,7 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ### Add Your Homework
 * Andrew Urodov – [Tinder drugs](http://alpha.editor.p5js.org/andrewurodov/sketches/H1rgb5uiW)
-* Mengzhen Xiao – 
+* Mengzhen Xiao – [Demo 1](http://alpha.editor.p5js.org/amyxiao/sketches/HyG_H2_s-),[demo 2](http://alpha.editor.p5js.org/amyxiao/sketches/HyUibadjW)
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- [Conditionals](http://alpha.editor.p5js.org/Kemlove/sketches/BkGNwswiZ)
 * Blair Simmons -- 
