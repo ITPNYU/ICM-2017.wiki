@@ -75,7 +75,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Andrew Urodov – [Tinder drugs](http://alpha.editor.p5js.org/andrewurodov/sketches/H1rgb5uiW), [Blog](https://medium.com/@itpfall2017a/tinder-drugs-5017056b7ccb)
 * Mengzhen Xiao – [Demo 1](http://alpha.editor.p5js.org/amyxiao/sketches/HyG_H2_s-),[demo 2](http://alpha.editor.p5js.org/amyxiao/sketches/HyUibadjW),[demo 3](https://alpha.editor.p5js.org/amyxiao/sketches/rkEaewYiW)
-* Luna Olavarría Gallegos — 
+* Luna Olavarría Gallegos — [For Loops](https://wp.nyu.edu/luna/2017/09/27/for-loops-nested-loops/)
 * Adekemi Sijuwade -- [Conditionals](http://alpha.editor.p5js.org/Kemlove/sketches/BkGNwswiZ)
 * Blair Simmons -- [3D dots](https://alpha.editor.p5js.org/blairsimmons/sketches/B1MTsLFoW)
 * Dom Chang -- [Hueshifter](https://patchbae.github.io/Inverse-Color-Slider/)
