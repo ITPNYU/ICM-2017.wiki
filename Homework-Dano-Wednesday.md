@@ -77,7 +77,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mengzhen Xiao – [Demo 1](http://alpha.editor.p5js.org/amyxiao/sketches/HyG_H2_s-),[demo 2](http://alpha.editor.p5js.org/amyxiao/sketches/HyUibadjW),[demo 3](https://alpha.editor.p5js.org/amyxiao/sketches/rkEaewYiW)
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- [Conditionals](http://alpha.editor.p5js.org/Kemlove/sketches/BkGNwswiZ), [Baloons with confetti](http://alpha.editor.p5js.org/Kemlove/sketches/By3Zkwto-)
-* Blair Simmons -- [3D dots](https://alpha.editor.p5js.org/blairsimmons/sketches/B1MTsLFoW)
+* Blair Simmons -- [3D dots](https://alpha.editor.p5js.org/blairsimmons/sketches/B1MTsLFoW), [surprise...a slider](https://alpha.editor.p5js.org/)
 * Dom Chang -- [Hueshifter](https://patchbae.github.io/Inverse-Color-Slider/)
 * Sam Chasan -- 
 * Jason Yung - [Turrell Slider](http://alpha.editor.p5js.org/jsy360/sketches/SyVZB5_jb)
