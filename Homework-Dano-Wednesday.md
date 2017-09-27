@@ -33,6 +33,12 @@ A big part of learning at ITP is learning from each other. So share your work an
     - [examples from Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code/tree/master/09_Functions)
     - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
 
+4. Pairs
+* Andrew Urodov –  Mengzhen Xiao
+* Luna Olavarría Gallegos Adekemi Sijuwade 
+* Blair Simmons --  Dom Chang 
+* Sam Chasan -- Jason Yung 
+
 
 ## Week 3
 
