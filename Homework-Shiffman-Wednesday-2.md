@@ -50,7 +50,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Pairs and Links
 * Shawn, Erin -- [Shawn's sketch](http://alpha.editor.p5js.org/ShawnMa/sketches/SJLX_1VoW) [adding to Shawn's sketch](http://alpha.editor.p5js.org/Nire/sketches/ryn6CJ_oW)
-* Fanni, Sandy -- [Sandy's Sketch](http://alpha.editor.p5js.org/yhh305/sketches/BJRkYFds-)
+* Fanchi, Sandy -- [Sandy's Sketch](http://alpha.editor.p5js.org/yhh305/sketches/BJRkYFds-)
+[adding Fanchi's sketch](http://alpha.editor.p5js.org/rumexinaction/sketches/Bk-qhDusZ)
 * Lauren -- [Co-Creating a Sketch](http://itp.laurenrace.life/2017/09/26/icm-co-creating-a-sketch-in-p5-js/), [Lauren - Nico](https://alpha.editor.p5js.org/lauren_race/sketches/HyVJbfOj-) & [Lauren + Nico](http://alpha.editor.p5js.org/lauren_race/sketches/rJEZwNDoZ) , Nicolas
 * Tee, Vince -- [Vince's Sketch1](https://alpha.editor.p5js.org/full/Bk-U1Tujb)[Vince's Sketch2](https://alpha.editor.p5js.org/vinskim/sketches/H1o7gYOiZ)
 [Tee's Sketch](https://alpha.editor.p5js.org/TeeReggler/sketches/SJ0kTVtj-)
@@ -59,6 +60,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Meicheng, Mai --[Meicheng_Sketch](http://alpha.editor.p5js.org/mj1999/sketches/B1PM6uuoZ), [Meicheng blog](https://meichengjiablog.wordpress.com/2017/09/27/icm-03/), [Mai & Meicheng](http://alpha.editor.p5js.org/mai/sketches/rkcYZtdjZ)
 * YuHao, Phil -- [Phil's Sketch got feedback from YuHao](http://alpha.editor.p5js.org/dongphilyoo/sketches/S10TMnriZ) / [Phil_ICM Fever](https://codepen.io/dongphilyoo/pen/xXqdLJ), [YuHao_Sketch](http://alpha.editor.p5js.org/yuhaokosteven/sketches/r1viQqOsW)
 * David, Yinghua [David's Sketch modified by Yinghua](http://alpha.editor.p5js.org/Davidlockard/sketches/r1-CeQdoZ)
+* Fanchi part
+
 
 ## Week 2
 
