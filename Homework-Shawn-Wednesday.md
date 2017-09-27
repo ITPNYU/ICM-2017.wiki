@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Arnav Wagh & Heng Tang -- [Heng's Blog](http://heng.hosting.nyu.edu/uncategorized/the-matrix-icm-week-3/), [The Matrix](http://alpha.editor.p5js.org/Arnav/sketches/B1p72VYob)
 
-* Terrick Gutierrez, Stephanie Chambers and Jenna XU -- [Blog Post](https://wp.nyu.edu/skyfullof_sp/2017/09/27/gameboy/), [Gameboy](https://alpha.editor.p5js.org/xujenna/sketches/SJ7qkIFi-) (http://alpha.editor.p5js.org/full/rJdz9LYj-)
+* Terrick Gutierrez, Stephanie Chambers and Jenna XU -- [Blog Post](https://wp.nyu.edu/skyfullof_sp/2017/09/27/gameboy/), [Gameboy](https://alpha.editor.p5js.org/xujenna/sketches/SJ7qkIFi-) (http://alpha.editor.p5js.org/full/rJdz9LYj-), [Tupac]
 
 ## Week 2
 
