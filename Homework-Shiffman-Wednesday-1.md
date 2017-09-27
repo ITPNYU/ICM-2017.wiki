@@ -97,6 +97,7 @@ But I think it would cost too much time debugging on class, maybe I can seek you
 * How can I make the running text background run smoothly and without any space between each letter? Why some texts cover on the top of others now? I typed (copied+pasted) all those texts line by line, is there any easier way to finish that work? Why the speed of my flowing text background became super slow after I click my mouse? How to make the fuzzy purple thing on [P5.JS](https://p5js.org/)? (Chelsea)
 * Is it possible to group several objects and move it while I drag my mouse? (Ella)
 * How can I make a group of lines move together? (Anita)
+* Is it possible to update the background at two different speeds / frequencies? Push & pop somehow didnt work ... (Roland)
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
