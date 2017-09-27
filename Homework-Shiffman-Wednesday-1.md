@@ -47,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 4. Hi this is Yang, in our [code](http://alpha.editor.p5js.org/yangyang/sketches/SJ4guhVo-), line 22-23 & line 38-39, I met some troubles. The thing is, I defined a class which is a slider, and at line 22 & 23 I created two new instances("sliderJ" & "sliderD") of this slider, to control two different variables("jitter" & "distance"), then I give those variables their own value of slider. However, "jitter" always get the value of "sliderD" which I didn't give it! This doesn't make sense.
 But I think it would cost too much time debugging on class, maybe I can seek your help after class.
 5. Hi, it's Yang and Yang again. In the 10PRINT, how come the bricks are drawn one by one? I didn't see codes like "frameRate % something". What causes the delay?
+* Is it possible to update the background at two different speeds / frequencies? (Roland)
 
 #### Homework Pairs and Links
 * Chengtao, MH -- [our sketch](http://alpha.editor.p5js.org/full/ByF-vw_jZ)
@@ -97,7 +98,6 @@ But I think it would cost too much time debugging on class, maybe I can seek you
 * How can I make the running text background run smoothly and without any space between each letter? Why some texts cover on the top of others now? I typed (copied+pasted) all those texts line by line, is there any easier way to finish that work? Why the speed of my flowing text background became super slow after I click my mouse? How to make the fuzzy purple thing on [P5.JS](https://p5js.org/)? (Chelsea)
 * Is it possible to group several objects and move it while I drag my mouse? (Ella)
 * How can I make a group of lines move together? (Anita)
-* Is it possible to update the background at two different speeds / frequencies? Push & pop somehow didnt work ... (Roland)
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
