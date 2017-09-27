@@ -49,7 +49,7 @@ But I think it would cost too much time debugging on class, maybe I can seek you
 5. Hi, it's Yang and Yang again. In the 10PRINT, how come the bricks are drawn one by one? I didn't see codes like "frameRate % something". What causes the delay?
 
 #### Homework Pairs and Links
-* Chengtao, MH
+* Chengtao, MH -- [our sketch](http://alpha.editor.p5js.org/full/ByF-vw_jZ)
 * Ellen, Keerthana -- [our sketch](http://alpha.editor.p5js.org/enickles/sketches/HyQr7WdjZ), [Ellen blog post](https://ellennickles.com/itpblog/2017/9/24/week-3-interaction-if-statements-repeat-loops)
 * Chelsea, Kai-Che, (and Yang Yang) --[our sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/B1kCM__oZ),
 * Ayal, Gabriel
