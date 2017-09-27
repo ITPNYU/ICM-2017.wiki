@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 [Tee's Sketch](https://alpha.editor.p5js.org/TeeReggler/sketches/SJ0kTVtj-)
 [Tee's Sketch2](https://alpha.editor.p5js.org/TeeReggler/sketches/HyfjASYj-)
 * Tong, Ruilin --[Tong_Sketch](https://alpha.editor.p5js.org/tongwu_/sketches/rk--rbOs-)--[Ruilin_Sketch](https://alpha.editor.p5js.org/Really/sketches/SyXO27_jZ)&[Ruilin_Blog](https://ruilinliu.wordpress.com/2017/09/27/itp-icm-documentation-week-3/)
-* Meicheng, Mai --[Meicheng_Sketch](http://alpha.editor.p5js.org/mj1999/sketches/B1PM6uuoZ), [Meicheng blog](https://wordpress.com/post/meichengjiablog.wordpress.com/542)
+* Meicheng, Mai --[Meicheng_Sketch](http://alpha.editor.p5js.org/mj1999/sketches/B1PM6uuoZ), [Meicheng blog](https://meichengjiablog.wordpress.com/2017/09/27/icm-03/)
 * YuHao, Phil -- [Phil's Sketch got feedback from YuHao](http://alpha.editor.p5js.org/dongphilyoo/sketches/S10TMnriZ) / [Phil_ICM Fever](https://codepen.io/dongphilyoo/pen/xXqdLJ)
 * David, Yinghua [David's Sketch modified by Yinghua](http://alpha.editor.p5js.org/Davidlockard/sketches/r1-CeQdoZ)
 
