@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 3. How do you confine a behavior to a certain space on the canvas? I'd like to do that twice in my code, especially so that Kellee and I can put her circle design into the picture frame of my living room. - Elizabeth
 4. Hi this is Yang, in our [code](http://alpha.editor.p5js.org/yangyang/sketches/SJ4guhVo-), line 22-23 & line 38-39, I met some troubles. The thing is, I defined a class which is a slider, and at line 22 & 23 I created two new instances("sliderJ" & "sliderD") of this slider, to control two different variables("jitter" & "distance"), then I give those variables their own value of slider. However, "jitter" always get the value of "sliderD" which I didn't give it! This doesn't make sense.
 But I think it would cost too much time debugging on class, maybe I can seek your help after class.
-5. Hi, it's Yang and Yang again. In the 10PRINT, how come the bricks are drawn one by one? I didn't see codes like "frameRate % something".
+5. Hi, it's Yang and Yang again. In the 10PRINT, how come the bricks are drawn one by one? I didn't see codes like "frameRate % something". What causes the delay?
 
 #### Homework Pairs and Links
 * Chengtao, MH
