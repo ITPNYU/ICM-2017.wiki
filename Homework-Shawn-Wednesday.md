@@ -48,7 +48,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Huiyi Chen & Lu Wang --[Lu's Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/27/TV--itp-TV), [Huiyi's Blog](https://chillchillchillblog.wordpress.com/2017/09/27/icm-week-3-tv/), [ ITP TV ](http://alpha.editor.p5js.org/Huiyi/sketches/BJf0uhujW)
 
-* Michael Fuller & Itay Niv -- [button/slider](https://alpha.editor.p5js.org/ItayNiv/sketches/B1rnv2djb) & [Sketch](https://alpha.editor.p5js.org/ItayNiv/sketches/ByK982ujb)
+* Michael Fuller & Itay Niv -- [button/slider](http://alpha.editor.p5js.org/mfuller/sketches/HkDGxKdiW
+)
+ [button/slider](https://alpha.editor.p5js.org/ItayNiv/sketches/B1rnv2djb) & [Sketch](https://alpha.editor.p5js.org/ItayNiv/sketches/ByK982ujb)
+
 
 * Rebecca Skurnik -- [Ferris Wheel Operator blog](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/09/27/ferris-wheel-operator/)[Ferris Wheel Operator p5 sketch](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/HyO_4CIjW) 
 
