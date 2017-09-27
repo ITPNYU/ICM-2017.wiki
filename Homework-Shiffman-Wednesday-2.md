@@ -46,6 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  * Can you have multiples of the same type of function, like multiple function draw();, or does everything drawn to canvas need to fall beneath one? Lauren R
 * Could we go over Gist one more time? Do we have to embed the gist? Tee Reggler
 * Could you talk about how to create array of objects? 
+* Could we create effects that are symmetric? 
 
 #### Homework Pairs and Links
 * Shawn, Erin -- [Shawn's sketch](http://alpha.editor.p5js.org/ShawnMa/sketches/SJLX_1VoW)
