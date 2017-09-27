@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kellee, Elizabeth
 * Yang, Anita
 * Roland, Ella
-* Ilana, Ivy
+* Ilana, Ivy --[our sketch](http://alpha.editor.p5js.org/xmhany/sketches/rJtcwIds-)
 
 ## Week 2
 
