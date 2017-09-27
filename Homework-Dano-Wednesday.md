@@ -76,7 +76,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew Urodov – [Tinder drugs](http://alpha.editor.p5js.org/andrewurodov/sketches/H1rgb5uiW), [Blog](https://medium.com/@itpfall2017a/tinder-drugs-5017056b7ccb)
 * Mengzhen Xiao – [Demo 1](http://alpha.editor.p5js.org/amyxiao/sketches/HyG_H2_s-),[demo 2](http://alpha.editor.p5js.org/amyxiao/sketches/HyUibadjW),[demo 3](https://alpha.editor.p5js.org/amyxiao/sketches/rkEaewYiW)
 * Luna Olavarría Gallegos — [For Loops](https://wp.nyu.edu/luna/2017/09/27/for-loops-nested-loops/)
-* Adekemi Sijuwade -- [Conditionals](http://alpha.editor.p5js.org/Kemlove/sketches/BkGNwswiZ), [Confetti] (http://alpha.editor.p5js.org/Kemlove/sketches/By3Zkwto-)
+* Adekemi Sijuwade -- [Conditionals](http://alpha.editor.p5js.org/Kemlove/sketches/BkGNwswiZ), [Confetti}(http://alpha.editor.p5js.org/Kemlove/sketches/By3Zkwto-)
 * Blair Simmons -- [3D dots](https://alpha.editor.p5js.org/blairsimmons/sketches/B1MTsLFoW), [a slider with a surprise at the end](https://alpha.editor.p5js.org/blairsimmons/sketches/rJ2vD_YiZ)
 * Dom Chang -- [Hueshifter](https://patchbae.github.io/Inverse-Color-Slider/)
 * Sam Chasan -- [Gradient Improved](http://alpha.editor.p5js.org/samchasan/sketches/Hy4FFTCcZ), [Raindrops](http://alpha.editor.p5js.org/samchasan/sketches/SJfzWJviW), [Cleaner](http://alpha.editor.p5js.org/samchasan/sketches/H1jJobmsb), [Slider](http://alpha.editor.p5js.org/samchasan/sketches/SyzzLFzjZ)
