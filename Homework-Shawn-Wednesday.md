@@ -44,6 +44,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Asha Veeraswamy & Carrie Wang -- [Carrie's Blog Post](http://carriesijiawang.com/fake-mondrian/), [Asha's Blog Post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/09/25/icm-week-3-fake-mondrian/), [Fake Mondrian](http://alpha.editor.p5js.org/re7l/sketches/HJH8a2zi-)-- Arrays are magical!
 
+* James Huang & Alan Peng -- [James's Blog Post](http://www.jhjameshuang.com/blog/icm/object-debut/), [Alan's Blog Post](https://medium.com/computational-media-by-boys-on-hudson/a-random-galaxy-87a475c42bc4), [A Random Galaxy](http://alpha.editor.p5js.org/pondjames007/sketches/S1hiykvjZ)-- 🤔
+
 
 ## Week 2
 
