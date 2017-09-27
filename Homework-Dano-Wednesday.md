@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
    * Do you need to use arrays to create multiple instances of an object that have uniquely assignable parameters? 
+   * What's the use of offset when making events with mouse？When should I use an offset and is it necessary?
 
 ### Add Your Homework
 * Andrew Urodov – [Tinder drugs](http://alpha.editor.p5js.org/andrewurodov/sketches/H1rgb5uiW), [Blog](https://medium.com/@itpfall2017a/tinder-drugs-5017056b7ccb)
