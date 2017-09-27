@@ -48,7 +48,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Huiyi Chen & Lu Wang --[Lu's Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/27/TV--itp-TV), [Huiyi's Blog](), [ ITP TV ](http://alpha.editor.p5js.org/techlu/sketches/SkFIKoujb)
 
-* Itay Niv --[Sketch](https://alpha.editor.p5js.org/ItayNiv/sketches/ByK982ujb)
+* Michael Fuller & Itay Niv -- [button/slider](https://alpha.editor.p5js.org/ItayNiv/sketches/B1rnv2djb) && [Sketch](https://alpha.editor.p5js.org/ItayNiv/sketches/ByK982ujb)
+
 
 
 ## Week 2
