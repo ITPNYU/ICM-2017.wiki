@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tee, Vince
 * Tong, Ruilin --[Tong_Sketch](https://alpha.editor.p5js.org/tongwu_/sketches/rk--rbOs-)--[Ruilin_Sketch](https://alpha.editor.p5js.org/Really/sketches/SyXO27_jZ)
 * Meicheng, Mai
-* YuHao, Phil -- [Phil's Sketch got feedback from YuHao](http://alpha.editor.p5js.org/dongphilyoo/sketches/S10TMnriZ) / 
+* YuHao, Phil -- [Phil's Sketch got feedback from YuHao](http://alpha.editor.p5js.org/dongphilyoo/sketches/S10TMnriZ) / [Phil_ICM Fever](https://codepen.io/dongphilyoo/pen/xXqdLJ)
 * David, Yinghua [David's Sketch modified by Yinghua](http://alpha.editor.p5js.org/Davidlockard/sketches/r1-CeQdoZ)
 
 ## Week 2
