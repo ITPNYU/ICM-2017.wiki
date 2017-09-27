@@ -1,6 +1,6 @@
 ## Week 4
 1. TEST YOURSELF
-   - Complete the [Quiz](https://docs.google.com/a/nyu.edu/document/d/1N5qqd_YPtMEFyxBrw4Ae09QrLH-KFa2YqixleVnZJ-o/edit?usp=sharing)
+   - Complete the [Quiz](https://docs.google.com/a/nyu.edu/document/d/1EeciBqFeJsHPFqp4k0C-BLEJwoBiJ2ddqodF1NCLZc8/edit?usp=sharing)
 
 2. DO: The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more): 
      - Reorganize "groups of variables" into objects.
