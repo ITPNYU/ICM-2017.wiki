@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Blair Simmons -- 
 * Dom Chang -- 
 * Sam Chasan -- 
-* Jason Yung - 
+* Jason Yung - [Turrell Slider](http://alpha.editor.p5js.org/jsy360/sketches/SyVZB5_jb)
 
 ***
    
