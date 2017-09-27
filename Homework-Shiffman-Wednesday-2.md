@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
  * Can you have multiples of the same type of function, like multiple function draw();, or does everything drawn to canvas need to fall beneath one? Lauren R
 
 #### Homework Pairs and Links
-* Shawn, Erin
+* Shawn, Erin -- [Shawn's sketch](http://alpha.editor.p5js.org/ShawnMa/sketches/SJLX_1VoW)
 * Fanni, Sandy
 * Lauren -- [Co-Creating a Sketch](http://itp.laurenrace.life/2017/09/26/icm-co-creating-a-sketch-in-p5-js/), [Lauren - Nico](https://alpha.editor.p5js.org/lauren_race/sketches/HyVJbfOj-) & [Lauren + Nico](http://alpha.editor.p5js.org/lauren_race/sketches/rJEZwNDoZ) , Nicolas
 * Tee, Vince
