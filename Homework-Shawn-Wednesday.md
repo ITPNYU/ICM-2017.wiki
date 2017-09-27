@@ -54,7 +54,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Arnav Wagh & Heng Tang -- [The Matrix](http://alpha.editor.p5js.org/Arnav/sketches/B1p72VYob)
 
-* Terrick Gutierrez, Stephanie Chambers and Jenna XU -- [Blog Post] (), [Gameboy] (http://alpha.editor.p5js.org/Terrick03/sketches/HkKetBYoZ)
+* Terrick Gutierrez, Stephanie Chambers and Jenna XU -- [Blog Post] (), [Gameboy] (http://alpha.editor.p5js.org/Terrick03/sketches/BJFX3SFjW)
 
 ## Week 2
 
