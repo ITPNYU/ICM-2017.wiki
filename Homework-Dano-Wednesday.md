@@ -40,7 +40,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * Do you need to use arrays to create multiple instances of an object that have uniquely assignable parameters? 
 
 ### Add Your Homework
-* Andrew Urodov – [Tinder drugs](http://alpha.editor.p5js.org/andrewurodov/sketches/H1rgb5uiW)
+* Andrew Urodov – [Tinder drugs](http://alpha.editor.p5js.org/andrewurodov/sketches/H1rgb5uiW), [Blog](https://medium.com/@itpfall2017a/tinder-drugs-5017056b7ccb)
 * Mengzhen Xiao – [Demo 1](http://alpha.editor.p5js.org/amyxiao/sketches/HyG_H2_s-),[demo 2](http://alpha.editor.p5js.org/amyxiao/sketches/HyUibadjW)
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- [Conditionals](http://alpha.editor.p5js.org/Kemlove/sketches/BkGNwswiZ)
