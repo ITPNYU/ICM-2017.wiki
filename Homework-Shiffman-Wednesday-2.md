@@ -53,7 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tong, Ruilin
 * Meicheng, Mai
 * YuHao, Phil
-* David, Yinghua
+* David, Yinghua [David's Sketch modified by Yinghua](http://alpha.editor.p5js.org/Davidlockard/sketches/r1-CeQdoZ)
 
 ## Week 2
 
