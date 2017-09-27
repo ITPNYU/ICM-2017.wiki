@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Rebecca Skurnik -- [Ferris Wheel Operator blog](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/09/27/ferris-wheel-operator/)[Ferris Wheel Operator p5 sketch](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/HyO_4CIjW) 
 
-* Arnav Wagh & Heng Tang -- [The Matrix] (http://alpha.editor.p5js.org/Arnav/sketches/B1p72VYob)
+* Arnav Wagh & Heng Tang -- [The Matrix](http://alpha.editor.p5js.org/Arnav/sketches/B1p72VYob)
 
 
 
