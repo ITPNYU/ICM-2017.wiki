@@ -50,6 +50,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Michael Fuller & Itay Niv -- [button/slider](https://alpha.editor.p5js.org/ItayNiv/sketches/B1rnv2djb) & [Sketch](https://alpha.editor.p5js.org/ItayNiv/sketches/ByK982ujb)
 
+*Rebecca Skurnik -- [Ferris Wheel Operator blog](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/09/27/ferris-wheel-operator/)[Ferris Wheel Operator p5 sketch](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/HyO_4CIjW) 
+
 
 
 ## Week 2
