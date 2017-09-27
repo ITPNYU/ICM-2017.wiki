@@ -56,7 +56,7 @@ But I think it would cost too much time debugging on class, maybe I can seek you
 * Ayal, Gabriel [Ayal's original](http://alpha.editor.p5js.org/Ayal1987/sketches/BylAvfdj-), [Ayal's remix Gabriel](http://alpha.editor.p5js.org/Ayal1987/sketches/Sk8Zzcus-), [Ayal's post](http://www.ayalrosenberg.com/2017/09/27/class-3-sketch-swipe/). [Gabriel's original](http://alpha.editor.p5js.org/Brasil.Gabriel/sketches/BJojUQ_iW)
 * Kellee, Elizabeth -- [sketch](http://alpha.editor.p5js.org/fergfluff/sketches/rJjt5gdoW), [You can see our progress in this separate sketch](http://alpha.editor.p5js.org/fergfluff/sketches/H1qMGOdiW), [Elizabeth blog post](http://www.itpblogelizabethferguson.com/2017/09/27/class-3-sketch/), [Kellee's blog post](http://www.kellee.tech/2017/09/27/icm-more-fun-with-animation-and-integrating-code/)
 * Yang, Anita [our sketch](http://alpha.editor.p5js.org/yangyang/sketches/SJ4guhVo-),[our sketch2](http://alpha.editor.p5js.org/Anita1nyu/sketches/ryJXOF_ob)
-* Roland, Ella [linear sketch](https://alpha.editor.p5js.org/ellacyt/sketches/Bk4Zoq4iW), [80s version](http://alpha.editor.p5js.org/rollasoul/sketches/ByHzUdSjb), [Roland's blog post](http://ouiouioui.space/itp/2017/9/27/icm-3-algorhythmic-design)
+* Roland, Ella [linear sketch](http://alpha.editor.p5js.org/rollasoul/sketches/BkKbyVYo-), [80s version](http://alpha.editor.p5js.org/rollasoul/sketches/ByHzUdSjb), [Roland's blog post](http://ouiouioui.space/itp/2017/9/27/icm-3-algorhythmic-design)
 * Ilana, Ivy --[our sketch](http://alpha.editor.p5js.org/xmhany/sketches/rJtcwIds-),[Ivy's blog post]--(https://wp.nyu.edu/ivycookiemonster/2017/09/27/205/)
 
 ## Week 2
