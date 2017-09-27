@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ellen, Keerthana -- [our sketch](http://alpha.editor.p5js.org/enickles/sketches/HyQr7WdjZ), [Ellen blog post](https://ellennickles.com/itpblog/2017/9/24/week-3-interaction-if-statements-repeat-loops)
 * Chelsea, Kai-Che
 * Ayal, Gabriel
-* Kellee, Elizabeth -- [our sketch, needs some TLC](http://alpha.editor.p5js.org/full/rJjt5gdoW) [You can see our progress here:](http://alpha.editor.p5js.org/full/H1qMGOdiW) [Elizabeth blog post](http://www.itpblogelizabethferguson.com/2017/09/27/class-3-sketch/)
+* Kellee, Elizabeth -- [our sketch, needs some TLC: ](http://alpha.editor.p5js.org/full/rJjt5gdoW ,) [You can see our progress here:](http://alpha.editor.p5js.org/full/H1qMGOdiW), [Elizabeth blog post](http://www.itpblogelizabethferguson.com/2017/09/27/class-3-sketch/)
 * Yang, Anita
 * Roland, Ella
 * Ilana, Ivy --[our sketch](http://alpha.editor.p5js.org/xmhany/sketches/rJtcwIds-)
