@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chelsea, Kai-Che
 * Ayal, Gabriel
 * Kellee, Elizabeth -- [our sketch which needs some TLC](http://alpha.editor.p5js.org/full/rJjt5gdoW), [You can see our progress in this separate sketch](http://alpha.editor.p5js.org/full/H1qMGOdiW), [Elizabeth blog post](http://www.itpblogelizabethferguson.com/2017/09/27/class-3-sketch/)
-* Yang, Anita
+* Yang, Anita [our sketch](http://alpha.editor.p5js.org/yangyang/sketches/SJ4guhVo-)
 * Roland, Ella
 * Ilana, Ivy --[our sketch](http://alpha.editor.p5js.org/xmhany/sketches/rJtcwIds-)
 
