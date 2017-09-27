@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lauren -- [Co-Creating a Sketch](http://itp.laurenrace.life/2017/09/26/icm-co-creating-a-sketch-in-p5-js/), [Lauren - Nico](https://alpha.editor.p5js.org/lauren_race/sketches/HyVJbfOj-) & [Lauren + Nico](http://alpha.editor.p5js.org/lauren_race/sketches/rJEZwNDoZ) , Nicolas
 * Tee, Vince -- [Vince's Sketch1](https://alpha.editor.p5js.org/full/Bk-U1Tujb)[Vince's Sketch2](https://alpha.editor.p5js.org/vinskim/sketches/H1o7gYOiZ)
 [Tee's Sketch](https://alpha.editor.p5js.org/TeeReggler/sketches/SJ0kTVtj-)
-
+[Tee's Sketch2](https://alpha.editor.p5js.org/TeeReggler/sketches/HyfjASYj-)
 * Tong, Ruilin --[Tong_Sketch](https://alpha.editor.p5js.org/tongwu_/sketches/rk--rbOs-)--[Ruilin_Sketch](https://alpha.editor.p5js.org/Really/sketches/SyXO27_jZ)&[Ruilin_Blog](https://ruilinliu.wordpress.com/2017/09/27/itp-icm-documentation-week-3/)
 * Meicheng, Mai
 * YuHao, Phil -- [Phil's Sketch got feedback from YuHao](http://alpha.editor.p5js.org/dongphilyoo/sketches/S10TMnriZ) / [Phil_ICM Fever](https://codepen.io/dongphilyoo/pen/xXqdLJ)
