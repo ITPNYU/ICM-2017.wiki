@@ -43,14 +43,14 @@ A big part of learning at ITP is learning from each other. So share your work an
  * question, name (if you don't mind!)
 1. Can I give rectangles a name and control them like a independent element, not by parameter and declaration of variable? (or should I just writee in the HTML doc?) - Kai
 2. What's the tips to plan a organized and clean code?(knowing how many variables or what kind functions I need before I start to write?) - Kai
-3. How do you confine a behavior to a certain space on the canvas? I'd like to do that twice in my code, especially so that Kellee and I can put her circle design into the picture frame of my living room.
+3. How do you confine a behavior to a certain space on the canvas? I'd like to do that twice in my code, especially so that Kellee and I can put her circle design into the picture frame of my living room. - Elizabeth
 
 #### Homework Pairs and Links
 * Chengtao, MH
 * Ellen, Keerthana -- [our sketch](http://alpha.editor.p5js.org/enickles/sketches/HyQr7WdjZ), [Ellen blog post](https://ellennickles.com/itpblog/2017/9/24/week-3-interaction-if-statements-repeat-loops)
 * Chelsea, Kai-Che
 * Ayal, Gabriel
-* Kellee, Elizabeth -- [our sketch which needs some TLC](http://alpha.editor.p5js.org/full/rJjt5gdoW), [You can see our progress in this separate sketch](http://alpha.editor.p5js.org/full/H1qMGOdiW), [Elizabeth blog post](http://www.itpblogelizabethferguson.com/2017/09/27/class-3-sketch/)
+* Kellee, Elizabeth -- [our sketch which needs some TLC](http://alpha.editor.p5js.org/fergfluff/sketches/rJjt5gdoW), [You can see our progress in this separate sketch](http://alpha.editor.p5js.org/fergfluff/sketches/H1qMGOdiW), [Elizabeth blog post](http://www.itpblogelizabethferguson.com/2017/09/27/class-3-sketch/)
 * Yang, Anita [our sketch](http://alpha.editor.p5js.org/yangyang/sketches/SJ4guhVo-)
 * Roland, Ella
 * Ilana, Ivy --[our sketch](http://alpha.editor.p5js.org/xmhany/sketches/rJtcwIds-)
