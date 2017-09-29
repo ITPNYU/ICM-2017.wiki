@@ -15,6 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
      - Break code out of `setup()` and `draw()` into functions.
      - Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6)) multiple times with different arguments.
      - Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
+     - Try working in pairs as specified below. Can you divide an idea into two parts and combine those parts? Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
 
 2. [An optional quiz](https://itpnyu.github.io/ICM-Quizzes/week4-functions) to test your knowledge if you like.
 
@@ -38,6 +39,17 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luna Olavarría Gallegos -- Adekemi Sijuwade 
 * Blair Simmons --  Dom Chang 
 * Sam Chasan -- Jason Yung 
+
+
+### Add Your Homework
+* Andrew Urodov – 
+* Mengzhen Xiao – 
+* Luna Olavarría Gallegos — 
+* Adekemi Sijuwade --
+* Blair Simmons -- 
+* Dom Chang -- 
+* Sam Chasan -- 
+* Jason Yung - 
 
 
 ## Week 3
