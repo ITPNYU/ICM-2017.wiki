@@ -21,6 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 2. READ / WATCH (Nothing required, read or watch what you find most helpful)
    - [Videos 5.1-5.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover functions. If you want to get started on what we'll discuss next week, you can't just yet! There are a 6.x series of videos about objects, but I'm making new tutorials this Friday with something called `classes`.  Last year, I emphasized "JavaScript object literals" and the "JavaScript Constructor function" for making objects, but this is no longer the current way to do object-oriented programming in JS. I'll discuss more about this in class.
+   - [If you skip ahead to objects this is the new syntax for creating classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 
 3. Examples
   - p5.js editor
