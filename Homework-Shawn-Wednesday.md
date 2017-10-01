@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
 * Shawn Van Every -- [blog post](url to blog), [Fun Stuff](http://alpha.editor.p5js.org/shawn/sketches/ryDzLPFjb), [!Full Waste Func - Bouncing ball functions](http://alpha.editor.p5js.org/shawn/sketches/H1AOkmgsb), [Optimal States - Each Screen in a function](http://alpha.editor.p5js.org/shawn/sketches/SylPqwKib) -- any other comments
+* Shawn Van Every -- [Rethinking Programming](http://heng.hosting.nyu.edu/icm/icm-week-4-rethinking-programming/)
 
 
 # Week 3
