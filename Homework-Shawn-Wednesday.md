@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
 
 #### Questions ([example questions](Example-Questions))
+* Heng Tang -- Are there any basic rules to determine the efficiency of a program? Say there are two blocks of code (different structures) that do the identical task, how can we tell which runs faster? 
 
 #### Homework Links
 * Shawn Van Every -- [blog post](url to blog), [Fun Stuff](http://alpha.editor.p5js.org/shawn/sketches/ryDzLPFjb), [!Full Waste Func - Bouncing ball functions](http://alpha.editor.p5js.org/shawn/sketches/H1AOkmgsb), [Optimal States - Each Screen in a function](http://alpha.editor.p5js.org/shawn/sketches/SylPqwKib) -- any other comments
