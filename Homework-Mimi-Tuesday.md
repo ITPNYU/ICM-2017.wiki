@@ -30,6 +30,8 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Haiyi Huang -- [Organizing Functions in p5.js](http://www.haiyihuangblog.com/2017/10/02/organizing-functions-in-p5-js/), [Interactive Bouncing Balls](http://alpha.editor.p5js.org/haiyiii/sketches/ryg9cdkg3Z) -- any other comments
+   * Beverly Chou -- [ICM Week 4](https://beverlychou.com/itp/2017/10/01/icm-week-4/), [Underwater Scene](https://alpha.editor.p5js.org/bevchou/sketches/S1DejF6iZ)
+
 ***
 
 ## Week 3
