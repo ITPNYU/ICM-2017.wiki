@@ -27,10 +27,9 @@
    * Your question here.
    * How to initiate variables within a loop for use outside of the loop?  I would like to make several ball object-literals inside of a for loop.
 
-
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-
+   * Haiyi Huang -- [Organizing Functions in p5.js](http://www.haiyihuangblog.com/2017/10/02/organizing-functions-in-p5-js/), [Interactive Bouncing Balls](http://alpha.editor.p5js.org/haiyiii/sketches/ryg9cdkg3Z) -- any other comments
 ***
 
 ## Week 3
