@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 # Week 3
 * Chengtao
 * MH
-* Ellen
+* Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/B1rOsZy3Z), [Blog Post](https://ellennickles.com/itpblog/2017/9/30/week-4-functions)
 * Keerthana
 * Chelsea
 * Kai-Che
