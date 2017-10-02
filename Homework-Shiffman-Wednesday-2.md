@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
 * Shawn, 
 * Erin
-* Fanchi
+* Fanchi [ the Eyeball nightmare ] (http://alpha.editor.p5js.org/rumexinaction/sketches/rknO-Xg3b)
 * Sandy [iPhone Unlocked!](http://alpha.editor.p5js.org/yhh305/sketches/By_YE7lh-)
 * Lauren
 * Nicolas
