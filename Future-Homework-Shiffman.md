@@ -1,23 +1,46 @@
-## Week 4
+## Week 5
 
-1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more):
-     - Break code out of `setup()` and `draw()` into functions.
-     - Use a function to draw a complex design ([like this](https://alpha.editor.p5js.org/projects/rylf4S5K6)) multiple times with different arguments.
-     - Write a function to that returns the result of a mathematical operation that you need to do several times in your code.  
+###  Read / Watch
+* [Video links coming soon]
+* Next week we'll be covering the p5.js DOM library.  If you want to get a head start take a look at
+   * [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+   * p5.dom section of Chapter 13 in Getting Started with P5.js
+   * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
-2. [An optional quiz](https://itpnyu.github.io/ICM-Quizzes/week4-functions) to test your knowledge if you like.
+### Do
+2. Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
+   1. Write a class with a constructor function and generate one single object.
+   2. Put one or more functions in the class function and call them on the object.
+   3. Try making two objects without an array.  Can you make them different?
+   4. Duplicate the object using an array and make as many as you like!
 
-2. READ / WATCH (Nothing required, read or watch what you find most helpful)
-   - [Videos 5.1-5.4](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover functions. If you want to get started on what we'll discuss next week, you can't just yet! There are a 6.x series of videos about objects, but I'm making new tutorials this Friday with something called `classes`.  Last year, I emphasized "JavaScript object literals" and the "JavaScript Constructor function" for making objects, but this is no longer the current way to do object-oriented programming in JS. I'll discuss more about this in class.
+In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
 
-3. Examples
-  - p5.js editor
-    - [bouncing ball with functions example](https://alpha.editor.p5js.org/projects/H1Oq4qta)
-    - [dice no functions example](https://alpha.editor.p5js.org/projects/ryx70m5tT)
-    - [dice w/ functions example](https://alpha.editor.p5js.org/projects/S1R44qtT)
-    - [robots from Getting Started](https://alpha.editor.p5js.org/projects/rylf4S5K6)
-    - [implementing distance function example](https://alpha.editor.p5js.org/projects/HJgR7UcKa)
-    - [recursion](https://alpha.editor.p5js.org/projects/Hyevi8ct6)
-    - [bouncing ball object class](COMING SOON)
-    - [examples from Getting Started with p5.js](https://github.com/lmccart/gswp5.js-code/tree/master/09_Functions)
-    - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
+```javascript
+function draw() {
+  background(0);
+
+  // A single object
+  apple.chop();
+  // Another object
+  orange.peel();
+
+  // Calling a function on all of the objects in an array
+  for (var i = 0; i < grapes.length; i++) {
+    grapes[i].pluck();
+  }
+}
+```
+### Example Code and Quiz
+  * [Code from videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  * [Learning Processing in p5.js](https://github.com/shiffman/LearningProcessing-p5.js): Chapters 8-9
+  * examples (in editor)
+      * [Two Gravity Ball Objects](http://alpha.editor.p5js.org/projects/SyNeazcR)
+      * [A Snake Following the Mouse](http://alpha.editor.p5js.org/projects/Sy1ECGcA)
+      * [Two Snake Objects](http://alpha.editor.p5js.org/projects/ry8kMm9A)
+      * [Interactive Stripes](http://alpha.editor.p5js.org/projects/SJRI1mqC)
+      * [MousePressed Adding New Gravity Ball Objects](http://alpha.editor.p5js.org/projects/SJysg7c0)
+      * [MousePressed Adding New Images](http://alpha.editor.p5js.org/projects/HJvzCr90)
+      * [An Array of Buttons](http://alpha.editor.p5js.org/projects/ByLFGX5R)
+      * [Checking Objects Intersection](http://alpha.editor.p5js.org/projects/BJEYSU90)
+  * [Optional quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
