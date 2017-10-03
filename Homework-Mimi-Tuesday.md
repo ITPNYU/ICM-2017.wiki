@@ -29,6 +29,7 @@
    * How to have objects interact with each other?  Will I slow down program by looping through an array within a loop through an array?  
    * How to slice while looping? Do I need to update index? 
    * Can an object perform functions on itself without being called? I.E. Could an object change its size if it approached a certain point?
+   * Is it possible to use the function mousePressed in objects?
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
