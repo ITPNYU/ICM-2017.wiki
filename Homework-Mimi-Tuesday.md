@@ -28,6 +28,7 @@
    * How to initiate variables within a loop for use outside of the loop?  I would like to make several ball object-literals inside of a for loop.
    * How to have objects interact with each other?  Will I slow down program by looping through an array within a loop through an array?  
    * How to slice while looping? Do I need to update index? 
+   * Can an object perform functions on itself without being called? I.E. Could an object change its size if it approached a certain point?
 
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
