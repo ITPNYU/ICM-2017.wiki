@@ -49,6 +49,7 @@
   * Effy Fan -- [ICM week 4](https://effyfan.wordpress.com/2017/10/03/icm-week4/), [Leaf Object](https://alpha.editor.p5js.org/effyfan/sketches/SyAvHv_oW)
   * Simon Jensen -- [ICM week 4](http://www.simonmarqvard.com/2017/10/03/icm-week-4-functions-and-objects/), [PONG](https://alpha.editor.p5js.org/Simonmarqvard/sketches/rysMiQ-3W)
   * Stephanie Hagemeister -- [ICM Week 4](http://www.itpsteph.com/2017/10/03/memories-in-time/), [Memories in Time](http://alpha.editor.p5js.org/stephanierenee/sketches/H1srQten-)
+* Azalea Vaseghi -- [Make it Raaaaaaiiiiin reworked](http://alpha.editor.p5js.org/avaseghi/sketches/HyPPXVbnW)
 
 
 ***
