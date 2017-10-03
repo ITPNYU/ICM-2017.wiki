@@ -34,7 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can you simplify when calling many versions of your function in draw? (e.g. a canvas with 50 robots)
 
 #### Homework Links
-* Shawn, 
+* Shawn -- [jumping bowls](http://alpha.editor.p5js.org/ShawnMa/sketches/SyB9yqWnb)
 * Erin
 * Fanchi [the Eyeball nightmare](http://alpha.editor.p5js.org/rumexinaction/sketches/rknO-Xg3b)
 * Sandy [iPhone Unlocked!](http://alpha.editor.p5js.org/yhh305/sketches/By_YE7lh-)
