@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Keerthana
 * Chelsea
 * Kai-Che
-* Ayal - [My Sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/BJwVb-jjZ)
+* Ayal - [My Sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/BJwVb-jjZ), [Blog Post](http://www.ayalrosenberg.com/2017/10/03/class-4-functions/)
 * Gabriel
 * Kellee
 * Elizabeth
