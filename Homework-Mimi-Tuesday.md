@@ -8,7 +8,9 @@
       2. Put one or more functions in the object.
       3. Try manually making two objects.
       4. Duplicate the object using an array and make as many as you like!
-      5. Challenge: Have your objects "communicate" with each other in some way.
+   - If you are already working with classes/objects and arrays:
+      1. Re-organize / break-down your classes into the "smallest functional units" possible.
+      1. Try different ways to have your objects "communicate" with each other in some way.
    - In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
 
 ```javascript
