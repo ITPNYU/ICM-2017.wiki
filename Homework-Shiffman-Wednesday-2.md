@@ -31,13 +31,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * question, name (if you don't mind!)
+* Can you simplify when calling many versions of your function in draw? (e.g. a canvas with 50 robots)
 
 #### Homework Links
 * Shawn, 
 * Erin
 * Fanchi [the Eyeball nightmare](http://alpha.editor.p5js.org/rumexinaction/sketches/rknO-Xg3b)
 * Sandy [iPhone Unlocked!](http://alpha.editor.p5js.org/yhh305/sketches/By_YE7lh-)
-* Lauren
+* Lauren-- [Refactoring Party Blog](http://itp.laurenrace.life/2017/09/29/icm-refactoring-party-in-p5-js/), [Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/HJQlL6tjb)
 * Nicolas
 * Tee
 * Vince
