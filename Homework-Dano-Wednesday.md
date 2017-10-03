@@ -49,7 +49,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Adekemi Sijuwade --
 * Blair Simmons -- 
 * Dom Chang -- 
-* Sam Chasan -- 
+* Sam Chasan -- [Blog](http://www.samuelchasan.com/icm/2017/10/3/object-oriented-programming), [Party Confetti](http://alpha.editor.p5js.org/samchasan/sketches/ryJmJrlhZ), [Raindropjects](http://alpha.editor.p5js.org/samchasan/sketches/B1Zb42AoZ)
 * Jason Yung - 
 
 
