@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 
 ### Add Your Homework
-* Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Bk-elNlnb)
+* Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Bk-elNlnb), [Blog](https://medium.com/@itpfall2017a/help-mark-escape-pixels-77045727d72)
 * Mengzhen Xiao – 
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade --
