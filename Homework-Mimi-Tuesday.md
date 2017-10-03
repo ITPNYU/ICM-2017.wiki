@@ -45,7 +45,7 @@
    * Yifan Liu -- [ICM Week 4](https://wp.nyu.edu/yifan_liu/2017/10/03/icm-week-4/), [Play Button Edited](http://alpha.editor.p5js.org/YifanLiu/sketches/ByPmX3xhb)
    * Marco Wylie -- [ICM Week 4](http://www.chattinoutloud.com/2017/10/02/icm-week-4-the-struggle-is-real/), [Hygienic Spinnn] (http://alpha.editor.p5js.org/marcowylie/sketches/Hytoi6Tqb)
   * Aidan Nelson -- [W4: Functions in Objects](http://www.aidanjnelson.com/2017/10/03/icm-week-4-bouncing-and-disappearing-balloons/), [Disappearing Balls!](http://alpha.editor.p5js.org/AidanNelson/sketches/S1O5Xven-)
- 
+  * Effy Fan -- [ICM week 4](https://effyfan.wordpress.com/2017/10/03/icm-week4/), [Leaf Object](https://alpha.editor.p5js.org/effyfan/sketches/SyAvHv_oW)
 
 
 ***
