@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     - [Learning Processing examples ported to p5.js](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp07_functions)
 
 #### Questions ([example questions](Example-Questions))
-* question, name (if you don't mind!)
+* Can I do a function within a function? Oh really? How?, Ayal 
 
 #### Homework Links
 * Chengtao
