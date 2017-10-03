@@ -38,6 +38,8 @@
    * Jesse Simpson -- [ICM Week 4](https://jessesimpson.tumblr.com/post/165994250129/refactor-functions), [refactor-functions](https://alpha.editor.p5js.org/jps723/sketches/BJVIZtg3b)
    * Chengchao Zhu -- [ICM Week 4](http://www.chengchao.tech/2017/09/30/icm-week4/), [slider](http://alpha.editor.p5js.org/ChaoChris/sketches/BJcUZG8sb)
    * Eva Chen -- [ICM Week 4](https://wp.nyu.edu/evachen/2017/10/03/icm-week4-bouncing-ball-game/), [Bouncing ball game](http://alpha.editor.p5js.org/EvaYipeng/sketches/r1s4nYxhW)
+   * Kimberly Lin -- [ICM Week 4](http://www.madbunnykim.com/2017/10/03/icm-week-4/#more-280), [Fish tank rework](http://alpha.editor.p5js.org/madbunnykim/sketches/SJXLaOx2b)
+
 
 
 ***
