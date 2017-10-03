@@ -43,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gabriel
 * Kellee
 * Elizabeth
-* Yang - [Dodge Game Reorganized](http://alpha.editor.p5js.org/yangyang/sketches/HJXf1Zg2W)
+* Yang - [Dodge Game Reorganized](http://alpha.editor.p5js.org/yangyang/sketches/HJXf1Zg2W), [Play in Full Screen](http://alpha.editor.p5js.org/full/HJXf1Zg2W);
 * Anita 
 * Roland
 * Ella 
