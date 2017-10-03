@@ -34,6 +34,7 @@
    * Joohyun Park -- [ICM Week4](http://www.parkjoohyun.com/2017/10/02/week-4-re-organize/), [eye origins](http://alpha.editor.p5js.org/JoohyunPark/sketches/BJ9QoEknW)
    * Yeonhee Lee -- [ICM Week 4](http://www.yeonheelee.com/icm-week-4/), [Plum Blossom](http://alpha.editor.p5js.org/yeony102/sketches/Hym9J93oZ)
    * Hye Ryeong Shin -- [ICM Week 4: Functions](https://hrs284.tumblr.com/post/165979994896/icm-week-4-functions), [Dancing Owls](http://alpha.editor.p5js.org/hyershin/sketches/rk8CXQJ3-)
+   * Jesse Simpson -- [ICM Week 4](https://jessesimpson.tumblr.com/post/165994250129/refactor-functions), [refactor-functions](https://alpha.editor.p5js.org/jps723/sketches/BJVIZtg3b)
 
 
 ***
