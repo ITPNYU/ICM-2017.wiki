@@ -32,6 +32,7 @@
    * Haiyi Huang -- [Organizing Functions in p5.js](http://www.haiyihuangblog.com/2017/10/02/organizing-functions-in-p5-js/), [Interactive Bouncing Balls](http://alpha.editor.p5js.org/haiyiii/sketches/ryg9cdkg3Z) -- any other comments
    * Beverly Chou -- [ICM Week 4](https://beverlychou.com/itp/2017/10/01/icm-week-4/), [Underwater Scene](https://alpha.editor.p5js.org/bevchou/sketches/S1DejF6iZ)
    * Joohyun Park -- [ICM Week4](http://www.parkjoohyun.com/2017/10/02/week-4-re-organize/), [eye origins](http://alpha.editor.p5js.org/JoohyunPark/sketches/BJ9QoEknW)
+   * Yeonhee Lee -- [ICM Week 4](http://www.yeonheelee.com/icm-week-4/), [Plum Blossom](http://alpha.editor.p5js.org/yeony102/sketches/Hym9J93oZ)
 ***
 
 ## Week 3
