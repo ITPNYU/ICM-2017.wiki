@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Meicheng [GET Fat](https://alpha.editor.p5js.org/mj1999/sketches/H1GlTDMn-)
 * Mai -- [Peachy Hospital](http://alpha.editor.p5js.org/mai/sketches/r142Mtg3Z)
 * YuHao [Rotating Lines in Circles](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HkmJOjW3-)
-* Phil [OOP Challenge](http://www.dongphilyoo.com/blog/itp/icm/icm-week4-p5-js-code-refactoring-in-oop/)
+* Phil [OOP Challenge](http://www.dongphilyoo.com/blog/itp/icm/icm-week4-p5-js-code-refactoring-in-oop/) / [Sketch](http://alpha.editor.p5js.org/dongphilyoo/sketches/SJh9lpZhZ)
 * Yinghua [Yayoi's pumpkin that losts its dots...because Yinghua is while (i < 100) { print("very "); i++]} frustrated with adding the dots on...](https://alpha.editor.p5js.org/yy909/sketches/S1aIpof2b)
 * Nicolas [button](http://alpha.editor.p5js.org/nicosanin/sketches/HklBzNDsZ)
 
