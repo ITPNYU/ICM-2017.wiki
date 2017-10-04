@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
 * Chengtao - [Blog Post](http://www.chengtaoyi.com/computational-media/2017/10/2/week-04-homework-function-and-object),[Reorganized](http://alpha.editor.p5js.org/PeachYi/sketches/ByF-vw_jZ), [My Sketch2](http://alpha.editor.p5js.org/PeachYi/sketches/ryeT0lJ3-)
-* MH
+* MH - [My Sketch](https://alpha.editor.p5js.org/mhrahmani/sketches/S10Xn8z2W), [Blog Post](https://itp.mhrahmani.com/posts/bouncing-balls-with-objects/)
 * Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/B1rOsZy3Z), [Blog Post](https://ellennickles.com/itpblog/2017/9/30/week-4-functions)
 * Keerthana
 * Chelsea - (http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/B1kCM__oZ)
