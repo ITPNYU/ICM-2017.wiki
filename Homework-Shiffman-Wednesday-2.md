@@ -34,6 +34,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Can you simplify when calling many versions of your function in draw? (e.g. a canvas with 50 robots)
 * Does Constructor Function prevent to declare variables that store temporary values or mutable values? In my case, other functions in class() couldn't get values from random() which is placed in constructor().
 * I get how to call a simple function like the lollipop, but what about something more complex? How do you call multiple functions? For example, if I wanted to duplicate my robot, will I have to add parameters to each function? (Tee)
+* How to draw a grid of dots that 1. the radius of dots increases from left to right; 2. the radius of dots increases from the top to the middle point and decreases from the middle point to the bottom.
 
 #### Homework Links
 * Shawn -- [jumping bowls](http://alpha.editor.p5js.org/ShawnMa/sketches/SyB9yqWnb),[blog](https://shawnmasite.wordpress.com/2017/10/03/jumping-bowls/)
