@@ -38,7 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * MH
 * Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/B1rOsZy3Z), [Blog Post](https://ellennickles.com/itpblog/2017/9/30/week-4-functions)
 * Keerthana
-* Chelsea
+* Chelsea - (http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/B1kCM__oZ)
 * Kai-Che
 * Ayal - [My Sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/BJwVb-jjZ), [Blog Post](http://www.ayalrosenberg.com/2017/10/03/class-4-functions/)
 * Gabriel - [My Sketch](http://alpha.editor.p5js.org/Brasil.Gabriel/sketches/rJPuLaW3Z), [Blog Post](http://brasilvr.com.br/icm-bouncing-ball-saga-5-ui-slider-part-2/)
