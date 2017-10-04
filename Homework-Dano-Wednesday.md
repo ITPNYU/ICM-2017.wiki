@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Bk-elNlnb), [Blog](https://medium.com/@itpfall2017a/help-mark-escape-pixels-77045727d72)
 * Mengzhen Xiao – 
 * Luna Olavarría Gallegos — 
-* Adekemi Sijuwade --[Luna and Kemi](http://alpha.editor.p5js.org/Kemlove/sketches/rJd5gwZ3b)
+* Adekemi Sijuwade --[Luna and Kemi](http://alpha.editor.p5js.org/Kemlove/sketches/rJd5gwZ3b), [Co-coding with classmate](http://adekemi.itp.afrikatoday.com/blog/co-coding-classmate)
 * Blair Simmons -- 
 * Dom Chang -- 
 * Sam Chasan -- [Blog](http://www.samuelchasan.com/icm/2017/10/3/object-oriented-programming), [Party Confetti](http://alpha.editor.p5js.org/samchasan/sketches/ryJmJrlhZ), [Raindropjects](http://alpha.editor.p5js.org/samchasan/sketches/B1Zb42AoZ)
