@@ -47,6 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Alan Peng -- [Function Practice](http://alpha.editor.p5js.org/boysonhudson/sketches/HJHov2W3W)
 * Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rJ_6Qp-nb  http://alpha.editor.p5js.org/mfuller/sketches/BJpZbQM3b http://alpha.editor.p5js.org/mfuller/sketches/Hy9AP7Mn- http://alpha.editor.p5js.org/mfuller/sketches/SyxrfVz2W
 * Arnav -- [Basic](http://alpha.editor.p5js.org/Arnav/sketches/B1pQCvYo-)
+* Terrick Gutierrez -- (http://alpha.editor.p5js.org/Terrick03/sketches/ByFmfcM3b)
 ## Week 3
 
 #### Assignment
