@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Mai
 * YuHao [Rotating Lines in Circles](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HkmJOjW3-)
 * Phil [OOP Challenge](http://www.dongphilyoo.com/blog/itp/icm/icm-week4-p5-js-code-refactoring-in-oop/)
-* Yinghua [Yayoi's Pumpkin - Frustrated and Incomplete](https://alpha.editor.p5js.org/yy909/sketches/S1aIpof2b)
+* Yinghua [Yayoi's Pumpkin - It's incomplete and Yinghua is veeeeery frustrated](https://alpha.editor.p5js.org/yy909/sketches/S1aIpof2b)
 
 # Week 3
 
