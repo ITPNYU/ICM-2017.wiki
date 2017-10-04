@@ -32,6 +32,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * Can I do a function within a function? Oh really? How?, Ayal 
 * I found creating my own function simplify everything, except when drawing a line many times over within a face. Any advice on drawing a line? Also, is there a way to change the size of something by percentage or ratio? Or does resizing multiple instances of something get easier with objects? - Elizabeth
+* How to draw recursion of triangle? I tried couple times but no luck:(  there's no settled point of a triangle. --Ivy 
+
 
 #### Homework Links
 * Chengtao - [Blog Post](http://www.chengtaoyi.com/computational-media/2017/10/2/week-04-homework-function-and-object),[Reorganized](http://alpha.editor.p5js.org/PeachYi/sketches/ByF-vw_jZ), [My Sketch2](http://alpha.editor.p5js.org/PeachYi/sketches/ryeT0lJ3-)
