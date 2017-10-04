@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kai-Che
 * Ayal - [My Sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/BJwVb-jjZ), [Blog Post](http://www.ayalrosenberg.com/2017/10/03/class-4-functions/)
 * Gabriel - [My Sketch](http://alpha.editor.p5js.org/Brasil.Gabriel/sketches/rJPuLaW3Z), [Blog Post](http://brasilvr.com.br/icm-bouncing-ball-saga-5-ui-slider-part-2/)
-* Kellee
+* Kellee - [My Sketch](http://alpha.editor.p5js.org/kdmassey2/sketches/SJa5GR65b), [Blog Post](https://gist.github.com/Kelsin33/4b63498b150bd9bd053b7cbbc952abf8)
 * Elizabeth - [My Sketch](http://alpha.editor.p5js.org/fergfluff/sketches/H1fBzhZhb), [Blog Post](http://www.itpblogelizabethferguson.com/2017/10/04/class-4-functions-arguments-and-parameters/)
 * Yang - [Dodge Game ADVANCE!!!!!!!](http://alpha.editor.p5js.org/yangyang/sketches/HJXf1Zg2W), [Play in Full Screen](http://alpha.editor.p5js.org/full/HJXf1Zg2W);
 * Anita 
