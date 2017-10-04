@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Huiyi Chen -- [Blog Post](https://chillchillchillblog.wordpress.com/2017/10/04/function-is-great-icm-week-4/), [ITP TV Rearranged with function](http://alpha.editor.p5js.org/Huiyi/sketches/BJf0uhujW)
 * Asha Veeraswamy -- [Blog Post], [Recursive Circles](http://alpha.editor.p5js.org/AshAvenue/sketches/B1ZKDvf3W)
 * Alan Peng -- [Function Practice](http://alpha.editor.p5js.org/boysonhudson/sketches/HJHov2W3W)
+* Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rJ_6Qp-nb  http://alpha.editor.p5js.org/mfuller/sketches/BJpZbQM3b http://alpha.editor.p5js.org/mfuller/sketches/Hy9AP7Mn- http://alpha.editor.p5js.org/mfuller/sketches/SyxrfVz2W
 ## Week 3
 
 #### Assignment
