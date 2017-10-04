@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Questions ([example questions](Example-Questions))
 * question, name (if you don't mind!)
 * Can you simplify when calling many versions of your function in draw? (e.g. a canvas with 50 robots)
+* Does Constructor Function prevent to declare variables that store temporary values or changeable values? In my case, other functions in class() couldn't get values from random() which is placed in constructor().
 
 #### Homework Links
 * Shawn -- [jumping bowls](http://alpha.editor.p5js.org/ShawnMa/sketches/SyB9yqWnb),[blog](https://shawnmasite.wordpress.com/2017/10/03/jumping-bowls/)
