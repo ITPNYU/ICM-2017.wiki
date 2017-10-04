@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nicolas
 * Tee -- [Robot Jordan Mad Hands](http://alpha.editor.p5js.org/TeeReggler/sketches/Skth-dGhW),[blog](http://www.iamreggler.com/week-4-re-organizing-your-code/)
 * Vince [Fractical Icecream](https://alpha.editor.p5js.org/full/HyJ6E-Mh-)
-* Tong
+* Tong -- [Illusion balls](https://alpha.editor.p5js.org/tongwu_/sketches/rk--rbOs-)
 * Ruilin [An Owl and Bubbles](http://alpha.editor.p5js.org/Really/sketches/BJg5PcZnb)
 * Meicheng [GET Fat](https://alpha.editor.p5js.org/mj1999/sketches/H1GlTDMn-)
 * Mai
