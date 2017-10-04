@@ -44,7 +44,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Carrie Wang -- [Blog Post](http://carriesijiawang.com/mass-surveillance-projects-around-the-world/), [Mass Surveillance](http://alpha.editor.p5js.org/re7l/sketches/Hyudwe9iZ)
 * Huiyi Chen -- [Blog Post](https://chillchillchillblog.wordpress.com/2017/10/04/function-is-great-icm-week-4/), [ITP TV Rearranged with function](http://alpha.editor.p5js.org/Huiyi/sketches/BJf0uhujW)
 * Asha Veeraswamy -- [Blog Post], [Recursive Circles](http://alpha.editor.p5js.org/AshAvenue/sketches/B1ZKDvf3W)
-# Week 3
+* Alan Peng -- [Function Practice](http://alpha.editor.p5js.org/boysonhudson/sketches/HJHov2W3W)
+## Week 3
 
 #### Assignment
 1. In general this week, you should work with rule-based animation, motion, and interaction.  You can use the ideas below or invent your own assignment.  Start by working in pairs/groups as determined in class.  Try pair programming, 1 person at keyboard, the other keeping overall picture.  Can you divide an idea into two parts and combine those parts?  Can you swap sketches and riff of of your partner's work? You can post together or break off and complete the assignment individually.
