@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yang - [Dodge Game ADVANCE!!!!!!!](http://alpha.editor.p5js.org/yangyang/sketches/HJXf1Zg2W), [Play in Full Screen](http://alpha.editor.p5js.org/full/HJXf1Zg2W);
 * Anita 
 * Roland
-* Ella 
+* Ella - [My Sketch](http://alpha.editor.p5js.org/ellacyt/sketches/Bk8LxyG3-), [Blog Post](http://www.ellachung.tech/2017/10/04/week-4-function-and-object/);
 * Ilana
 * Ivy 
 
