@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lauren-- [Refactoring Party Blog](http://itp.laurenrace.life/2017/09/29/icm-refactoring-party-in-p5-js/), [Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/HJQlL6tjb)
 * Nicolas
 * Tee
-* Vince [Fractical Icecream](http://alpha.editor.p5js.org/projects/H1LXU9ah)
+* Vince [Fractical Icecream](http://alpha.editor.p5js.org/full/H1LXU9ah)
 * Tong
 * Ruilin [An Owl and Bubbles](http://alpha.editor.p5js.org/Really/sketches/BJg5PcZnb)
 * Meicheng
