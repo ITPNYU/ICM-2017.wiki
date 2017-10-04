@@ -37,7 +37,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Homework Links
 * Shawn -- [jumping bowls](http://alpha.editor.p5js.org/ShawnMa/sketches/SyB9yqWnb),[blog](https://shawnmasite.wordpress.com/2017/10/03/jumping-bowls/)
-* Erin
+* Erin [Painstaking Ceremony}(http://alpha.editor.p5js.org/Nire/sketches/Sk7_Wge3b)
 * Fanchi [the Eyeball nightmare](http://alpha.editor.p5js.org/rumexinaction/sketches/HyyCvcZ3Z)
 * Sandy [iPhone Unlocked!](http://alpha.editor.p5js.org/yhh305/sketches/By_YE7lh-)
 * Lauren-- [Refactoring Party Blog](http://itp.laurenrace.life/2017/09/29/icm-refactoring-party-in-p5-js/), [Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/HJQlL6tjb)
