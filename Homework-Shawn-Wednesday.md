@@ -38,6 +38,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Heng Tang -- [Rethinking Programming](http://www.stardusteleven.com/2017/10/01/icm-week-4-rethinking-programming/), [Random Shapes Remastered with Functions](http://alpha.editor.p5js.org/Normandanny/sketches/rJGhat0oZ)
 * Jenna Xu -- [Blog Post](http://www.xujenna.com/itp_blog/2017/09/28/icm-werk-werk-werk-werk-werk-werk/), [Modularized Gameboy](https://alpha.editor.p5js.org/xujenna/sketches/ByxUjKKsW)
 * Lu Wang -- [Blog Post](http://wangluapplication.wixsite.com/iticm/single-post/2017/10/04/Code-arranging-using-function), [washing with function](http://alpha.editor.p5js.org/techlu/sketches/H1AupC-nb)
+* Stephanie Paige -- [BlogPostSoonCome]() [Confetti Party](https://alpha.editor.p5js.org/stephaniepaige/sketches/rJXAsJz3Z)
 
 
 # Week 3
