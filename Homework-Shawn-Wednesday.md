@@ -32,6 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * Heng Tang -- Are there any basic rules to determine the efficiency of a program? Say there are two blocks of code (different structures) that do the identical task, how can we tell which runs faster? 
+* Carrie -- Why can't I share fullscreen?
 
 #### Homework Links
 * Shawn Van Every -- [blog post](url to blog), [Fun Stuff](http://alpha.editor.p5js.org/shawn/sketches/ryDzLPFjb), [!Full Waste Func - Bouncing ball functions](http://alpha.editor.p5js.org/shawn/sketches/H1AOkmgsb), [Optimal States - Each Screen in a function](http://alpha.editor.p5js.org/shawn/sketches/SylPqwKib) -- any other comments
@@ -40,6 +41,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lu Wang -- [Blog Post](http://wangluapplication.wixsite.com/iticm/single-post/2017/10/04/Code-arranging-using-function), [washing with function](http://alpha.editor.p5js.org/techlu/sketches/H1AupC-nb)
 * Stephanie Paige -- [Issa Confetti Party BlogPost](https://wp.nyu.edu/skyfullof_sp/2017/10/04/issa-confetti-party/), [Confetti Party](https://alpha.editor.p5js.org/stephaniepaige/sketches/rJXAsJz3Z)
 * James Huang -- [Blog Post](http://www.jhjameshuang.com/blog/icm/function/), [Traffic Light](https://alpha.editor.p5js.org/pondjames007/sketches/H1dddT1h-)
+* Carrie Wang -- [Blog Post](http://carriesijiawang.com/mass-surveillance-projects-around-the-world/), [Mass Surveillance](http://alpha.editor.p5js.org/re7l/sketches/Hyudwe9iZ)
 
 # Week 3
 
