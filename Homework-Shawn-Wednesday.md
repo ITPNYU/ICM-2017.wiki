@@ -43,6 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * James Huang -- [Blog Post](http://www.jhjameshuang.com/blog/icm/function/), [Traffic Light](https://alpha.editor.p5js.org/pondjames007/sketches/H1dddT1h-)
 * Carrie Wang -- [Blog Post](http://carriesijiawang.com/mass-surveillance-projects-around-the-world/), [Mass Surveillance](http://alpha.editor.p5js.org/re7l/sketches/Hyudwe9iZ)
 * Huiyi Chen -- [Blog Post](https://chillchillchillblog.wordpress.com/2017/10/04/function-is-great-icm-week-4/), [ITP TV Rearranged with function](http://alpha.editor.p5js.org/Huiyi/sketches/BJf0uhujW)
+* Asha Veeraswamy -- [Blog Post], [Recursive Circles](http://alpha.editor.p5js.org/AshAvenue/sketches/B1ZKDvf3W)
 # Week 3
 
 #### Assignment
