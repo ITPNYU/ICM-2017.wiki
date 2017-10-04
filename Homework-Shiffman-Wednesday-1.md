@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Roland [sketch simple](http://alpha.editor.p5js.org/rollasoul/sketches/HkZFBfzh-), [original sketch](http://alpha.editor.p5js.org/rollasoul/sketches/rJjeYpuiZ), [blog-post](http://ouiouioui.space/itp/2017/10/4/icm-4-functions-objects);
 * Ella - [My Sketch](http://alpha.editor.p5js.org/ellacyt/sketches/Bk8LxyG3-), [Blog Post](http://www.ellachung.tech/2017/10/04/week-4-function-and-object/);
 * Ilana
-* Ivy -[My Sketch] (http://alpha.editor.p5js.org/xmhany/sketches/ryQT4g13Z)
+* Ivy -[My Sketch] (http://alpha.editor.p5js.org/xmhany/sketches/ryQT4g13Z), [Blog Post](https://wp.nyu.edu/ivycookiemonster/2017/10/04/icm-integrate-functions-w4/);
 
 
 # Week 3
