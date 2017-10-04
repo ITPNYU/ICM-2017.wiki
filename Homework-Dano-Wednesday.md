@@ -50,7 +50,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Blair Simmons -- 
 * Dom Chang -- 
 * Sam Chasan -- [Blog](http://www.samuelchasan.com/icm/2017/10/3/object-oriented-programming), [Party Confetti](http://alpha.editor.p5js.org/samchasan/sketches/ryJmJrlhZ), [Raindropjects](http://alpha.editor.p5js.org/samchasan/sketches/B1Zb42AoZ)
-* Jason Yung - 
+* Jason Yung - http://itp.jasonyung.ca/2017/10/04/icm-homework-week4/
 
 
 ## Week 3
