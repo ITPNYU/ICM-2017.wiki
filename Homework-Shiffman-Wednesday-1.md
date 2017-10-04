@@ -46,7 +46,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Elizabeth - [My Sketch](http://alpha.editor.p5js.org/fergfluff/sketches/H1fBzhZhb), [Blog Post](http://www.itpblogelizabethferguson.com/2017/10/04/class-4-functions-arguments-and-parameters/)
 * Yang - [Dodge Game ADVANCE!!!!!!!](http://alpha.editor.p5js.org/yangyang/sketches/HJXf1Zg2W), [Play in Full Screen](http://alpha.editor.p5js.org/full/HJXf1Zg2W);
 * Anita [sketch](https://alpha.editor.p5js.org/Anita1nyu/sketches/B1fZtxzhb), [my blog](https://wp.nyu.edu/anita17/2017/10/03/icm-04-2/)
-* Roland [sketch simple](http://alpha.editor.p5js.org/rollasoul/sketches/HkZFBfzh-), [original sketch](http://alpha.editor.p5js.org/rollasoul/sketches/rJjeYpuiZ), [blog-post](http://alpha.editor.p5js.org/rollasoul/sketches/rJjeYpuiZ);
+* Roland [sketch simple](http://alpha.editor.p5js.org/rollasoul/sketches/HkZFBfzh-), [original sketch](http://alpha.editor.p5js.org/rollasoul/sketches/rJjeYpuiZ), [blog-post](http://ouiouioui.space/itp/2017/10/4/icm-4-functions-objects);
 * Ella - [My Sketch](http://alpha.editor.p5js.org/ellacyt/sketches/Bk8LxyG3-), [Blog Post](http://www.ellachung.tech/2017/10/04/week-4-function-and-object/);
 * Ilana
 * Ivy 
