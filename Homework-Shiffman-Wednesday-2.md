@@ -33,6 +33,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * question, name (if you don't mind!)
 * Can you simplify when calling many versions of your function in draw? (e.g. a canvas with 50 robots)
 * Does Constructor Function prevent to declare variables that store temporary values or mutable values? In my case, other functions in class() couldn't get values from random() which is placed in constructor().
+* I get how to call a simple function like the lollipop, but what about something more complex? How do you call multiple functions? For example, if I wanted to duplicate my robot, will I have to add parameters to each function? (Tee)
 
 #### Homework Links
 * Shawn -- [jumping bowls](http://alpha.editor.p5js.org/ShawnMa/sketches/SyB9yqWnb),[blog](https://shawnmasite.wordpress.com/2017/10/03/jumping-bowls/)
@@ -41,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sandy [iPhone Unlocked!](http://alpha.editor.p5js.org/yhh305/sketches/By_YE7lh-)
 * Lauren-- [Refactoring Party Blog](http://itp.laurenrace.life/2017/09/29/icm-refactoring-party-in-p5-js/), [Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/HJQlL6tjb)
 * Nicolas
-* Tee
+* Tee -- [Robot Jordan Mad Hands](http://alpha.editor.p5js.org/TeeReggler/sketches/Skth-dGhW),[blog]http://www.iamreggler.com/week-4-re-organizing-your-code/
 * Vince [Fractical Icecream](https://alpha.editor.p5js.org/full/HyJ6E-Mh-)
 * Tong
 * Ruilin [An Owl and Bubbles](http://alpha.editor.p5js.org/Really/sketches/BJg5PcZnb)
