@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Meicheng
 * Mai
 * YuHao
-* Phil
+* Phil [OOP Challenge](http://www.dongphilyoo.com/blog/itp/icm/icm-week4-p5-js-code-refactoring-in-oop/)
 * Yinghua
 
 # Week 3
