@@ -31,6 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * Can I do a function within a function? Oh really? How?, Ayal 
+* I found creating my own function simplify everything, except when drawing a line many times over within a face. Any advice on drawing a line? Also, is there a way to change the size of something by percentage or ratio? Or does resizing multiple instances of something get easier with objects? - Elizabeth
 
 #### Homework Links
 * Chengtao - [Blog Post](http://www.chengtaoyi.com/computational-media/2017/10/2/week-04-homework-function-and-object),[Reorganized](http://alpha.editor.p5js.org/PeachYi/sketches/ByF-vw_jZ), [My Sketch2](http://alpha.editor.p5js.org/PeachYi/sketches/ryeT0lJ3-)
@@ -42,7 +43,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ayal - [My Sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/BJwVb-jjZ), [Blog Post](http://www.ayalrosenberg.com/2017/10/03/class-4-functions/)
 * Gabriel
 * Kellee
-* Elizabeth
+* Elizabeth - [My Sketch](http://alpha.editor.p5js.org/fergfluff/sketches/H1fBzhZhb), [Blog Post](http://www.itpblogelizabethferguson.com/2017/10/04/class-4-functions-arguments-and-parameters/)
 * Yang - [Dodge Game ADVANCE!!!!!!!](http://alpha.editor.p5js.org/yangyang/sketches/HJXf1Zg2W), [Play in Full Screen](http://alpha.editor.p5js.org/full/HJXf1Zg2W);
 * Anita 
 * Roland
