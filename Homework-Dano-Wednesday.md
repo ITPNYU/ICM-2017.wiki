@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Add Your Homework
 * Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Bk-elNlnb), [Blog](https://medium.com/@itpfall2017a/help-mark-escape-pixels-77045727d72)
 * Mengzhen Xiao – [Star Wars](https://alpha.editor.p5js.org/amyxiao/sketches/S1qEhKf2Z), [Blog](https://www.mengzhenxiao.com/single-post/2017/10/04/A-StarWars-Game)
-* Luna Olavarría Gallegos — 
+* Luna Olavarría Gallegos — [Blog](https://wp.nyu.edu/luna/2017/09/29/functions/), [Coding with Kemi](http://alpha.editor.p5js.org/luna.og/sketches/Bk2x-hz3b), [Spiral Function](http://alpha.editor.p5js.org/luna.og/sketches/HyTywte3W) 
 * Adekemi Sijuwade --[Luna and Kemi](http://alpha.editor.p5js.org/Kemlove/sketches/rJd5gwZ3b), [Co-coding with classmate](http://adekemi.itp.afrikatoday.com/blog/co-coding-classmate)
 * Blair Simmons -- 
 * Dom Chang -- 
