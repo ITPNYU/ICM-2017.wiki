@@ -47,7 +47,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruilin [An Owl and Bubbles](http://alpha.editor.p5js.org/Really/sketches/BJg5PcZnb)
 * Meicheng [GET Fat](https://alpha.editor.p5js.org/mj1999/sketches/H1GlTDMn-)
 * Mai
-* YuHao
+* YuHao [Rotating Lines in Circles] (http://alpha.editor.p5js.org/yuhaokosteven/sketches/HkmJOjW3-)
 * Phil [OOP Challenge](http://www.dongphilyoo.com/blog/itp/icm/icm-week4-p5-js-code-refactoring-in-oop/)
 * Yinghua
 
