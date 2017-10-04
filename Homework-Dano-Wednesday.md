@@ -48,7 +48,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luna Olavarría Gallegos — [Blog](https://wp.nyu.edu/luna/2017/09/29/functions/), [Coding with Kemi](http://alpha.editor.p5js.org/luna.og/sketches/Bk2x-hz3b), [Spiral Function](http://alpha.editor.p5js.org/luna.og/sketches/HyTywte3W) 
 * Adekemi Sijuwade --[Luna and Kemi](http://alpha.editor.p5js.org/Kemlove/sketches/rJd5gwZ3b), [Co-coding with classmate](http://adekemi.itp.afrikatoday.com/blog/co-coding-classmate)
 * Blair Simmons -- 
-* Dom Chang -- [Revisions](https://patchbae.github.io/Revisions/
+* Dom Chang -- [Revisions](https://patchbae.github.io/Revisions/)
 * Sam Chasan -- [Blog](http://www.samuelchasan.com/icm/2017/10/3/object-oriented-programming), [Party Confetti](http://alpha.editor.p5js.org/samchasan/sketches/ryJmJrlhZ), [Raindropjects](http://alpha.editor.p5js.org/samchasan/sketches/B1Zb42AoZ)
 * Jason Yung - http://itp.jasonyung.ca/2017/10/04/icm-homework-week4/
 
