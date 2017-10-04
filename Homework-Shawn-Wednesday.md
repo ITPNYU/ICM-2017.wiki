@@ -36,6 +36,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Homework Links
 * Shawn Van Every -- [blog post](url to blog), [Fun Stuff](http://alpha.editor.p5js.org/shawn/sketches/ryDzLPFjb), [!Full Waste Func - Bouncing ball functions](http://alpha.editor.p5js.org/shawn/sketches/H1AOkmgsb), [Optimal States - Each Screen in a function](http://alpha.editor.p5js.org/shawn/sketches/SylPqwKib) -- any other comments
 * Heng Tang -- [Rethinking Programming](http://www.stardusteleven.com/2017/10/01/icm-week-4-rethinking-programming/), [Random Shapes Remastered with Functions](http://alpha.editor.p5js.org/Normandanny/sketches/rJGhat0oZ)
+* Jenna Xu -- [Blog Post](http://www.xujenna.com/itp_blog/2017/09/28/icm-werk-werk-werk-werk-werk-werk/), [Modularized Gameboy](https://alpha.editor.p5js.org/xujenna/sketches/ByxUjKKsW)
 
 
 # Week 3
