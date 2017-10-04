@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * YuHao [Rotating Lines in Circles](http://alpha.editor.p5js.org/yuhaokosteven/sketches/HkmJOjW3-)
 * Phil [OOP Challenge](http://www.dongphilyoo.com/blog/itp/icm/icm-week4-p5-js-code-refactoring-in-oop/)
 * Yinghua [Yayoi's pumpkin that losts its dots...because Yinghua is while (i < 100) { print("very "); i++]} frustrated with adding the dots on...](https://alpha.editor.p5js.org/yy909/sketches/S1aIpof2b)
+* Nicolas [button](http://alpha.editor.p5js.org/nicosanin/sketches/HklBzNDsZ)
 
 # Week 3
 
