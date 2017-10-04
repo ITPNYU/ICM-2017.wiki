@@ -42,7 +42,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sandy [iPhone Unlocked!](http://alpha.editor.p5js.org/yhh305/sketches/By_YE7lh-)
 * Lauren-- [Refactoring Party Blog](http://itp.laurenrace.life/2017/09/29/icm-refactoring-party-in-p5-js/), [Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/HJQlL6tjb)
 * Nicolas
-* Tee -- [Robot Jordan Mad Hands](http://alpha.editor.p5js.org/TeeReggler/sketches/Skth-dGhW),[blog]http://www.iamreggler.com/week-4-re-organizing-your-code/
+* Tee -- [Robot Jordan Mad Hands](http://alpha.editor.p5js.org/TeeReggler/sketches/Skth-dGhW),[blog](http://www.iamreggler.com/week-4-re-organizing-your-code/)
 * Vince [Fractical Icecream](https://alpha.editor.p5js.org/full/HyJ6E-Mh-)
 * Tong
 * Ruilin [An Owl and Bubbles](http://alpha.editor.p5js.org/Really/sketches/BJg5PcZnb)
