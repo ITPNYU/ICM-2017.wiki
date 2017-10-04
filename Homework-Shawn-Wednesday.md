@@ -39,7 +39,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jenna Xu -- [Blog Post](http://www.xujenna.com/itp_blog/2017/09/28/icm-werk-werk-werk-werk-werk-werk/), [Modularized Gameboy](https://alpha.editor.p5js.org/xujenna/sketches/ByxUjKKsW)
 * Lu Wang -- [Blog Post](http://wangluapplication.wixsite.com/iticm/single-post/2017/10/04/Code-arranging-using-function), [washing with function](http://alpha.editor.p5js.org/techlu/sketches/H1AupC-nb)
 * Stephanie Paige -- [Issa Confetti Party BlogPost](https://wp.nyu.edu/skyfullof_sp/2017/10/04/issa-confetti-party/), [Confetti Party](https://alpha.editor.p5js.org/stephaniepaige/sketches/rJXAsJz3Z)
-
+* James Huang -- [Blog Post](http://www.jhjameshuang.com/blog/icm/function/), [Traffic Light](https://alpha.editor.p5js.org/pondjames007/sketches/H1dddT1h-)
 
 # Week 3
 
