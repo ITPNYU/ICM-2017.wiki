@@ -93,7 +93,7 @@ function draw() {
 * James Huang -- [Blog Post](http://www.jhjameshuang.com/blog/icm/function/), [Traffic Light](https://alpha.editor.p5js.org/pondjames007/sketches/H1dddT1h-)
 * Carrie Wang -- [Blog Post](http://carriesijiawang.com/mass-surveillance-projects-around-the-world/), [Mass Surveillance](http://alpha.editor.p5js.org/re7l/sketches/Hyudwe9iZ)
 * Huiyi Chen -- [Blog Post](https://chillchillchillblog.wordpress.com/2017/10/04/function-is-great-icm-week-4/), [ITP TV Rearranged with function](http://alpha.editor.p5js.org/Huiyi/sketches/BJf0uhujW)
-* Asha Veeraswamy -- [Blog Post], [Recursive Circles](http://alpha.editor.p5js.org/AshAvenue/sketches/B1ZKDvf3W)
+* Asha Veeraswamy -- [Blog Post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/10/04/icm-week-4-recursive-circles/), [Recursive Circles](http://alpha.editor.p5js.org/AshAvenue/sketches/B1ZKDvf3W)
 * Alan Peng -- [Function Practice](http://alpha.editor.p5js.org/boysonhudson/sketches/HJHov2W3W)
 * Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rJ_6Qp-nb  http://alpha.editor.p5js.org/mfuller/sketches/BJpZbQM3b http://alpha.editor.p5js.org/mfuller/sketches/Hy9AP7Mn- http://alpha.editor.p5js.org/mfuller/sketches/SyxrfVz2W
 * Arnav -- [Basic](http://alpha.editor.p5js.org/Arnav/sketches/B1pQCvYo-)
