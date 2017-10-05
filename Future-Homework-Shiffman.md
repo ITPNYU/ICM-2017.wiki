@@ -1,7 +1,14 @@
 ## Week 5
 
 ###  Read / Watch
-* [Video links coming soon]
+* Object Video tutorials:
+    * [Intro to ES6 OOP](https://www.youtube.com/watch?v=xG2Vbnv0wvg)
+    * [Writing a Class](https://www.youtube.com/watch?v=T-HGdc8L-7w)
+    * [Constructor Arguments](https://www.youtube.com/watch?v=rHiSsgFRgx4)
+    * More videos about objects coming soon. . .
+* Array Video tutorials:
+    * [What is an array?](https://www.youtube.com/watch?v=VIQoUghHSxU)
+    * [Arrays and loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
 * Next week we'll be covering the p5.js DOM library.  If you want to get a head start take a look at
    * [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
    * p5.dom section of Chapter 13 in Getting Started with P5.js
