@@ -40,8 +40,7 @@ function draw() {
 }
 ```
 ### Example Code and Quiz
-  * [Code from videos](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
-  * [Learning Processing in p5.js](https://github.com/shiffman/LearningProcessing-p5.js): Chapters 8-9
+  * [Code from videos](https://github.com/CodingTrain/Rainbow-Code/tree/master/Tutorials/P5JS)
   * examples (in editor)
       * [Two Gravity Ball Objects](http://alpha.editor.p5js.org/icm/sketches/BkyUQp1nb)
       * [A Snake Following the Mouse](http://alpha.editor.p5js.org/projects/Sy1ECGcA)
