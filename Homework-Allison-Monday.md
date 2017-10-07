@@ -14,6 +14,10 @@ Assignments are due *before class begins* each week. I will not give credit for 
 
 The spreadsheet with everyone's responses is [here](https://docs.google.com/a/nyu.edu/spreadsheets/d/11iHcLZwhWySo3__bpcmHuPFk6UVyQCgefywf1FBVupU/edit?usp=sharing).
 
+## Allison's in-class examples
+
+I save all of my in-class p5js examples in the web editor. [You can see a full list here](https://alpha.editor.p5js.org/allison.parrish/sketches).
+
 ## Week 1
 
 Make sure to set up the following:
