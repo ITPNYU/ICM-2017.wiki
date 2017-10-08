@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    4. Duplicate the object using an array and make as many as you like!
    5. See if you can add an object of one of your classmates into your sketch
 
-Why don't they look like dogs?
+[Why don't they look like Dogs?](http://alpha.editor.p5js.org/dano/sketches/S1EhD3Pn-)
 ```javascript
 let allDogs = [];
 
