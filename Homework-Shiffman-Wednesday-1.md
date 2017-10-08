@@ -61,7 +61,7 @@ function draw() {
   * [Optional quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
 
 #### Questions ([example questions](Example-Questions))
-* your question here (name)
+* Is it possible to create sub-classes in classes or re-use elements from one class in multiple various global classes?  (Roland)
 
 #### Homework Links
 * your homework here
