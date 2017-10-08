@@ -8,6 +8,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 1. Do the assignment.
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
+
 ## Week 5
 
 ###  Read / Watch
@@ -32,22 +33,54 @@ A big part of learning at ITP is learning from each other. So share your work an
    2. Put one or more functions in the class function and call them on the object.
    3. Try making two objects without an array.  Can you make them different?
    4. Duplicate the object using an array and make as many as you like!
+   5. See if you can add an object of one of your classmates into your sketch
 
-In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
-
+Why don't they look like dogs?
 ```javascript
-function draw() {
-  background(0);
+let allDogs = [];
 
-  // A single object
-  apple.chop();
-  // Another object
-  orange.peel();
-
-  // Calling a function on all of the objects in an array
-  for (var i = 0; i < grapes.length; i++) {
-    grapes[i].pluck();
+function setup() {
+  createCanvas(400, 400);
+  //create the object here or in mousePressed
+  for (var i = 0; i < 10; i++) {
+    allDogs[i] = new Dog(i * 20, i * 20);
   }
+}
+
+function draw() {
+  background(220);
+  for(var i = 0; i < allDogs.length; i++){
+    allDogs[i].move();
+    allDogs[i].check();
+    allDogs[i].show();
+  }
+}
+
+class Dog {
+
+  constructor(x, y) {
+    this.x = x;
+    this.y = y
+    this.speed = random(5);
+  }
+
+  move() {
+    this.y = this.y + this.speed;
+  }
+
+  check() {
+    if (this.y >= height) {
+      this.y = 0;
+      this.speed = random(5);
+    }
+  }
+  show() {
+    ellipse(this.x, this.y, 10, 10);
+  }
+}
+
+function mousePressed(){
+  allDogs.push(new Dog(mouseX, mouseY));
 }
 ```
 ### Example Code and Quiz
