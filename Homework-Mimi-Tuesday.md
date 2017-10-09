@@ -49,6 +49,7 @@ function draw() {
 
 #### Questions ([example questions](Example-Questions))
    * Your question here.
+   * Which elements of this week's videos belong to p5.js specifically, rather than javascript as a whole?  Or the DOM as a whole?
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
