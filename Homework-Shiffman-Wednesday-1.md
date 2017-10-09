@@ -64,7 +64,7 @@ function draw() {
 * Is it possible to create sub-classes in classes or re-use elements from one class in multiple various global classes?  (Roland)
 
 #### Homework Links
-* your homework here
+* Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/H1y87eF3W), [Blog Post](https://ellennickles.com/itpblog/2017/10/7/week-5-objects-arrays-and-loops)
 
 
 ## Week 4
