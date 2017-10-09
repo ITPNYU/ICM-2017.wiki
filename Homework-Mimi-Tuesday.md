@@ -53,6 +53,7 @@ function draw() {
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
 * Kathy Wu -- [icm week 5](https://kaaaaathy.wordpress.com/2017/10/05/the-opposite-of-a-gun/#more-1828), [opposite of a gun](http://alpha.editor.p5js.org/kathymakes/sketches/rybGZQX2Z)
+* Effy Fan -- [ICM week 5](https://effyfan.wordpress.com/2017/10/09/icm-week-5/), [Leaf interactive](https://alpha.editor.p5js.org/effyfan/sketches/BJ8_zZsiZ)
 
 ## Week 4
 1. TEST YOURSELF
