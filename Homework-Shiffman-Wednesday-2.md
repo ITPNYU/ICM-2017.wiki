@@ -64,8 +64,8 @@ function draw() {
 * True or False: when an array's length is known, name = new Array(value) is preferred when declaring an array; otherwise, name = [] is preferred. (Yinghua)
 
 #### Homework Links
-* your homework here
-Phil - [constellation](http://www.dongphilyoo.com/blog/itp/icm/icm-week5-p5-js-class-for-loop/)
+
+Phil - [constellation](http://alpha.editor.p5js.org/dongphilyoo/sketches/HkDHJBu3-) / [blog](http://www.dongphilyoo.com/blog/itp/icm/icm-week5-p5-js-class-for-loop/)
 
 ## Week 4
 
