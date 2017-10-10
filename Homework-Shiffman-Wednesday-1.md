@@ -16,6 +16,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Array Video tutorials:
     * [What is an array?](https://www.youtube.com/watch?v=VIQoUghHSxU)
     * [Arrays and loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
+    * [Arrays of objects](https://www.youtube.com/watch?v=fBqaA7zRO58)
     * More videos about arrays coming soon. . .
 * [Learning Processing Chapter 8 on Objects translated to p5](https://shiffman.github.io/Learning-p5.js/ch08.html)
 * Next week we'll be covering the p5.js DOM library.  If you want to get a head start take a look at
