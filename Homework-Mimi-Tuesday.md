@@ -73,7 +73,7 @@ function draw() {
 * Kimberly Lin -- [ICM Week 5](http://www.madbunnykim.com/2017/10/10/icm-week-5/), [Bad Cat](http://alpha.editor.p5js.org/madbunnykim/sketches/r14lQjFn-)
 * Haiyi Huang -- [Object and Array](http://www.haiyihuangblog.com/2017/10/10/array-and-object/), [Snow Fall](http://alpha.editor.p5js.org/haiyiii/sketches/r10y71q2Z)
 * Beverly Chou -- [ICM Week 5](https://beverlychou.com/itp/2017/10/10/icm-week-5/), [Waves](https://alpha.editor.p5js.org/bevchou/sketches/HybKug52W)
-
+* Eva Chen -- [ICM Week 5](https://wp.nyu.edu/evachen/2017/10/10/icm-week5-snowman-finally-has-his-snow/), [Snowman](http://alpha.editor.p5js.org/EvaYipeng/sketches/H1KojM0qW)
 
 ## Week 4
 1. TEST YOURSELF
