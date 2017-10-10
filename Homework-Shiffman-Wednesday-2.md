@@ -61,7 +61,7 @@ function draw() {
   * [Optional quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
 
 #### Questions ([example questions](Example-Questions))
-* your question here (name)
+* True or False: when an array's length is known, name = new Array(value) is preferred when declaring an array; otherwise, name = [] is preferred. (Yinghua)
 
 #### Homework Links
 * your homework here
