@@ -68,7 +68,8 @@ function draw() {
 #### Homework Links
 * Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/H1y87eF3W), [Blog Post](https://ellennickles.com/itpblog/2017/10/7/week-5-objects-arrays-and-loops)
 * Ivy - [My Sketch](http://alpha.editor.p5js.org/xmhany/sketches/rkOmxSKnW)
-* Chengtao - 
+* Chengtao - [My Sketch](http://alpha.editor.p5js.org/PeachYi/sketches/rk4o64FhW), [Blog Post]
+(http://www.chengtaoyi.com/computational-media/2017/10/10/week-05-homework-class-and-array)
 * MH - 
 * Keerthana -
 * Chelsea - 
