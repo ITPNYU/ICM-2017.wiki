@@ -51,7 +51,9 @@ function draw() {
    * Your question here.
    * Which elements of this week's videos belong to p5.js specifically, rather than javascript as a whole?  Or the DOM as a whole?
 *How to delete an object in an array by clicking it, using the "splice" function? 
-*
+* how do you apply a function such as function mousePressed() into an object function? – if it is even possible?
+* how do you create a nested loop of objects?
+
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -60,6 +62,7 @@ function draw() {
 * Yeonhee Lee -- [ICM Week 5](http://www.yeonheelee.com/icm-week-5/), [Autumn tree](http://alpha.editor.p5js.org/full/Skiu1t43Z)
 * Marco Wylie -- [ICM Week 5](http://www.chattinoutloud.com/2017/10/09/icm-week-5/), [Moving Circles](http://alpha.editor.p5js.org/marcowylie/sketches/B1UGtKKh-)
 * Joohyun Park -- [ICM Week 5](http://www.parkjoohyun.com/2017/10/09/week-5-object-oriented/), [Balls](http://alpha.editor.p5js.org/JoohyunPark/sketches/SJ9uOSu3-)
+* Simon Jensen -- [ICM Week 5](http://www.simonmarqvard.com/2017/10/10/icm-week-5-arrays-and-objects/), [Stack boxes - sort of](http://alpha.editor.p5js.org/Simonmarqvard/sketches/Byt86it3-)
 
 ## Week 4
 1. TEST YOURSELF
