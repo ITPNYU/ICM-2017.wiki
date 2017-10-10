@@ -53,6 +53,8 @@ function draw() {
 *How to delete an object in an array by clicking it, using the "splice" function? 
 * how do you apply a function such as function mousePressed() into an object function? – if it is even possible?
 * how do you create a nested loop of objects?
+* How do you manage when you have arrays in arrays? 
+
 
  
 #### Homework Links
