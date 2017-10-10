@@ -50,10 +50,10 @@ function draw() {
 #### Questions ([example questions](Example-Questions))
    * Your question here.
    * Which elements of this week's videos belong to p5.js specifically, rather than javascript as a whole?  Or the DOM as a whole?
-*How to delete an object in an array by clicking it, using the "splice" function? 
-* how do you apply a function such as function mousePressed() into an object function? – if it is even possible?
-* how do you create a nested loop of objects?
-* How do you manage when you have arrays in arrays? 
+   * How to delete an object in an array by clicking it, using the "splice" function? 
+   * how do you apply a function such as function mousePressed() into an object function? – if it is even possible?
+   * how do you create a nested loop of objects?
+   * How do you manage when you have arrays in arrays? 
 
 
  
