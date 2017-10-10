@@ -71,6 +71,7 @@ function draw() {
 * Hye Ryeong Shin -- [ICM Week 5: Objects](https://hrs284.tumblr.com/post/166241333531/icm-week-5-objects/), [Scribble](http://alpha.editor.p5js.org/hyershin/sketches/S1fZdnF3b)
 * Azalea Vaseghi -- [Make it Raaaaaaiiiiin again](http://alpha.editor.p5js.org/avaseghi/sketches/HyvLbRKhW)
 * Kimberly Lin -- [ICM Week 5](http://www.madbunnykim.com/2017/10/10/icm-week-5/), [Bad Cat](http://alpha.editor.p5js.org/madbunnykim/sketches/r14lQjFn-)
+* Haiyi Huang -- [Object and Array](http://www.haiyihuangblog.com/2017/10/10/array-and-object/), [Snow Fall](http://alpha.editor.p5js.org/haiyiii/sketches/r10y71q2Z)
 
 ## Week 4
 1. TEST YOURSELF
