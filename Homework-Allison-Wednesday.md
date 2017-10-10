@@ -231,12 +231,8 @@ Arrays and objects allow you to do something new with your programs: keep track
 of user action over the course of your sketch's execution. For this week's
 assignment, create a sketch that takes advantage of your new skills. The sketch
 should allow the user to use clicks, keypresses, etc. to add new elements to
-the scene (and potentially to remove them later). Your sketch should use (1) at
-least one array and (2) a constructor function that creates objects.
-
-Additionally, in your blog post this week, please include some thoughts on the
-synthesis workshop, what you liked or didn't like about it, and any
-documentation of what you made.
+the scene (and potentially to remove them later). Your sketch should use an
+*array of objects*. (Using a constructor function or the `class` syntax is optional.)
 
 ### Examples
 
