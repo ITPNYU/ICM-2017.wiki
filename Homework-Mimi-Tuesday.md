@@ -74,6 +74,7 @@ function draw() {
 * Haiyi Huang -- [Object and Array](http://www.haiyihuangblog.com/2017/10/10/array-and-object/), [Snow Fall](http://alpha.editor.p5js.org/haiyiii/sketches/r10y71q2Z)
 * Beverly Chou -- [ICM Week 5](https://beverlychou.com/itp/2017/10/10/icm-week-5/), [Waves](https://alpha.editor.p5js.org/bevchou/sketches/HybKug52W)
 * Eva Chen -- [ICM Week 5](https://wp.nyu.edu/evachen/2017/10/10/icm-week5-snowman-finally-has-his-snow/), [Snowman](http://alpha.editor.p5js.org/EvaYipeng/sketches/H1KojM0qW)
+* Stephanie Hagemeister -- [ICM Week 5](http://www.itpsteph.com/2017/10/10/week-5-object-oriented-forest/),[Forest For Rest](http://alpha.editor.p5js.org/stephanierenee/sketches/rJ_Aj9Fh-)
 
 ## Week 4
 1. TEST YOURSELF
