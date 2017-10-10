@@ -31,7 +31,4 @@
     * [Drag and Drop a File](http://alpha.editor.p5js.org/projects/ryL2V26C)
     * [The Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
   - in-class code
-    * [bouncing balls](https://alpha.editor.p5js.org/projects/B1E5uGa0)
-    * [DOM 1](https://alpha.editor.p5js.org/projects/B1PZ1Qa0)
-    * [DOM 2](https://alpha.editor.p5js.org/projects/r1REGQpA)
-    * [Event callbacks](https://alpha.editor.p5js.org/projects/HysmUmpC)
+    * TBA
