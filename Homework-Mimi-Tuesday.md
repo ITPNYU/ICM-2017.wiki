@@ -64,7 +64,7 @@ function draw() {
 * Joohyun Park -- [ICM Week 5](http://www.parkjoohyun.com/2017/10/09/week-5-object-oriented/), [Balls](http://alpha.editor.p5js.org/JoohyunPark/sketches/SJ9uOSu3-)
 * Simon Jensen -- [ICM Week 5](http://www.simonmarqvard.com/2017/10/10/icm-week-5-arrays-and-objects/), [Stack boxes - sort of](http://alpha.editor.p5js.org/Simonmarqvard/sketches/Byt86it3-)
 * Chengchao Zhu -- [ICM Week 5](http://www.chengchao.tech/2017/10/10/icm-week5/), [Bubbles](http://alpha.editor.p5js.org/ChaoChris/sketches/B1ypXvd3b)
-* Jesse Simpson -- [ICM Week 5](https://jessesimpson.tumblr.com/post/166232461369/random-waveform-generator), [Random Wave Generator](http://alpha.editor.p5js.org/jps723/sketches/HypZFFuhb)
+* Jesse Simpson -- [ICM Week 5](https://jessesimpson.tumblr.com/post/166232461369/random-waveform-generator), [Random Waveform Generator](http://alpha.editor.p5js.org/jps723/sketches/HypZFFuhb)
 
 
 ## Week 4
