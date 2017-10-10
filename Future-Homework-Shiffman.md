@@ -1,53 +1,31 @@
-## Week 5
+* READ / REVIEW
+  - [Tutorial: Intro to HTML and CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS)
+  - [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+  - [p5.js DOM library videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
+  - Chapter 13 in Getting Started with P5.js
+  - [p5.js dom reference](http://p5js.org/reference/#/libraries/p5.dom)
+  - [CSS reference](http://www.blooberry.com/indexdot/css/propindex/all.htm)
 
-###  Read / Watch
-* Object Video tutorials:
-    * [Intro to ES6 OOP](https://www.youtube.com/watch?v=xG2Vbnv0wvg)
-    * [Writing a Class](https://www.youtube.com/watch?v=T-HGdc8L-7w)
-    * [Constructor Arguments](https://www.youtube.com/watch?v=rHiSsgFRgx4)
-    * More videos about objects coming soon. . .
-* Array Video tutorials:
-    * [What is an array?](https://www.youtube.com/watch?v=VIQoUghHSxU)
-    * [Arrays and loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
-    * More videos about arrays coming soon. . .
-* Next week we'll be covering the p5.js DOM library.  If you want to get a head start take a look at
-   * [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
-   * p5.dom section of Chapter 13 in Getting Started with P5.js
-   * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+* DO
+  - Create a webpage that extends beyond the canvas, using p5.dom.js. You are welcome to incorporate other javascript libraries as well if you're feeling ambitious. If you're stuck for ideas, you can try going back to the graphical user interface (GUI) elements that we experimented with in week 3, and try recreating that functionality with DOM elements.  Try using a callback in your sketch! Some questions to consider:
+      - Do you write HTML elements into `index.html`?
+      - Do you "generate" HTML elements with code in p5?
+      - Do you write CSS styles into `index.html` or `style.css`?
+      - Do you apply styles in code with the `style()` function?
+  - Next week we will look at working with data and APIs in class.  If you feel so inclined you can [take a look at some of the video tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) in advance.  Please add a link to a data set or "API" that interests you.  You don't have to know anything about how to use it, but having a list of examples we can examine in class next week will add to the discussion.  You can also [contribute to this wiki list of data sources](https://github.com/ITPNYU/ICM-2016/wiki/Data-Sources).
 
-### Do
-2. Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
-   1. Write a class with a constructor function and generate one single object.
-   2. Put one or more functions in the class function and call them on the object.
-   3. Try making two objects without an array.  Can you make them different?
-   4. Duplicate the object using an array and make as many as you like!
-
-In the end the goal is to have code in `draw()` that only makes calls to objects.  Something like:
-
-```javascript
-function draw() {
-  background(0);
-
-  // A single object
-  apple.chop();
-  // Another object
-  orange.peel();
-
-  // Calling a function on all of the objects in an array
-  for (var i = 0; i < grapes.length; i++) {
-    grapes[i].pluck();
-  }
-}
-```
-### Example Code and Quiz
-  * [Code from videos](https://github.com/CodingTrain/Rainbow-Code/tree/master/Tutorials/P5JS)
-  * examples (in editor)
-      * [Two Gravity Ball Objects](http://alpha.editor.p5js.org/icm/sketches/BkyUQp1nb)
-      * [A Snake Following the Mouse](http://alpha.editor.p5js.org/projects/Sy1ECGcA)
-      * [Two Snake Objects](http://alpha.editor.p5js.org/icm/sketches/rksXXT1n-)
-      * [Interactive Stripes](http://alpha.editor.p5js.org/icm/sketches/B1ja76khW)
-      * [MousePressed Adding New Gravity Ball Objects](http://alpha.editor.p5js.org/icm/sketches/r1ExV6J3-)
-      * [MousePressed Adding New Images](http://alpha.editor.p5js.org/icm/sketches/SJzKEak3W)
-      * [An Array of Buttons](http://alpha.editor.p5js.org/icm/sketches/BkaTNak3Z)
-      * [Checking Objects Intersection](http://alpha.editor.p5js.org/icm/sketches/S1BbBT13b)
-  * [Optional quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week5-objects-arrays/)
+* EXAMPLE CODE
+  - [DOM library videos accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+  - [GSWP5 Chapter 13](https://github.com/lmccart/gswp5.js-code/tree/master/13_Extend)
+  - [Optional quiz to test your knowledge](https://itpnyu.github.io/ICM-Quizzes/week7-dom/)
+  - editor examples
+    * [Button, Slider, Input with mousePressed mouseOver and mouseOut](http://alpha.editor.p5js.org/projects/SyzbgJ0C)
+    * [Callbacks on Multiple DOM Elements](http://alpha.editor.p5js.org/projects/HyrB8y0A)
+    * [Parent() and Child()](http://alpha.editor.p5js.org/projects/r1xe1l00)
+    * [Drag and Drop a File](http://alpha.editor.p5js.org/projects/ryL2V26C)
+    * [The Slider Dance](https://alpha.editor.p5js.org/projects/Hk8firTC)
+  - in-class code
+    * [bouncing balls](https://alpha.editor.p5js.org/projects/B1E5uGa0)
+    * [DOM 1](https://alpha.editor.p5js.org/projects/B1PZ1Qa0)
+    * [DOM 2](https://alpha.editor.p5js.org/projects/r1REGQpA)
+    * [Event callbacks](https://alpha.editor.p5js.org/projects/HysmUmpC)
