@@ -24,6 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
    * p5.dom section of Chapter 13 in Getting Started with P5.js
    * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
+
 ### Do
 2. Design a sketch in an object-oriented fashion. Follow these steps and see how far you get (even just doing the first couple steps is ok!)
    1. Write a class with a constructor function and generate one single object.
