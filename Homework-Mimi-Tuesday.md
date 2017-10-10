@@ -59,6 +59,7 @@ function draw() {
 * Effy Fan -- [ICM week 5](https://effyfan.wordpress.com/2017/10/09/icm-week-5/), [Leaf interactive](https://alpha.editor.p5js.org/effyfan/sketches/BJ8_zZsiZ)
 * Yeonhee Lee -- [ICM Week 5](http://www.yeonheelee.com/icm-week-5/), [Autumn tree](http://alpha.editor.p5js.org/full/Skiu1t43Z)
 * Marco Wylie -- [ICM Week 5](http://www.chattinoutloud.com/2017/10/09/icm-week-5/), [Moving Circles](http://alpha.editor.p5js.org/marcowylie/sketches/B1UGtKKh-)
+* Joohyun Park -- [ICM Week 5](http://www.parkjoohyun.com/2017/10/09/week-5-object-oriented/), [Balls](http://alpha.editor.p5js.org/JoohyunPark/sketches/SJ9uOSu3-)
 
 ## Week 4
 1. TEST YOURSELF
