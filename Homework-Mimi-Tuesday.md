@@ -68,6 +68,7 @@ function draw() {
 * Aidan Nelson -- [Helicopter Game!](http://www.aidanjnelson.com/2017/10/10/helicopter-game/), [Helicopter Game Editor!](http://alpha.editor.p5js.org/AidanNelson/sketches/SkwF6-F2b)
 * Hye Ryeong Shin -- [ICM Week 5: Objects](https://hrs284.tumblr.com/post/166241333531/icm-week-5-objects/), [Scribble](http://alpha.editor.p5js.org/hyershin/sketches/S1fZdnF3b)
 * Azalea Vaseghi -- [Make it Raaaaaaiiiiin again](http://alpha.editor.p5js.org/avaseghi/sketches/HyvLbRKhW)
+* Kimberly Lin -- [ICM Week 5](http://www.madbunnykim.com/2017/10/10/icm-week-5/), [Bad Cat](http://alpha.editor.p5js.org/madbunnykim/sketches/r14lQjFn-)
 
 ## Week 4
 1. TEST YOURSELF
