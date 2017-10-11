@@ -69,7 +69,7 @@ function draw() {
 * Erin -- 
 * Fanchi -- 
 * Sandy -- 
-* Lauren -- 
+* Lauren -- [hedgehogs](http://alpha.editor.p5js.org/lauren_race/sketches/r1TaNcF3-) / [objectifying objects blog](http://itp.laurenrace.life/2017/10/10/icm-objectifying-objects/)
 * Tee --
 * Vince --  
 * Tong -- 
