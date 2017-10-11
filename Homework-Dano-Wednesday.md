@@ -20,12 +20,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Array Video tutorials:
     * [What is an array?](https://www.youtube.com/watch?v=VIQoUghHSxU)
     * [Arrays and loops](https://www.youtube.com/watch?v=RXWO3mFuW-I)
+    * [Arrays of objects](https://www.youtube.com/watch?v=fBqaA7zRO58)
     * More videos about arrays coming soon. . .
 * [Learning Processing Chapter 8 on Objects translated to p5](https://shiffman.github.io/Learning-p5.js/ch08.html)
 * Next week we'll be covering the p5.js DOM library.  If you want to get a head start take a look at
    * [Videos 7.1-7.16](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
    * p5.dom section of Chapter 13 in Getting Started with P5.js
    * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
+
    * Bring an Arduino project to class.
 
 ### Do
