@@ -71,7 +71,7 @@ function draw() {
 * Chengtao - [My Sketch](http://alpha.editor.p5js.org/PeachYi/sketches/rk4o64FhW), [Blog Post](http://www.chengtaoyi.com/computational-media/2017/10/10/week-05-homework-class-and-array)
 * MH - 
 * Keerthana -
-* Chelsea - 
+* Chelsea - [my sketch full screen](http://alpha.editor.p5js.org/full/H1Y80ZY2W) [my sketch code](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/H1Y80ZY2W) [blog post](https://wordpress.com/post/itploveschelsea.wordpress.com/1029)
 * Kai-Che -
 * Ayal - [Sketch of mine](http://alpha.editor.p5js.org/Ayal1987/sketches/HJCcOLV3Z)
 * Gabriel - 
