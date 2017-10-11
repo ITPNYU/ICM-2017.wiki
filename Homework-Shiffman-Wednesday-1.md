@@ -79,7 +79,7 @@ function draw() {
 * Elizabeth - 
 * Yang - 
 * Anita -[my sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/ryjBtXihW), [blog post](https://wp.nyu.edu/anita17/2017/10/10/icm-05/)
-* Roland - [single object](http://alpha.editor.p5js.org/rollasoul/sketches/B1qIKNj2Z), [multiple objects](http://alpha.editor.p5js.org/rollasoul/sketches/BJ0qsNinZ)
+* Roland - [single object](http://alpha.editor.p5js.org/rollasoul/sketches/B1qIKNj2Z), [multiple objects](http://alpha.editor.p5js.org/rollasoul/sketches/BJ0qsNinZ), [blog post](http://ouiouioui.space/itp/2017/10/11/icm-5-classes-arrays-koi-ponds)
 * Ella - 
 * Ilana -
 
