@@ -104,7 +104,7 @@ function mousePressed(){
 
 ### Add Your Homework
 * Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Sy6eSCznZ)
-* Mengzhen Xiao –[Fountain](https://alpha.editor.p5js.org/amyxiao/sketches/B1EmOlD2b), [Collisions](http://alpha.editor.p5js.org/amyxiao/sketches/By6JbGP2W), [Button Array](https://alpha.editor.p5js.org/amyxiao/sketches/rySZ4fonZ), [Blog] (https://www.mengzhenxiao.com/single-post/2017/10/07/Class-And-Arrays)
+* Mengzhen Xiao –[Fountain](https://alpha.editor.p5js.org/amyxiao/sketches/B1EmOlD2b), [Collisions](http://alpha.editor.p5js.org/amyxiao/sketches/By6JbGP2W), [Button Array](https://alpha.editor.p5js.org/amyxiao/sketches/rySZ4fonZ), [Blog](https://www.mengzhenxiao.com/single-post/2017/10/07/Class-And-Arrays)
 * Luna Olavarría Gallegos —
 * Adekemi Sijuwade --
 * Dom Chang
