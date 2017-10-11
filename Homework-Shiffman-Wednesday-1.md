@@ -79,7 +79,7 @@ function draw() {
 * Elizabeth - 
 * Yang - 
 * Anita -[my sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/ryjBtXihW)
-* Roland -
+* Roland - [single object](http://alpha.editor.p5js.org/rollasoul/sketches/B1qIKNj2Z), [multiple objects](http://alpha.editor.p5js.org/rollasoul/sketches/BJ0qsNinZ)
 * Ella - 
 * Ilana -
 
