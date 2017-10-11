@@ -72,7 +72,7 @@ function draw() {
 * Lauren -- [hedgehogs](http://alpha.editor.p5js.org/lauren_race/sketches/r1TaNcF3-) / [objectifying objects blog](http://itp.laurenrace.life/2017/10/10/icm-objectifying-objects/)
 * Tee --    [Smile](http://alpha.editor.p5js.org/TeeReggler/sketches/H11ySXinb)/[Blog](http://www.iamreggler.com/week-5-object-oriented-sketch/)
 * Vince --  [goalkeeper](https://alpha.editor.p5js.org/vinskim/sketches/Sywk_9chW)
-* Tong -- 
+* Tong --    [Illusion balls](https://alpha.editor.p5js.org/tongwu_/sketches/ByRkOwKh-)
 * Ruilin -- [Totoro and Umbrella](https://alpha.editor.p5js.org/Really/sketches/S1FX1Z_h-) / [Blog](https://ruilinliu.wordpress.com/2017/10/11/itp-icm-documentation-week-5/) 
 * Meicheng -- 
 * Mai -- 
