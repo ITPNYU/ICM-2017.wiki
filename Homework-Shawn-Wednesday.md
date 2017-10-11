@@ -61,6 +61,8 @@ function draw() {
 * Alan Peng -- [Emoji Machine](http://alpha.editor.p5js.org/boysonhudson/sketches/BJDxTgjhb)
 * Heng Tang -- [Not Quite Finished](http://alpha.editor.p5js.org/Normandanny/sketches/rywha1shb)
 * Michael Fuller -- https://alpha.editor.p5js.org/mfuller/sketches/ByIdoco3b
+* Itay -- Unfinished Sketch (https://alpha.editor.p5js.org/ItayNiv/sketches/By7bEpin-)--bricks :(
+
 ## Week 4
 
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more):
