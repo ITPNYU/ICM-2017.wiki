@@ -65,7 +65,7 @@ function draw() {
 
 #### Homework Links
 * Phil - [constellation](http://alpha.editor.p5js.org/dongphilyoo/sketches/HkDHJBu3-) / [blog](http://www.dongphilyoo.com/blog/itp/icm/icm-week5-p5-js-class-for-loop/)
-* Shawn -- [fireworks](http://alpha.editor.p5js.org/ShawnMa/sketches/SJbLpafn-) / [blog]()
+* Shawn -- [fireworks](http://alpha.editor.p5js.org/ShawnMa/sketches/SJbLpafn-) / [blog](https://shawnmasite.wordpress.com/2017/10/11/fireworks/)
 * Erin -- 
 * Fanchi -- 
 * Sandy -- 
