@@ -76,7 +76,7 @@ function draw() {
 * Ruilin -- [Totoro and Umbrella](https://alpha.editor.p5js.org/Really/sketches/S1FX1Z_h-) / [Blog](https://ruilinliu.wordpress.com/2017/10/11/itp-icm-documentation-week-5/) 
 * Meicheng -- 
 * Mai -- 
-* YuHao -- 
+* YuHao -- [Compass-like Circle](http://alpha.editor.p5js.org/yuhaokosteven/sketches/B1Y20yj2-) / [Compass-like Circles Blog](http://www.yuhaoko.com/2017/10/11/compass-like-rotation-with-classes-and-arrays/)
 * Yinghua -- [Yayoi's Pumpkin](http://alpha.editor.p5js.org/yy909/sketches/SkMh3tc2-)
 * Nicolas --  
 
