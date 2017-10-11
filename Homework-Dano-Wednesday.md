@@ -123,7 +123,7 @@ function mousePressed(){
 * how do you easily remove an array element in JS, right now I am using the splice method, but it does not always work (Blair)
 
 ### Add Your Homework
-* Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Sy6eSCznZ)
+* Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Sy6eSCznZ), [Blog](https://medium.com/@itpfall2017a/corgi-confetti-761f7f9759e6)
 * Mengzhen Xiao –[Fountain](https://alpha.editor.p5js.org/amyxiao/sketches/B1EmOlD2b), [Collisions](http://alpha.editor.p5js.org/amyxiao/sketches/By6JbGP2W), [Button Array](https://alpha.editor.p5js.org/amyxiao/sketches/rySZ4fonZ), [Blog](https://www.mengzhenxiao.com/single-post/2017/10/07/Class-And-Arrays)
 * Luna Olavarría Gallegos —
 * Adekemi Sijuwade --
