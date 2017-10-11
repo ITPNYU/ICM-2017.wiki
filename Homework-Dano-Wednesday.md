@@ -9,6 +9,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+
+## Week 6
+[Grand Finale of everyone's objects](https://alpha.editor.p5js.org/dano/sketches/BkFUnRi3-)
+
 ## Week 5
 
 ###  Read / Watch
