@@ -127,7 +127,7 @@ function mousePressed(){
 * Mengzhen Xiao –[Fountain](https://alpha.editor.p5js.org/amyxiao/sketches/B1EmOlD2b), [Collisions](http://alpha.editor.p5js.org/amyxiao/sketches/By6JbGP2W), [Button Array](https://alpha.editor.p5js.org/amyxiao/sketches/rySZ4fonZ), [Blog](https://www.mengzhenxiao.com/single-post/2017/10/07/Class-And-Arrays)
 * Luna Olavarría Gallegos —
 * Adekemi Sijuwade --
-* Dom Chang
+* Dom Chang -- [Bouncy Balls](https://patchbae.github.io/Bouncing-Balls/)
 * Blair Simmons -- [Ants](https://alpha.editor.p5js.org/blairsimmons/sketches/r1979UK2W)
 * Sam Chasan --
 * Jason Yung - [A game on the complexity of missile defense systems](http://alpha.editor.p5js.org/jsy360/sketches/HJrZVxQ3Z)
