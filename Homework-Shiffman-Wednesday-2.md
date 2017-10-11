@@ -78,7 +78,7 @@ function draw() {
 * Vince --  [goalkeeper](https://alpha.editor.p5js.org/vinskim/sketches/Sywk_9chW)
 * Tong --    [Illusion balls](https://alpha.editor.p5js.org/tongwu_/sketches/ByRkOwKh-)
 * Ruilin -- [Totoro and Umbrella](https://alpha.editor.p5js.org/Really/sketches/S1FX1Z_h-) / [Blog](https://ruilinliu.wordpress.com/2017/10/11/itp-icm-documentation-week-5/) 
-* Meicheng -- 
+* Meicheng -- [water](http://alpha.editor.p5js.org/mj1999/sketches/Sy7Astc2W)
 * Mai -- 
 * YuHao -- [Compass-like Circle](http://alpha.editor.p5js.org/yuhaokosteven/sketches/B1Y20yj2-) / [Compass-like Circles Blog](http://www.yuhaoko.com/2017/10/11/compass-like-rotation-with-classes-and-arrays/)
 * Yinghua -- [Yayoi's Pumpkin without JSON file](http://alpha.editor.p5js.org/yy909/sketches/SkW84AjnZ) / [With JSON ** not loading](http://alpha.editor.p5js.org/yy909/sketches/HycLv0jnZ)
