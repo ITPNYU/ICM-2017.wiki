@@ -77,7 +77,7 @@ function draw() {
 * Meicheng -- 
 * Mai -- 
 * YuHao -- 
-* Yinghua --  
+* Yinghua -- [Yayoi's Pumpkin](http://alpha.editor.p5js.org/yy909/sketches/SkMh3tc2-)
 * Nicolas --  
 
 ## Week 4
