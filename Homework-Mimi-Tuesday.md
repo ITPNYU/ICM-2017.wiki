@@ -13,7 +13,7 @@
       - Go to the **File>>Save as…** menu. Rename the file something short like **animate**.
       - You will end up with 1 file that’s called **animate.htm** and a folder of supporting files (including the css style files) called **animate_files**. 
       - Open **animate.htm** in a code editor ([Brackets](http://brackets.io/), [Atom](https://atom.io/), [Sublime](https://www.sublimetext.com/))
-      - Copy the html from **animate.htm**and replace the html in the **index.html** file on the p5 web editor.
+      - Copy the html from **animate.htm** and replace the html in the **index.html** file on the p5 web editor.
       - Create a folder in the web editor called **animate_files** and upload all the files from the saved folder INTO the one in the web editor. (If you click on the folder name in the web editor, you will see a little down arrow to the right of the name. Click that and you will see an option to **Add File**.)
       - Voila, you should be able to run the saved website from the web editor.
       - Remember that if you want p5 functionality, you will need to copy and paste the **p5 script tags** back into your **index.html** file.
