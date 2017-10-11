@@ -32,3 +32,4 @@ As well as add the following line to the `index.html` file.
 <script src="p5.serialport.js"></script>
 ```
 
+The [Pcomp site](https://itp.nyu.edu/physcomp/itp/syllabus/) has much more in-depth serial information complete with an [awesome video](https://vimeo.com/237203208) for the above example!
