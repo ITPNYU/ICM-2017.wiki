@@ -56,7 +56,7 @@ function draw() {
 * Carrie Wang -- [blog post](http://carriesijiawang.com/pulsing-circles/), [Pulsing Circles](http://alpha.editor.p5js.org/re7l/sketches/S1qh8k9h-)
 * Jenna Xu -- [blog post](http://www.xujenna.com/itp_blog/2017/10/11/icm-w5-hw/), [Pencil Tool](http://alpha.editor.p5js.org/xujenna/sketches/SJPmKMihZ)
 * James Huang -- [blog post](http://www.jhjameshuang.com/blog/icm/reversi/), [Reversi](http://alpha.editor.p5js.org/pondjames007/sketches/Bk3HHfO3b)
-
+* Lu Wang --[blog](), [universe](http://alpha.editor.p5js.org/techlu/sketches/rJMF8sonb)
 ## Week 4
 
 1. The idea this week is to explore re-organizing your code.  It is 100% legitimate to turn in a version of a previous assignment where nothing changes for the end user, but the code has been restructured.  You may, however, choose to try a new experiment from scratch. Aim to keep `setup()` and `draw()` as clean as possible, and do everything (all calculations, drawing, etc.) in functions that you create yourself. Possibilities (choose one or more):
