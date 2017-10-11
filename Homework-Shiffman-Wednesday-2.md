@@ -63,7 +63,7 @@ function draw() {
 #### Questions ([example questions](Example-Questions))
 * True or False: when an array's length is known, name = new Array(value) is preferred when declaring an array; otherwise, name = [] is preferred. (Yinghua)
 * How to debug in general? Specifically, P5.js web editor shows "loading..." when I tried to use a JSON file.
- There's no console error for me to track(Yinghua)
+ There's no console error for me to track (Yinghua)
 
 #### Homework Links
 * Phil - [constellation](http://alpha.editor.p5js.org/dongphilyoo/sketches/HkDHJBu3-) / [blog](http://www.dongphilyoo.com/blog/itp/icm/icm-week5-p5-js-class-for-loop/)
