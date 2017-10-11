@@ -78,7 +78,7 @@ function draw() {
 * Kellee - 
 * Elizabeth - 
 * Yang - 
-* Anita -my sketch [(http://alpha.editor.p5js.org/Anita1nyu/sketches/ryjBtXihW)]
+* Anita -[my sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/ryjBtXihW)
 * Roland -
 * Ella - 
 * Ilana -
