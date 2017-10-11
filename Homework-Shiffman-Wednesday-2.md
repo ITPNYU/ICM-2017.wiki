@@ -64,6 +64,7 @@ function draw() {
 * True or False: when an array's length is known, name = new Array(value) is preferred when declaring an array; otherwise, name = [] is preferred. (Yinghua)
 * How to debug in general? Specifically, P5.js web editor shows "loading..." when I tried to use a JSON file.
  There's no console error for me to track (Yinghua)
+* When our customized functions contain loops, can we delete the draw(){} completely? (Yinghua)
 
 #### Homework Links
 * Phil - [constellation](http://alpha.editor.p5js.org/dongphilyoo/sketches/HkDHJBu3-) / [blog](http://www.dongphilyoo.com/blog/itp/icm/icm-week5-p5-js-class-for-loop/)
@@ -79,7 +80,7 @@ function draw() {
 * Meicheng -- 
 * Mai -- 
 * YuHao -- [Compass-like Circle](http://alpha.editor.p5js.org/yuhaokosteven/sketches/B1Y20yj2-) / [Compass-like Circles Blog](http://www.yuhaoko.com/2017/10/11/compass-like-rotation-with-classes-and-arrays/)
-* Yinghua -- [Yayoi's Pumpkin without JSON file](http://alpha.editor.p5js.org/yy909/sketches/SkW84AjnZ) / [With JSON ** not loading](http://alpha.editor.p5js.org/yy909/sketches/SkMh3tc2-)
+* Yinghua -- [Yayoi's Pumpkin without JSON file](http://alpha.editor.p5js.org/yy909/sketches/SkW84AjnZ) / [With JSON ** not loading](http://alpha.editor.p5js.org/yy909/sketches/HycLv0jnZ)
 * Nicolas --  
 
 ## Week 4
