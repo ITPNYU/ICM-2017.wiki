@@ -55,6 +55,7 @@ function draw() {
 * Shawn Van Every -- [blog post](url to blog), [Objective Circles and Rectangles](http://alpha.editor.p5js.org/shawn/sketches/BkMV65Mhb) -- any other comments
 * Carrie Wang -- [blog post](http://carriesijiawang.com/pulsing-circles/), [Pulsing Circles](http://alpha.editor.p5js.org/re7l/sketches/S1qh8k9h-)
 * Jenna Xu -- [blog post](http://www.xujenna.com/itp_blog/2017/10/11/icm-w5-hw/), [Pencil Tool](http://alpha.editor.p5js.org/xujenna/sketches/SJPmKMihZ)
+* James Huang -- [blog post](http://www.jhjameshuang.com/blog/icm/reversi/), [Reversi](http://alpha.editor.p5js.org/pondjames007/sketches/Bk3HHfO3b)
 
 ## Week 4
 
