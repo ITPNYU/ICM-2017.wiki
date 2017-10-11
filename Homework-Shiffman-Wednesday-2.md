@@ -71,7 +71,7 @@ function draw() {
 * Phil - [constellation](http://alpha.editor.p5js.org/dongphilyoo/sketches/HkDHJBu3-) / [blog](http://www.dongphilyoo.com/blog/itp/icm/icm-week5-p5-js-class-for-loop/)
 * Shawn -- [fireworks](http://alpha.editor.p5js.org/ShawnMa/sketches/SJbLpafn-) / [blog](https://shawnmasite.wordpress.com/2017/10/11/fireworks/)
 * Erin -- 
-* Fanchi -- 
+* Fanchi -- [FireBalls] (http://alpha.editor.p5js.org/rumexinaction/sketches/B1LNooZ2Z) / [blog] (https://wordpress.com/post/rumexinaction.wordpress.com/389)
 * Sandy -- [Night Sky](http://alpha.editor.p5js.org/yhh305/sketches/Sysd5fd3W)
 * Lauren -- [hedgehogs](http://alpha.editor.p5js.org/lauren_race/sketches/r1TaNcF3-) / [objectifying objects blog](http://itp.laurenrace.life/2017/10/10/icm-objectifying-objects/)
 * Tee --    [Smile](http://alpha.editor.p5js.org/TeeReggler/sketches/H11ySXinb)/[Blog](http://www.iamreggler.com/week-5-object-oriented-sketch/)
