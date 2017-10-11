@@ -250,7 +250,7 @@ class can be found here.
 * p5.dom section of Chapter 13 in Getting Started with P5.js
 * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
-## Week 7
+## Week 6
 
 ### Review
 
@@ -280,6 +280,9 @@ Alternatively or in addition, use p5.dom to modify other elements on the page
 (these elements could be added by hand in index.html or dynamically added by
 your code.)
 
+(NOTE: Because of scheduling weirdness, feel free to combine this assignment with the assignment for
+week 5 above. We'll review these assignments when we meet on October 18th.)
+
 ### Examples
 
 * [DOM library videos accompanying code](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
@@ -298,7 +301,7 @@ To read:
 * [p5.js tutorial on loading external data](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 * [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
 
-## Week 8
+## Week 7
 
 ### Review
 
@@ -348,7 +351,7 @@ Look here for potential data sets:
 * [Videos 11.1-11.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
 * Chapter 7 in Getting Started with P5.js
 
-## Week 9
+## Week 8
 
 ### Review
 
@@ -406,7 +409,7 @@ Inspiration
 * [Danny Rozin](http://www.smoothware.com/danny/)
 * [Nam June Paik](https://www.youtube.com/results?search_query=nam+june+paik)
 
-## Week 10
+## Week 9
 
 ### Mobile notes
 
@@ -460,7 +463,7 @@ a title in mind. Document your proposal on your blog and post a link to it below
 
 [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2016/wiki/Final-project-samples).
 
-## Week 11
+## Week 10
 
 Text and type notes:
 
