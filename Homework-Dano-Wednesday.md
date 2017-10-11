@@ -108,7 +108,7 @@ function mousePressed(){
 * Luna Olavarría Gallegos —
 * Adekemi Sijuwade --
 * Dom Chang
-* Blair Simmons -- 
+* Blair Simmons -- [Ants](https://alpha.editor.p5js.org/blairsimmons/sketches/r1979UK2W)
 * Sam Chasan --
 * Jason Yung - [A game on the complexity of missile defense systems](http://alpha.editor.p5js.org/jsy360/sketches/HJrZVxQ3Z)
 
