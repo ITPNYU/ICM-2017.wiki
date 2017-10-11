@@ -69,7 +69,7 @@ function draw() {
 * Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/H1y87eF3W), [Blog Post](https://ellennickles.com/itpblog/2017/10/7/week-5-objects-arrays-and-loops)
 * Ivy - [My Sketch](http://alpha.editor.p5js.org/xmhany/sketches/rkOmxSKnW)
 * Chengtao - [My Sketch](http://alpha.editor.p5js.org/PeachYi/sketches/rk4o64FhW), [Blog Post](http://www.chengtaoyi.com/computational-media/2017/10/10/week-05-homework-class-and-array)
-* MH - 
+* MH - [Ver 3](http://alpha.editor.p5js.org/mhrahmani/sketches/HJo-h4s3W), [ver 4](http://alpha.editor.p5js.org/mhrahmani/sketches/BkVRySi3Z), [ver 5](http://alpha.editor.p5js.org/mhrahmani/sketches/S1jjMHon-)
 * Keerthana -
 * Chelsea - [my sketch full screen](http://alpha.editor.p5js.org/full/H1Y80ZY2W) [my sketch code](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/H1Y80ZY2W) [blog post](https://wordpress.com/post/itploveschelsea.wordpress.com/1029)
 * Kai-Che -
