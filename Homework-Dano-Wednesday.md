@@ -101,6 +101,7 @@ function mousePressed(){
 
 #### Questions ([example questions](Example-Questions))
 * your question here (name)
+* how do you easily remove an array element in JS, right now I am using the splice method, but it does not always work (Blair)
 
 ### Add Your Homework
 * Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Sy6eSCznZ)
