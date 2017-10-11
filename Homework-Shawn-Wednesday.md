@@ -61,7 +61,7 @@ function draw() {
 * Alan Peng -- [Emoji Machine](http://alpha.editor.p5js.org/boysonhudson/sketches/BJDxTgjhb)
 * Heng Tang -- [Not Quite Finished](http://alpha.editor.p5js.org/Normandanny/sketches/rywha1shb)
 * Michael Fuller -- https://alpha.editor.p5js.org/mfuller/sketches/ByIdoco3b
-* Itay -- Unfinished Sketch (https://alpha.editor.p5js.org/ItayNiv/sketches/By7bEpin-)--bricks :(
+* Itay -- Unfinished Sketch (https://alpha.editor.p5js.org/ItayNiv/sketches/By7bEpin-)
 
 ## Week 4
 
