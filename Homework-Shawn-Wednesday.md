@@ -62,6 +62,7 @@ function draw() {
 * Heng Tang -- [Not Quite Finished](http://alpha.editor.p5js.org/Normandanny/sketches/rywha1shb)
 * Michael Fuller -- https://alpha.editor.p5js.org/mfuller/sketches/ByIdoco3b
 * Itay -- Unfinished Sketch (https://alpha.editor.p5js.org/ItayNiv/sketches/By7bEpin-)
+* Arnav -- [some experiments](https://arnavwaghblog.wordpress.com/2017/10/11/icm_week-5_objectsarrays/)
 
 ## Week 4
 
