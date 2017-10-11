@@ -77,7 +77,7 @@ function draw() {
 * Meicheng -- 
 * Mai -- 
 * YuHao -- [Compass-like Circle](http://alpha.editor.p5js.org/yuhaokosteven/sketches/B1Y20yj2-) / [Compass-like Circles Blog](http://www.yuhaoko.com/2017/10/11/compass-like-rotation-with-classes-and-arrays/)
-* Yinghua -- [Yayoi's Pumpkin](http://alpha.editor.p5js.org/yy909/sketches/SkMh3tc2-)
+* Yinghua -- [Yayoi's Pumpkin without JSON file](http://alpha.editor.p5js.org/yy909/sketches/SkW84AjnZ) / [With JSON ** not loading](http://alpha.editor.p5js.org/yy909/sketches/SkMh3tc2-)
 * Nicolas --  
 
 ## Week 4
