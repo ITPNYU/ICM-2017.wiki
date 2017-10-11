@@ -72,7 +72,7 @@ function draw() {
 * MH - [Ver 3](http://alpha.editor.p5js.org/mhrahmani/sketches/HJo-h4s3W), [ver 4](http://alpha.editor.p5js.org/mhrahmani/sketches/BkVRySi3Z), [ver 5](http://alpha.editor.p5js.org/mhrahmani/sketches/S1jjMHon-)
 * Keerthana -
 * Chelsea - [my sketch full screen](http://alpha.editor.p5js.org/full/H1Y80ZY2W) [my sketch code](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/H1Y80ZY2W) [blog post](https://wordpress.com/post/itploveschelsea.wordpress.com/1029)
-* Kai-Che -
+* Kai-Che [my sketch](https://alpha.editor.p5js.org/kaichehung/sketches/ryJJnFo3b)
 * Ayal - [Sketch of mine](http://alpha.editor.p5js.org/Ayal1987/sketches/HJCcOLV3Z)
 * Gabriel - 
 * Kellee - 
