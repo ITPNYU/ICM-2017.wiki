@@ -57,7 +57,7 @@ function draw() {
 * Jenna Xu -- [blog post](http://www.xujenna.com/itp_blog/2017/10/11/icm-w5-hw/), [Pencil Tool](http://alpha.editor.p5js.org/xujenna/sketches/SJPmKMihZ)
 * James Huang -- [blog post](http://www.jhjameshuang.com/blog/icm/reversi/), [Reversi](http://alpha.editor.p5js.org/pondjames007/sketches/Bk3HHfO3b)
 * Lu Wang --[blog](), [universe](http://alpha.editor.p5js.org/techlu/sketches/rJMF8sonb)
-* Huiyi Chen -- [blog post](), [brickbreaker](http://alpha.editor.p5js.org/Huiyi/sketches/SJPPsF5nW)-- Couldn't figure out how to collision detect the bricks :(
+* Huiyi Chen -- [blog post](), [brickbreaker](http://alpha.editor.p5js.org/Huiyi/sketches/SJPPsF5nW)(https://alpha.editor.p5js.org/Huiyi/sketches/BkF012Kn-)-- Couldn't figure out how to collision detect the bricks :(
 * Alan Peng -- [Emoji Machine](http://alpha.editor.p5js.org/boysonhudson/sketches/BJDxTgjhb)
 * Heng Tang -- [Not Quite Finished](http://alpha.editor.p5js.org/Normandanny/sketches/rywha1shb)
 ## Week 4
