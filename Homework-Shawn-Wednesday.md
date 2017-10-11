@@ -53,7 +53,7 @@ function draw() {
 
 #### Homework Links
 * Shawn Van Every -- [blog post](url to blog), [Objective Circles and Rectangles](http://alpha.editor.p5js.org/shawn/sketches/BkMV65Mhb) -- any other comments
-
+* Carrie Wang -- [blog post](http://carriesijiawang.com/pulsing-circles/), [Pulsing Circles](http://alpha.editor.p5js.org/re7l/sketches/S1qh8k9h-)
 
 ## Week 4
 
