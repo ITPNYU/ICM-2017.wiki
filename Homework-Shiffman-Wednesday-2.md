@@ -68,7 +68,7 @@ function draw() {
 * Shawn -- [fireworks](http://alpha.editor.p5js.org/ShawnMa/sketches/SJbLpafn-) / [blog](https://shawnmasite.wordpress.com/2017/10/11/fireworks/)
 * Erin -- 
 * Fanchi -- 
-* Sandy -- 
+* Sandy -- [Night Sky](http://alpha.editor.p5js.org/yhh305/sketches/Sysd5fd3W)
 * Lauren -- [hedgehogs](http://alpha.editor.p5js.org/lauren_race/sketches/r1TaNcF3-) / [objectifying objects blog](http://itp.laurenrace.life/2017/10/10/icm-objectifying-objects/)
 * Tee --    [Smile](http://alpha.editor.p5js.org/TeeReggler/sketches/H11ySXinb)/[Blog](http://www.iamreggler.com/week-5-object-oriented-sketch/)
 * Vince --  [goalkeeper](https://alpha.editor.p5js.org/vinskim/sketches/Sywk_9chW)
