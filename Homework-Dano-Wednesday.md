@@ -12,6 +12,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 6
 [Grand Finale of everyone's objects](https://alpha.editor.p5js.org/dano/sketches/BkFUnRi3-)
+[Software For Connecting Serial with p5](https://github.com/ITPNYU/ICM-2017/wiki/Getting-Started-with-Serial-and-p5.js)
+[Serial With All Callbacks](http://alpha.editor.p5js.org/dano/sketches/ry_dY2onb)[Video about Serial](https://vimeo.com/237203208)
 
 ## Week 5
 
