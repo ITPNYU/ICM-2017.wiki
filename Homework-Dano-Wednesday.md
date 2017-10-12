@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 # Week 6
 
-###Links from Class
+### Links from Class
 - Combination of objects from last week [Grand Finale of everyone's objects](https://alpha.editor.p5js.org/dano/sketches/BkFUnRi3-)
 - DOM
 * [Dom Documentation](https://p5js.org/reference/#/libraries/p5.dom)
