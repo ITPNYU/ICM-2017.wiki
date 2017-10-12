@@ -11,15 +11,19 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 
 ## Week 6
+- DOM
 * [Grand Finale of everyone's objects](https://alpha.editor.p5js.org/dano/sketches/BkFUnRi3-)
 * [Dom Documentation](https://p5js.org/reference/#/libraries/p5.dom)
 * [Simple Slider](https://alpha.editor.p5js.org/dano/sketches/SyOM8y2hW)
+
+- Serial
 * [Software For Connecting Serial with p5](https://github.com/ITPNYU/ICM-2017/wiki/Getting-Started-with-Serial-and-p5.js)
-* [Serial With All Callbacks](http://alpha.editor.p5js.org/dano/sketches/ry_dY2onb)[Video about Serial](https://vimeo.com/237203208)
-* [Simple Serial with No Callback](http://alpha.editor.p5js.org/dano/sketches/Hylulk32-)
+* [Simple Serial (with only Data Callback)](http://alpha.editor.p5js.org/dano/sketches/Hylulk32-)
+* [Complicated Serial (With All Callbacks)](http://alpha.editor.p5js.org/dano/sketches/ry_dY2onb)
+* [Video about Serial](https://vimeo.com/237203208)
 * [Simple Button](https://alpha.editor.p5js.org/dano/sketches/SyNaDknnb)
 
-- OTHER LINKS
+- OTHER DOM LINKS
 * [Callbacks on Multiple DOM Elements](http://alpha.editor.p5js.org/projects/HyrB8y0A)
 * [Tutorial: Intro to HTML and CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS)
 * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
