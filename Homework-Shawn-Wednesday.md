@@ -106,7 +106,7 @@ function draw() {
 * James Huang -- [blog post](http://www.jhjameshuang.com/blog/icm/reversi/), [Reversi](http://alpha.editor.p5js.org/pondjames007/sketches/Bk3HHfO3b)
 * Lu Wang --[blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/10/11/The-universe), [universe](http://alpha.editor.p5js.org/techlu/sketches/rJMF8sonb)
 * Huiyi Chen -- [blog post](), [brickbreaker](http://alpha.editor.p5js.org/Huiyi/sketches/SJPPsF5nW),[another brickbreaker](https://alpha.editor.p5js.org/Huiyi/sketches/BkF012Kn-)-- Couldn't figure out how to collision detect the bricks :(
-* Alan Peng -- [Emoji Machine](http://alpha.editor.p5js.org/boysonhudson/sketches/BJDxTgjhb)
+* Alan Peng -- [blog post](https://medium.com/computational-media-by-boys-on-hudson/an-emoji-machine-a93ad3a960ad), [Emoji Machine](http://alpha.editor.p5js.org/boysonhudson/sketches/BJDxTgjhb)
 * Heng Tang -- [Not Quite Finished](http://alpha.editor.p5js.org/Normandanny/sketches/rywha1shb)
 * Michael Fuller -- https://alpha.editor.p5js.org/mfuller/sketches/ByIdoco3b
 * Itay -- Unfinished Sketch (https://alpha.editor.p5js.org/ItayNiv/sketches/By7bEpin-)
