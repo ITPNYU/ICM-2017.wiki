@@ -256,6 +256,7 @@ class can be found here.
 
 Allison's notes:
 
+* [Classes and objects](http://creative-coding.decontextualize.com/object-factories/)
 * [Browser controls](http://creative-coding.decontextualize.com/browser-controls/)
 * [The Elements of HTML](http://hypertext.decontextualize.com/elementary/)
 * [CSS with Style](http://hypertext.decontextualize.com/css-with-style/)
@@ -263,6 +264,7 @@ Allison's notes:
 
 See also:
 
+* [Shawn's introduction to serial communication with p5.js](https://github.com/ITPNYU/ICM-2017/wiki/Getting-Started-with-Serial-and-p5.js) (links to Tom's very nice video)
 * [Tutorial: Intro to HTML and CSS](https://github.com/processing/p5.js/wiki/Intro-to-HTML-and-CSS)
 * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 * [p5.js DOM library videos](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bI1SlcCRfLH79HZrFAtBvX)
