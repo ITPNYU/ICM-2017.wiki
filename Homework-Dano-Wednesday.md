@@ -22,6 +22,21 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [Simple Serial (with only Data Callback)](http://alpha.editor.p5js.org/dano/sketches/Hylulk32-)
 * [Complicated Serial (With All Callbacks)](http://alpha.editor.p5js.org/dano/sketches/ry_dY2onb)
 * [Video about Serial](https://vimeo.com/237203208)
+```
+void setup() {
+  // initialize serial communication at 9600 bits per second:
+  Serial.begin(9600);
+}
+
+// the loop routine runs over and over again forever:
+void loop() {
+  // read the input on analog pin 0:
+  int sensorValue = analogRead(A0);
+  // print out the value you read:
+  Serial.println(sensorValue);
+  delay(1);        // delay in between reads for stability
+}
+```
 
 
 ### READ / REVIEW
