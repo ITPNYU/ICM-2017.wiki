@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * [Some DOM Stuff](http://alpha.editor.p5js.org/icm/sketches/rkIRjqo3b)
 
 #### Questions ([example questions](Example-Questions))
-* question (name)
+* I would like to identify a user with a unique ID, store this on a server, then communicate an action via serial to a physical output assigned to that ID. How can I get this user ID in p5? (Roland)
 
 #### Add data set that interests you here
 * (data sets)
