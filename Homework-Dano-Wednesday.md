@@ -63,6 +63,14 @@ A big part of learning at ITP is learning from each other. So share your work an
 * (data sets)
 
 #### Add Homework Here
+* Andrew Urodov – 
+* Mengzhen Xiao –
+* Luna Olavarría Gallegos — 
+* Adekemi Sijuwade --
+* Dom Chang/ Blair Simmons --
+* Sam Chasan -- 
+* Jason Yung - 
+
 
 
 ## Week 5
