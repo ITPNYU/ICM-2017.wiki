@@ -183,7 +183,7 @@ function mousePressed(){
 ### Add Your Homework
 * Andrew Urodov – [URL](http://alpha.editor.p5js.org/andrewurodov/sketches/Sy6eSCznZ), [Blog](https://medium.com/@itpfall2017a/corgi-confetti-761f7f9759e6)
 * Mengzhen Xiao –[Fountain](https://alpha.editor.p5js.org/amyxiao/sketches/B1EmOlD2b), [Collisions](http://alpha.editor.p5js.org/amyxiao/sketches/By6JbGP2W), [Button Array](https://alpha.editor.p5js.org/amyxiao/sketches/rySZ4fonZ), [Blog](https://www.mengzhenxiao.com/single-post/2017/10/07/Class-And-Arrays)
-* Luna Olavarría Gallegos —
+* Luna Olavarría Gallegos — [stray ball](https://alpha.editor.p5js.org/luna.og/sketches/r15z-9i3Z), [reappearing ball](http://alpha.editor.p5js.org/luna.og/sketches/B1fE1uT2Z), [paint](http://alpha.editor.p5js.org/luna.og/sketches/BJqQIRf3-)
 * Adekemi Sijuwade --
 * Dom Chang -- [Bouncy Balls](https://patchbae.github.io/Bouncing-Balls/)
 * Blair Simmons -- [Ants](https://alpha.editor.p5js.org/blairsimmons/sketches/r1979UK2W)
