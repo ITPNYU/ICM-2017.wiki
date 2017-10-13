@@ -299,3 +299,5 @@ function draw() {
 * Nicolas Sanin -- [my blog](http://www.nicosanin.co/blog/), [my sketch](http://alpha.editor.p5js.org/full/HJ-mpxU9b)
 * Sandy Hsieh -- [my blog](http://www.sandyhsieh.com/blog/category/icm/), [my sketch](http://alpha.editor.p5js.org/yhh305/sketches/H1Xb-zsqW)
 * Nicolas -- [dice](https://alpha.editor.p5js.org/nicosanin/sketches/BymKUkn3W)
+
+* Nicolas Sanin --[Ases high!] (https://alpha.editor.p5js.org/nicosanin/sketches/BymKUkn3W)
