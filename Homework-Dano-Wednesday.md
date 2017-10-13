@@ -22,6 +22,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [Simple Serial (with only Data Callback)](http://alpha.editor.p5js.org/dano/sketches/Hylulk32-)
 * [Complicated Serial (With All Callbacks)](http://alpha.editor.p5js.org/dano/sketches/ry_dY2onb)
 * [Video about Serial](https://vimeo.com/237203208)
+
+Simple Arduino Code for Sending Analog Readings
 ```
 void setup() {
   // initialize serial communication at 9600 bits per second:
