@@ -53,7 +53,7 @@
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Effy -- [ICM w6](),[Double Veil](https://alpha.editor.p5js.org/effyfan/sketches/H1NWrHbTb)
-   * Kathy -- [icm week 6](https://wordpress.com/post/kaaaaathy.wordpress.com/2221), [personal site, p5](http://alpha.editor.p5js.org/kathymakes/sketches/rkfwhL63Z), [personal site, live](http://kaaathy.com)
+   * Kathy -- [icm week 6](https://wordpress.com/post/kaaaaathy.wordpress.com/2221), [personal site [p5]](http://alpha.editor.p5js.org/kathymakes/sketches/rkfwhL63Z), [personal site [live]](http://kaaathy.com)
 
 ## Week 5
 1. TEST YOURSELF
