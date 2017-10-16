@@ -220,6 +220,7 @@ Allison's notes:
 
 * [Arrays and objects](http://creative-coding.decontextualize.com/arrays-and-objects/)
 * [Objects with methods](http://creative-coding.decontextualize.com/objects-with-methods/) 
+* [Classes and objects](http://creative-coding.decontextualize.com/object-factories/)
 
 See also:
 
