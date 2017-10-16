@@ -224,6 +224,8 @@ Allison's notes:
 See also:
 
 * [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA) cover more about objects, arrays, and the constructor function.
+* More recent Shiffman videos: [Arrays of objects](https://www.youtube.com/watch?v=fBqaA7zRO58),
+[Particle systems](https://www.youtube.com/watch?v=UcdigVaIYAk)
 * Getting Started with p5.js, chapters 10 and 11.
 
 ### Assignment
@@ -232,12 +234,8 @@ Arrays and objects allow you to do something new with your programs: keep track
 of user action over the course of your sketch's execution. For this week's
 assignment, create a sketch that takes advantage of your new skills. The sketch
 should allow the user to use clicks, keypresses, etc. to add new elements to
-the scene (and potentially to remove them later). Your sketch should use (1) at
-least one array and (2) a constructor function that creates objects.
-
-Additionally, in your blog post this week, please include some thoughts on the
-synthesis workshop, what you liked or didn't like about it, and any
-documentation of what you made.
+the scene (and potentially to remove them later). Your sketch should use an
+*array of objects*. (Using a constructor function or the `class` syntax is optional.)
 
 ### Examples
 
@@ -255,7 +253,7 @@ class can be found here.
 * p5.dom section of Chapter 13 in Getting Started with P5.js
 * [Tutorial: Beyond the Canvas in P5](https://github.com/processing/p5.js/wiki/Beyond-the-canvas)
 
-## Week 7
+## Week 6
 
 ### Review
 
@@ -303,7 +301,7 @@ To read:
 * [p5.js tutorial on loading external data](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
 * [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp 
 
-## Week 8
+## Week 7
 
 ### Review
 
@@ -353,7 +351,7 @@ Look here for potential data sets:
 * [Videos 11.1-11.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
 * Chapter 7 in Getting Started with P5.js
 
-## Week 9
+## Week 8
 
 ### Review
 
@@ -411,7 +409,7 @@ Inspiration
 * [Danny Rozin](http://www.smoothware.com/danny/)
 * [Nam June Paik](https://www.youtube.com/results?search_query=nam+june+paik)
 
-## Week 10
+## Week 9
 
 ### Mobile notes
 
@@ -465,7 +463,7 @@ a title in mind. Document your proposal on your blog and post a link to it below
 
 [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2016/wiki/Final-project-samples).
 
-## Week 11
+## Week 10
 
 Text and type notes:
 
