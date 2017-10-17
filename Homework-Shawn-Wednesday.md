@@ -51,6 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Add Homework Here
 * Shawn Van Every -- [blog post](url to blog), [DOM Example](http://alpha.editor.p5js.org/shawn/sketches/HJJxWkn3Z) -- any other comments
+* Jenna Xu -- [e-Reader for the elderly: ICM/PCOMP Mashup](http://www.xujenna.com/itp_blog/2017/10/17/e-reader-for-the-hard-of-seeing/)
 
 
 ## Week 5
