@@ -58,6 +58,8 @@
    * Jesse -- [ICM Week 6] , [preliminary etch a sketch](http://alpha.editor.p5js.org/jps723/sketches/r1ZZllqn-)
    * Kim -- [ICM Week 6](http://www.madbunnykim.com/2017/10/16/icm-week-6/#more-345), [Snap a pic](http://alpha.editor.p5js.org/madbunnykim/sketches/HJlAyYG6W)
 * Yeonhee -- [ICM Week 6](http://www.yeonheelee.com/icm-week-6/), [My ICM Page - P5 Web Editor](http://alpha.editor.p5js.org/yeony102/sketches/ryX-1Ix6-), [My ICM Page - Full Screen](http://alpha.editor.p5js.org/full/ryX-1Ix6-)
+* Joohyun -- [ICM Week 6](http://www.parkjoohyun.com/2017/10/15/week-6-html/), [Sponge Bob](http://alpha.editor.p5js.org/JoohyunPark/sketches/BJtgOyQaW)
+
 
 ## Week 5
 1. TEST YOURSELF
