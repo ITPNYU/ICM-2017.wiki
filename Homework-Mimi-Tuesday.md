@@ -1,4 +1,6 @@
 ## Week 9
+0. [SIGN UP TO PRESENT](https://docs.google.com/a/nyu.edu/spreadsheets/d/1aRodMTj4g7dBZFFjMbGxTNvIEUUf2XAsby5nZXOxWMc/edit?usp=sharing)
+
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/a/nyu.edu/document/d/1tMpmNOBucORifbA5ulWke468aQx2jJbRLO7U9wzaM-Y/edit?usp=sharing)
 
