@@ -67,6 +67,8 @@
 * Haiyi -- [Play with an Existing Website in p5.js](http://www.haiyihuangblog.com/2017/10/17/play-with-an-existing-website-in-p5-js/), [90s throwback](http://alpha.editor.p5js.org/haiyiii/sketches/rJXfD7X6Z)
 * Beverly -- [ICM Week 6](https://beverlychou.com/itp/2017/10/17/icm-week-6/), [Cat/Dog Gif Slider (on my site)](http://beverlychou.com/ICM/W6-p5-cat-dog-gif-slider/), [(on web editor - but file paths not working?)](https://alpha.editor.p5js.org/bevchou/sketches/HJEkSI76b)
 * Marco -- [ICM Week 6](http://www.chattinoutloud.com/2017/10/17/icm-week-6/), [Tony's Website](http://alpha.editor.p5js.org/marcowylie/sketches/B16ZZVWpb?name=)
+* Eva -- [ICM Week 6](https://wp.nyu.edu/evachen/2017/10/17/icm-week-6-html/), [Ball Style](http://alpha.editor.p5js.org/EvaYipeng/sketches/BkmAh5mpb)
+
 
 
 ## Week 5
