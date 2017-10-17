@@ -56,7 +56,7 @@
    * Effy -- [ICM w6](), [Double Veil](https://alpha.editor.p5js.org/full/H1NWrHbTb)
    * Kathy -- [icm week 6](https://wordpress.com/post/kaaaaathy.wordpress.com/2221), [personal site [p5]](http://alpha.editor.p5js.org/kathymakes/sketches/rkfwhL63Z), [personal site [live]](http://kaaathy.com)
    * Hye Ryeong Shin -- [ICM Week 6: HTML Edit](https://hrs284.tumblr.com/post/166417148651/icm-week-6-html-edit), [Dessert Website](http://alpha.editor.p5js.org/hyershin/sketches/rJE9sNgab)
-   * Jesse -- [ICM Week 6](https://jessesimpson.tumblr.com/post/166479486039/inching-along) [Inching Along](http://alpha.editor.p5js.org/jps723/sketches/r1ZZllqn-)
+   * Jesse -- [ICM Week 6](https://jessesimpson.tumblr.com/post/166479486039/inching-along) [Inching Along](http://alpha.editor.p5js.org/jps723/sketches/B1-jk3zp-)
    * Kim -- [ICM Week 6](http://www.madbunnykim.com/2017/10/16/icm-week-6/#more-345), [Snap a pic](http://alpha.editor.p5js.org/madbunnykim/sketches/HJlAyYG6W)
 * Yeonhee -- [ICM Week 6](http://www.yeonheelee.com/icm-week-6/), [My ICM Page - P5 Web Editor](http://alpha.editor.p5js.org/yeony102/sketches/ryX-1Ix6-), [My ICM Page - Full Screen](http://alpha.editor.p5js.org/full/ryX-1Ix6-)
 * Joohyun -- [ICM Week 6](http://www.parkjoohyun.com/2017/10/15/week-6-html/), [Sponge Bob](http://alpha.editor.p5js.org/JoohyunPark/sketches/BJtgOyQaW)
