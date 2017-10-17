@@ -1,26 +1,4 @@
 ## Week 9
-0: SIGN UP TO PRESENT:
-   - Next Week: Data
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-   - 2 Weeks: Sound & Video
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-      * Your name here
-
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/a/nyu.edu/document/d/1tMpmNOBucORifbA5ulWke468aQx2jJbRLO7U9wzaM-Y/edit?usp=sharing)
 
