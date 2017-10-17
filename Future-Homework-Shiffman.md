@@ -37,8 +37,10 @@
 
 #### Questions ([example questions](Example-Questions))
 * question (name)
+* When using the mousePressed() function, where does createP print to? (Lauren)
 
 #### Add data set that interests you here
 * (data sets)
 
 #### Add Homework Here
+* Lauren -- [hedgehogs + slider](http://alpha.editor.p5js.org/lauren_race/sketches/BJYvOpMa-) / [hedgehogs + slider blog](http://itp.laurenrace.life/2017/10/17/icm-adding-html-elements/)
