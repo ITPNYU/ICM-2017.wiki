@@ -61,6 +61,7 @@
 * Yeonhee -- [ICM Week 6](http://www.yeonheelee.com/icm-week-6/), [My ICM Page - P5 Web Editor](http://alpha.editor.p5js.org/yeony102/sketches/ryX-1Ix6-), [My ICM Page - Full Screen](http://alpha.editor.p5js.org/full/ryX-1Ix6-)
 * Joohyun -- [ICM Week 6](http://www.parkjoohyun.com/2017/10/15/week-6-html/), [Sponge Bob](http://alpha.editor.p5js.org/JoohyunPark/sketches/BJtgOyQaW)
 * Chengchao -- [ICM Week 6](http://www.chengchao.tech/2017/10/16/icm-week6/), [Page](http://alpha.editor.p5js.org/ChaoChris/sketches/S1pZpdG6Z)
+* Simon -- [ICM Week 6](http://www.simonmarqvard.com/2017/10/17/icm-week-6-introduction-to-domhtmlcss/), [Hidden treasure](https://alpha.editor.p5js.org/Simonmarqvard/sketches/B12PUzmp-)
 
 
 ## Week 5
