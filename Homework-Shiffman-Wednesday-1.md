@@ -47,9 +47,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * I would like to identify a user with a unique ID, store this on a server, then communicate an action via serial to a physical output assigned to that ID. How can I get this user ID in p5? (Roland)
 
 #### Add data set that interests you here
-* (data sets)
+* [webcams.travel](https://www.webcams.travel/api/#) & [sunrise sunset times](https://sunrise-sunset.org/api) (Ellen)
 
 #### Add Homework Here
+* Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/S1ciBAkpZ), [Blog Post](https://ellennickles.com/itpblog/2017/10/14/week-6-dom-and-serial)
 
 ## Week 5
 
