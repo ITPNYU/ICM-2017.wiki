@@ -68,6 +68,7 @@
 * Beverly -- [ICM Week 6](https://beverlychou.com/itp/2017/10/17/icm-week-6/), [Cat/Dog Gif Slider (on my site)](http://beverlychou.com/ICM/W6-p5-cat-dog-gif-slider/), [(on web editor - but file paths not working?)](https://alpha.editor.p5js.org/bevchou/sketches/HJEkSI76b)
 * Marco -- [ICM Week 6](http://www.chattinoutloud.com/2017/10/17/icm-week-6/), [Tony's Website](http://alpha.editor.p5js.org/marcowylie/sketches/B16ZZVWpb?name=)
 * Eva -- [ICM Week 6](https://wp.nyu.edu/evachen/2017/10/17/icm-week-6-html/), [Ball Style](http://alpha.editor.p5js.org/EvaYipeng/sketches/BkmAh5mpb)
+* Stephanie -- [ICM Week 6](http://alpha.editor.p5js.org/stephanierenee/sketches/ryA_0gQTW)
 
 
 
