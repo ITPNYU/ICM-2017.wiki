@@ -78,7 +78,7 @@ void loop() {
 #### Add Homework Here
 * Andrew Urodov – 
 * Mengzhen Xiao –
-* Luna Olavarría Gallegos — 
+* Luna Olavarría Gallegos — [Arduino With Color](http://alpha.editor.p5js.org/luna.og/sketches/rJzLGf2n-), [slider]
 * Adekemi Sijuwade --
 * Dom Chang/ Blair Simmons --
 * Sam Chasan -- [Are you a cat?](http://alpha.editor.p5js.org/samchasan/sketches/HJIhhM4aW), [Colorpicker](http://alpha.editor.p5js.org/samchasan/sketches/BJEmtHWaW)
