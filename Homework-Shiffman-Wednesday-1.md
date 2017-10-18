@@ -48,9 +48,11 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Add data set that interests you here
 * [webcams.travel](https://www.webcams.travel/api/#) & [sunrise sunset times](https://sunrise-sunset.org/api) (Ellen)
+* Interested in museum APIs (https://www.programmableweb.com/category/museums/api) - Elizabeth
 
 #### Add Homework Here
 * Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/S1ciBAkpZ), [Blog Post](https://ellennickles.com/itpblog/2017/10/14/week-6-dom-and-serial)
+* Elizabeth - [My Sketch](http://alpha.editor.p5js.org/fergfluff/sketches/B1ZDYUMa-) [Blog Post] (http://www.itpblogelizabethferguson.com/2017/10/16/class-6-small-project-squeeze-a-lime/)
 
 ## Week 5
 
