@@ -55,7 +55,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Rebecca Skurnik-- [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/17/dom-manipulation/), [sketch](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/r1NJRf4T-)
 * Carrie Wang -- [blog post](http://carriesijiawang.com/enter-the-void/), [Noise](http://alpha.editor.p5js.org/re7l/sketches/HkDUm84pb)
 * James Huang -- [Blog post](http://www.jhjameshuang.com/blog/icm/mousedragfireworks/), [MouseDrag](https://alpha.editor.p5js.org/pondjames007/sketches/HkeMopjh-)
-* Asha Veeraswamy -- [blog post], [Flower Pot](http://alpha.editor.p5js.org/AshAvenue/sketches/BJFjsX7Tb)
+* Asha Veeraswamy -- [blog post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/10/18/icm-week-6-flower-pot/), [Flower Pot](http://alpha.editor.p5js.org/AshAvenue/sketches/BJFjsX7Tb)
 * Michael Fuller -- lots of Puffins http://alpha.editor.p5js.org/mfuller/sketches/BkycZz4TW http://alpha.editor.p5js.org/mfuller/sketches/rJ8LM64aZ
 * Lu Wang -- GA [blog],[sketch](http://alpha.editor.p5js.org/techlu/sketches/SJiCaAVTW)
 * Huiyi Chen -- [blog],[new brick breaker](http://alpha.editor.p5js.org/Huiyi/sketches/SkhW3tf6Z)
