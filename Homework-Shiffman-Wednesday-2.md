@@ -44,7 +44,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * [Some DOM Stuff](http://alpha.editor.p5js.org/icm/sketches/rkIRjqo3b)
 
 #### Questions ([example questions](Example-Questions))
-* question (name)
+* How does the mouseWheel function work for a mouse w/o a wheel? Does it even work? (Tee) 
 
 #### Add data set that interests you here
 * link to dataset (name)
