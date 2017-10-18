@@ -63,6 +63,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Terrick Gutierrez - [blog], [Speaker](http://alpha.editor.p5js.org/full/H1gDpgSa-)(http://alpha.editor.p5js.org/Terrick03/sketches/H1gDpgSa-)
 
 
+
 ## Week 5
 
 ###  Read / Watch
