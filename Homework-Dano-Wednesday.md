@@ -12,7 +12,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 # Week 7
 
-Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  All students should complete the assignments for this week and next but only 1/2 will present each week.
+Start thinking about and doing some mini trial runs for a final project.  They can be small sketches that form a tiny component of a larger idea.  
 
 1. Create a sketch that uses an external data source.  Plan to present in class using the classroom computer or your own laptop if you prefer.  Here are some ideas:
     - Track personal data over the course of a few days (exercise, sleep, computer use, eating, etc.).  Enter the data manually into a JSON file and visualize the results.
