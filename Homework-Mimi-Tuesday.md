@@ -111,7 +111,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Effy -- [ICM w6](), [Double Veil](https://alpha.editor.p5js.org/full/H1NWrHbTb)
+   * Effy -- [ICM w6](https://effyfan.wordpress.com/2017/10/18/icm-week-6/), [Double Veil](https://alpha.editor.p5js.org/full/H1NWrHbTb)
    * Kathy -- [icm week 6](https://wordpress.com/post/kaaaaathy.wordpress.com/2221), [personal site [p5]](http://alpha.editor.p5js.org/kathymakes/sketches/rkfwhL63Z), [personal site [live]](http://kaaathy.com)
    * Hye Ryeong Shin -- [ICM Week 6: HTML Edit](https://hrs284.tumblr.com/post/166417148651/icm-week-6-html-edit), [Dessert Website](http://alpha.editor.p5js.org/hyershin/sketches/rJE9sNgab)
    * Jesse -- [ICM Week 6](https://jessesimpson.tumblr.com/post/166479486039/inching-along) [Inching Along](http://alpha.editor.p5js.org/jps723/sketches/B1-jk3zp-)
