@@ -80,7 +80,8 @@ void loop() {
 * Mengzhen Xiao – [Star War with Serial](http://alpha.editor.p5js.org/amyxiao/sketches/rk01FNE6-), [Light with Capture](https://alpha.editor.p5js.org/amyxiao/sketches/HJZN3-S6W), [Dance](https://alpha.editor.p5js.org/amyxiao/sketches/rJgYtGSab)
 * Luna Olavarría Gallegos — [Arduino With Color](http://alpha.editor.p5js.org/luna.og/sketches/rJzLGf2n-), [slider]
 * Adekemi Sijuwade --
-* Dom Chang/ Blair Simmons --
+* Dom Chang
+* Blair Simmons --
 * Sam Chasan -- [Are you a cat?](http://alpha.editor.p5js.org/samchasan/sketches/HJIhhM4aW), [Colorpicker](http://alpha.editor.p5js.org/samchasan/sketches/BJEmtHWaW)
 * Jason Yung - [Ball shooter w Serial](http://alpha.editor.p5js.org/jsy360/sketches/HyXNEB33-)
 
