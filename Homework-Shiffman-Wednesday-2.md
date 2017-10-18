@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Fanchi -- 
 * Sandy --
 * Lauren -- 
-* Tee --   
+* Tee --   [More Kanye](http://alpha.editor.p5js.org/TeeReggler/sketches/SJExhH3h-)
 * Vince -- 
 * Tong --    
 * Ruilin -- [The Rainy Day](http://alpha.editor.p5js.org/Really/sketches/Bk8360X6W)
