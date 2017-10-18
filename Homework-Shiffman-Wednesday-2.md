@@ -57,7 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Erin -- 
 * Fanchi -- [Sunsets](http://alpha.editor.p5js.org/rumexinaction/sketches/HJTKN-SaW)
 * Sandy -- [Serial Input to P5](http://www.sandyhsieh.com/blog/category/pcomp/)
-* Lauren -- 
+* Lauren -- [Hedgie Slider Blog](http://itp.laurenrace.life/2017/10/17/icm-adding-html-elements/) [Hedgie Slider Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/BJYvOpMa-) 
 * Tee --   [More Kanye](http://alpha.editor.p5js.org/TeeReggler/sketches/SJExhH3h-)
 * Vince -- 
 * Tong --    
