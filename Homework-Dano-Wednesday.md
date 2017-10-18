@@ -77,7 +77,7 @@ void loop() {
 
 #### Add Homework Here
 * Andrew Urodov – [Sliders dance + serial](http://alpha.editor.p5js.org/andrewurodov/sketches/HJqtZgmaW), [Blog](https://medium.com/@itpfall2017a/sliders-dance-serial-9e8e607a99b1)
-* Mengzhen Xiao – [Star War with Serial](http://alpha.editor.p5js.org/amyxiao/sketches/rk01FNE6-), [Light with Capture](https://alpha.editor.p5js.org/amyxiao/sketches/HJZN3-S6W)
+* Mengzhen Xiao – [Star War with Serial](http://alpha.editor.p5js.org/amyxiao/sketches/rk01FNE6-), [Light with Capture](https://alpha.editor.p5js.org/amyxiao/sketches/HJZN3-S6W), [Dance to control the light](https://alpha.editor.p5js.org/amyxiao/sketches/rJgYtGSab)
 * Luna Olavarría Gallegos — [Arduino With Color](http://alpha.editor.p5js.org/luna.og/sketches/rJzLGf2n-), [slider]
 * Adekemi Sijuwade --
 * Dom Chang/ Blair Simmons --
