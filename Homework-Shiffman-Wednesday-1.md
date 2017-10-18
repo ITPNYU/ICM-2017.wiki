@@ -62,7 +62,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chengtao - [My Sketch](http://alpha.editor.p5js.org/PeachYi/sketches/SytsMhf6Z), [Failed Sketch](http://alpha.editor.p5js.org/PeachYi/sketches/SyU6b3XpW), [Blog Post](http://www.chengtaoyi.com/computational-media/2017/10/17/week-06-homework-serial-communications)
 * MH - 
 * Keerthana -
-* Chelsea - 
+* Chelsea - [my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1tPGHNa-)
 * Kai-Che - 
 * Gabriel - 
 * Yang - [Sketch About DOM](http://alpha.editor.p5js.org/yangyang/sketches/SJiyIX4ab) ,and [Another project combining Pcomp and ICM](http://yangyang.blog/2017/10/3d-interactive-cube-on-screen/);
