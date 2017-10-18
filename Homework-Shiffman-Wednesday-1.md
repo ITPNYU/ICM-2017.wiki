@@ -53,6 +53,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 #### Add Homework Here
 * Ellen - [My Sketch](http://alpha.editor.p5js.org/enickles/sketches/S1ciBAkpZ), [Blog Post](https://ellennickles.com/itpblog/2017/10/14/week-6-dom-and-serial)
 * Elizabeth - [My Sketch - I worked on serial, will be using DOM this coming week!](http://alpha.editor.p5js.org/fergfluff/sketches/B1ZDYUMa-) [Blog Post](http://www.itpblogelizabethferguson.com/2017/10/16/class-6-small-project-squeeze-a-lime/)
+* Kellee - [My Sketch](http://alpha.editor.p5js.org/kdmassey2/sketches/SkmAwwhnW), [Blog Post](http://www.kellee.tech/2017/10/16/icm-dom-elements/)
 
 ## Week 5
 
