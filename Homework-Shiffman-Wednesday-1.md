@@ -65,7 +65,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Chelsea - 
 * Kai-Che - 
 * Gabriel - 
-* Yang - [Sketch About DOM](http://alpha.editor.p5js.org/yangyang/sketches/SJiyIX4ab)
+* Yang - [Sketch About DOM](http://alpha.editor.p5js.org/yangyang/sketches/SJiyIX4ab) [Another project combining Pcomp and ICM](http://yangyang.blog/2017/10/3d-interactive-cube-on-screen/);
 * Anita -
 * Roland - 
 * Ella - 
