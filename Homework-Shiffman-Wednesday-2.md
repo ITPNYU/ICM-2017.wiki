@@ -64,7 +64,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Meicheng -- 
 * Mai -- 
 * YuHao -- 
-* Yinghua -- 
+* Yinghua -- [Report the Next Harvey Weinstein] (https://alpha.editor.p5js.org/yy909/sketches/S1QIdXBTW)
 * Nicolas --  
 
 ## Week 5
