@@ -82,7 +82,7 @@ void loop() {
 * Adekemi Sijuwade --
 * Dom Chang/ Blair Simmons --
 * Sam Chasan -- [Are you a cat?](http://alpha.editor.p5js.org/samchasan/sketches/HJIhhM4aW), [Colorpicker](http://alpha.editor.p5js.org/samchasan/sketches/BJEmtHWaW)
-* Jason Yung - 
+* Jason Yung - [Ball shooter w Serial](http://alpha.editor.p5js.org/jsy360/sketches/HyXNEB33-)
 
 
 
