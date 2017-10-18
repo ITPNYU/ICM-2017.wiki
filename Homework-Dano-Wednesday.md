@@ -81,7 +81,7 @@ void loop() {
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade --
 * Dom Chang/ Blair Simmons --
-* Sam Chasan -- (Are you a cat?)[http://alpha.editor.p5js.org/samchasan/sketches/HJIhhM4aW],(Colorpicker)[http://alpha.editor.p5js.org/samchasan/sketches/BJEmtHWaW]
+* Sam Chasan -- [Are you a cat?](http://alpha.editor.p5js.org/samchasan/sketches/HJIhhM4aW),[Colorpicker](http://alpha.editor.p5js.org/samchasan/sketches/BJEmtHWaW)
 * Jason Yung - 
 
 
