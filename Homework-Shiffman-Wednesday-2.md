@@ -59,7 +59,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Tee --   
 * Vince -- 
 * Tong --    
-* Ruilin -- 
+* Ruilin -- [The Rainy Day](http://alpha.editor.p5js.org/Really/sketches/Bk8360X6W)
 * Meicheng -- 
 * Mai -- 
 * YuHao -- 
