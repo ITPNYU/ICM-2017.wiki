@@ -44,3 +44,6 @@
 
 #### Add Homework Here
 * Lauren -- [hedgehogs + slider](http://alpha.editor.p5js.org/lauren_race/sketches/BJYvOpMa-) / [hedgehogs + slider blog](http://itp.laurenrace.life/2017/10/17/icm-adding-html-elements/)
+* Fanchi -- [sun + slider](http://alpha.editor.p5js.org/rumexinaction/sketches/SyKHCGEa-)
+
+
