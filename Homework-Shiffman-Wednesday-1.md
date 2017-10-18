@@ -59,7 +59,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Elizabeth - [My Sketch - I worked on serial, will be using DOM this coming week!](http://alpha.editor.p5js.org/fergfluff/sketches/B1ZDYUMa-) [Blog Post](http://www.itpblogelizabethferguson.com/2017/10/16/class-6-small-project-squeeze-a-lime/)
 * Kellee - [My Sketch -> still needs work](http://alpha.editor.p5js.org/kdmassey2/sketches/SkmAwwhnW), [Blog Post](http://www.kellee.tech/2017/10/16/icm-dom-elements/)
 * Ayal - [Sketch of Mine](http://alpha.editor.p5js.org/Ayal1987/sketches/SyTm9-6nW), [Blog Possstt](http://www.ayalrosenberg.com/2017/10/16/class-6-dom-and-such/)
-* Ivy - 
+* Ivy - [My Sketch](http://alpha.editor.p5js.org/xmhany/sketches/BJ1-KHbab),[blog post](https://wp.nyu.edu/ivycookiemonster/2017/10/18/icm-html-w6/)
 * Chengtao - [My Sketch](http://alpha.editor.p5js.org/PeachYi/sketches/SytsMhf6Z), [Failed Sketch](http://alpha.editor.p5js.org/PeachYi/sketches/SyU6b3XpW), [Blog Post](http://www.chengtaoyi.com/computational-media/2017/10/17/week-06-homework-serial-communications)
 * MH - 
 * Keerthana -
