@@ -76,7 +76,7 @@ void loop() {
 * IBM Watson Tone Analyzer – [Link](https://watson-api-explorer.mybluemix.net/apis/tone-analyzer-v3#!/tone/tone)
 
 #### Add Homework Here
-* Andrew Urodov – [Sliders dance + Serial](http://alpha.editor.p5js.org/andrewurodov/sketches/HJqtZgmaW)
+* Andrew Urodov – [Sliders dance + serial](http://alpha.editor.p5js.org/andrewurodov/sketches/HJqtZgmaW), [Blog](https://medium.com/@itpfall2017a/sliders-dance-serial-9e8e607a99b1)
 * Mengzhen Xiao – [Star War with Serial](http://alpha.editor.p5js.org/amyxiao/sketches/rk01FNE6-)
 * Luna Olavarría Gallegos — [Arduino With Color](http://alpha.editor.p5js.org/luna.og/sketches/rJzLGf2n-), [slider]
 * Adekemi Sijuwade --
