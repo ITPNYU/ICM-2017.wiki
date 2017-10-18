@@ -58,7 +58,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Asha Veeraswamy -- [blog post], [Flower Pot](http://alpha.editor.p5js.org/AshAvenue/sketches/BJFjsX7Tb)
 * Michael Fuller -- lots of Puffins http://alpha.editor.p5js.org/mfuller/sketches/BkycZz4TW http://alpha.editor.p5js.org/mfuller/sketches/rJ8LM64aZ
 * Lu Wang -- GA [blog],[sketch](http://alpha.editor.p5js.org/techlu/sketches/SJiCaAVTW)
-* Huiyi Chen -- [blog],[new brick breaker](http://alpha.editor.p5js.org/techlu/sketches/SJiCaAVTW)
+* Huiyi Chen -- [blog],[new brick breaker](http://alpha.editor.p5js.org/Huiyi/sketches/SkhW3tf6Z)
 
 
 ## Week 5
