@@ -57,6 +57,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * James Huang -- [Blog post](http://www.jhjameshuang.com/blog/icm/mousedragfireworks/), [MouseDrag](https://alpha.editor.p5js.org/pondjames007/sketches/HkeMopjh-)
 * Asha Veeraswamy -- [blog post], [Flower Pot](http://alpha.editor.p5js.org/AshAvenue/sketches/BJFjsX7Tb)
 * Michael Fuller -- lots of Puffins http://alpha.editor.p5js.org/mfuller/sketches/BkycZz4TW http://alpha.editor.p5js.org/mfuller/sketches/rJ8LM64aZ
+* Lu Wang -- GA [blog],[sketch](http://alpha.editor.p5js.org/techlu/sketches/SJiCaAVTW)
 
 
 ## Week 5
