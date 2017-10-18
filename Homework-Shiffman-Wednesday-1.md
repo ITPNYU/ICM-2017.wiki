@@ -68,7 +68,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Gabriel - 
 * Yang - [Sketch About DOM](http://alpha.editor.p5js.org/yangyang/sketches/SJiyIX4ab) ,and [Another project combining Pcomp and ICM](http://yangyang.blog/2017/10/3d-interactive-cube-on-screen/);
 * Anita -[Sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/By4FNI46Z), still working on it, [blog](https://wp.nyu.edu/anita17/2017/10/18/icm-06/)
-* Roland - 
+* Roland - [very simple DADA sketch](http://alpha.editor.p5js.org/rollasoul/sketches/BJprh5VTW), [PComp-ICM project using serial](http://ouiouioui.space/itp/2017/10/17/pcomp-6-serial-communication-i-midterm-protoyping)
 * Ella - [Sketch](http://alpha.editor.p5js.org/full/B18kzqVa-),[Blog Post](http://www.ellachung.tech/2017/10/18/week-6-dom-elements/)
 * Ilana -
 
