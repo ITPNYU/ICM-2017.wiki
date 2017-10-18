@@ -128,6 +128,7 @@ function draw() {
 * How to debug in general? Specifically, P5.js web editor shows "loading..." when I tried to use a JSON file.
  There's no console error for me to track.
 * Does it matter if we include our script files in the <head></head> or <body></body>? (Yinghua)
+* Splice? Replacing what we whaat? Fanchi
 
 #### Homework Links
 * Phil - [constellation](http://alpha.editor.p5js.org/dongphilyoo/sketches/HkDHJBu3-) / [blog](http://www.dongphilyoo.com/blog/itp/icm/icm-week5-p5-js-class-for-loop/)
