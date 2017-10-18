@@ -60,6 +60,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Lu Wang -- GA [blog],[sketch](http://alpha.editor.p5js.org/techlu/sketches/SJiCaAVTW)
 * Huiyi Chen -- [blog],[new brick breaker](http://alpha.editor.p5js.org/Huiyi/sketches/SkhW3tf6Z)
 * Alan Peng -- [Emoji Machine with DOM](http://alpha.editor.p5js.org/boysonhudson/sketches/Skkx6tm6W), [Emoji Machine with DOM not working](http://alpha.editor.p5js.org/boysonhudson/sketches/BylNZfVp-)
+* Terrick Gutierrez - [blog], [Speaker] (http://alpha.editor.p5js.org/full/H1gDpgSa-)
 
 
 ## Week 5
