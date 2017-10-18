@@ -309,7 +309,7 @@ To read:
 
 Allison's notes:
 
-* [Arrays, objects and working with data](http://creative-coding.decontextualize.com/arrays-and-objects/)
+* [CSV files](http://creative-coding.decontextualize.com/csv-files/)
 * [Getting data from the
   web](https://gist.github.com/aparrish/9ee0dcb3c9c74f4e3e90#Getting-data-from-the-web)
   (just this section, ignore stuff before and after, it's for Python, not
@@ -323,7 +323,7 @@ See also:
 As always, all in-class examples can be browsed [here](https://alpha.editor.p5js.org/allison.parrish/sketches).
 
 [Here's the CSV we used in
-class.](http://creative-coding.decontextualize.com/sketches/teams_UTA_2015_games_teams_games.csv)
+class.](http://static.decontextualize.com/PRSA-adapted-aparrish.csv)
 
 ### Assignment
 
