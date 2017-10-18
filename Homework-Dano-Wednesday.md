@@ -76,8 +76,8 @@ void loop() {
 * (data sets)
 
 #### Add Homework Here
-* Andrew Urodov – 
-* Mengzhen Xiao –[Star War with Serial](http://alpha.editor.p5js.org/amyxiao/sketches/rk01FNE6-)
+* Andrew Urodov – [Sliders dance + Serial](http://alpha.editor.p5js.org/andrewurodov/sketches/HJqtZgmaW)
+* Mengzhen Xiao – [Star War with Serial](http://alpha.editor.p5js.org/amyxiao/sketches/rk01FNE6-)
 * Luna Olavarría Gallegos — [Arduino With Color](http://alpha.editor.p5js.org/luna.og/sketches/rJzLGf2n-), [slider]
 * Adekemi Sijuwade --
 * Dom Chang/ Blair Simmons --
