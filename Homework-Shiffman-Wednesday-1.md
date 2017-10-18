@@ -70,7 +70,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Anita -[Sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/By4FNI46Z), still working on it, [blog](https://wp.nyu.edu/anita17/2017/10/18/icm-06/)
 * Roland - [very simple DADA sketch](http://alpha.editor.p5js.org/rollasoul/sketches/BJprh5VTW), [PComp-ICM project using serial](http://ouiouioui.space/itp/2017/10/17/pcomp-6-serial-communication-i-midterm-protoyping), [blog-post](http://ouiouioui.space/itp/2017/10/18/icm-6-html-css-dom-dada)
 * Ella - [Sketch](http://alpha.editor.p5js.org/full/B18kzqVa-),[Blog Post](http://www.ellachung.tech/2017/10/18/week-6-dom-elements/)
-* Ilana -
+* Ilana - [My Sketch - I worked on serial, will be using DOM this coming week!](http://alpha.editor.p5js.org/bonder/sketches/Sk6jfcGpW) [Blog Post]
 
 
 ## Week 5
@@ -149,7 +149,7 @@ function draw() {
 * Anita -[my sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/ryjBtXihW), [blog post](https://wp.nyu.edu/anita17/2017/10/10/icm-05/)
 * Roland - [single object](http://alpha.editor.p5js.org/rollasoul/sketches/B1qIKNj2Z), [multiple objects](http://alpha.editor.p5js.org/rollasoul/sketches/BJ0qsNinZ), [blog post](http://ouiouioui.space/itp/2017/10/11/icm-5-classes-arrays-koi-ponds)
 * Ella - [my sketch](http://alpha.editor.p5js.org/full/Hyu0GBjh-), [blog post](http://www.ellachung.tech/?p=382)
-* Ilana -
+* Ilana - [my sketch](http://alpha.editor.p5js.org/bonder/sketches/HyNnqu62Z), [blog post](http://www.bonder.tech/2017/10/13/trump-kimjong-p5-js-collage-sketches/)
 
 
 ## Week 4
