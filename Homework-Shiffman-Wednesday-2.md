@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * link to dataset (name)
 
 #### Add Homework Here
-* Phil - 
+* Phil - [blog](http://www.dongphilyoo.com/blog/itp/icm/icm-week6-p5-js-serial-port-communication-with-arduino/)
 * Shawn -- 
 * Erin -- 
 * Fanchi -- 
