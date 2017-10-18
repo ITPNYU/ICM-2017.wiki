@@ -45,7 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * How does the mouseWheel function work for a mouse w/o a wheel? Does it even work? (Tee) 
-* Why it is not right to move the "playing = !playing" line in front of the if and else statements in [this code snippet](https://p5js.org/examples/dom-video.html)? I know that it's to toggle the true and false statuses of playing the video and it will reverse the two statuses if it's moved to the front, which will not match with the mousePress anymore. But when I tried to walk through each step and print its result, I just couldn't believe what I see :(... (Yinghua)
+* Why it is not right to move the "playing = !playing" line in front of the if and else statements in [this code snippet](https://p5js.org/examples/dom-video.html)? I know that it's to toggle the true and false statuses of playing the video and it will reverse the two statuses if it's moved to the front, which will not match the mousePress actions anymore. But I just couldn't see through the logic and don't like to believe what I saw when walking through each step and printing out the results :(... (Yinghua)
 
 #### Add data set that interests you here
 * link to dataset (name)
