@@ -45,6 +45,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 #### Questions ([example questions](Example-Questions))
 * I would like to identify a user with a unique ID, store this on a server, then communicate an action via serial to a physical output assigned to that ID. How can I get this user ID in p5? (Roland)
+* Is there a good way to organize files and sketches when we are implementing serial communications to p5? (Chengtao)
 
 #### Add data set that interests you here
 * [webcams.travel](https://www.webcams.travel/api/#) & [sunrise sunset times](https://sunrise-sunset.org/api) (Ellen)
