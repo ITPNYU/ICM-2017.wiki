@@ -31,7 +31,6 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * [ITP Project Finder API](http://alpha.editor.p5js.org/icm/sketches/Hk4GfS8Tb)
 * [Wikipedia API](http://alpha.editor.p5js.org/icm/sketches/SJcgmBLTb)
 * [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F17/tree/master/week3-apis-data)
-* [More Data Examples from GSWP5](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
 
 #### Questions ([example questions](Example-Questions))
 
