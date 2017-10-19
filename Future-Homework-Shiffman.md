@@ -7,6 +7,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
     - Count word frequencies in two different text sources (i.e. two different authors, two different newspapers, two different political speeches) and visualize the results.
     - Use [weather data](http://openweathermap.org/) to affect elements in a sketch.
     - Gather data from a google spreadsheet and use in a sketch.
+    - Try one of the APIs from the examples below: [Wordnik](http://developer.wordnik.com/), [NY Times](https://developer.nytimes.com/), [Giphy](https://developers.giphy.com/), [Wikipedia](https://www.mediawiki.org/wiki/API:Main_page)
     - **[Here's a list of other data sources](Data-Sources)** you might investigate and try.
     - If you are interested in maps, check out ITP 2nd year Cris's [Mappa](https://github.com/cvalenzuela/Mappa) p5.js library.
 
