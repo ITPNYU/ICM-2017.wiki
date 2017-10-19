@@ -16,7 +16,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
     - [Videos about word counting and text analysis](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bZQkJcGM5S9fn9R9Yyd8iZ) - videos are from the A to Z class and include some materials out of scope of our class.
     - Getting Started with p5.js - chapter 12
     - [Tutorial about data 1](https://github.com/processing/p5.js/wiki/Loading-external-files:-AJAX,-XML,-JSON)
-    - [Tutorial about data 2](http://shiffman.net/a2z/text-analysis/) - these notes are from the A to Z class and include some materials out of scope of our class.
+    - [Tutorial about data 2](http://shiffman.net/a2z/data-apis/) - these notes are from the A to Z class and include some materials out of scope of our class.
     - [Art and the API](http://blog.blprnt.com/blog/blprnt/art-and-the-api), Jer Thorp
     - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
