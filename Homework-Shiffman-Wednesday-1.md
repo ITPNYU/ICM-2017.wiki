@@ -40,7 +40,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F17/tree/master/week3-apis-data)
 
 #### Questions ([example questions](Example-Questions))
-* Need API-inspiration? Check the public-APIs Git[https://github.com/toddmotto/public-apis] (Roland)
+* Need API-inspiration? [Check the public-APIs Git](https://github.com/toddmotto/public-apis) (Roland)
 
 ### Add Link Your Homework
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!*
