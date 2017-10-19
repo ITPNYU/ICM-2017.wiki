@@ -43,6 +43,24 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * question (name)
 
 ### Add Link Your Homework
+**All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!**
+* **Elizabeth** -
+* **Ilana** -
+* **Gabriel** -
+* **Ivy** -
+* **Roland** -
+* **Anita** -
+* **Kai-Che** -
+* **Kellee** -
+* Ellen -
+* Chengtao -
+* Yang -
+* MH -
+* Ella -
+* Keerthana -
+* Chelsea -
+* Ayal -
+
 
 # Week 6
 
