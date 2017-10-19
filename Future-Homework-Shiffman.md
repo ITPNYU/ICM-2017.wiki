@@ -22,20 +22,16 @@ Start thinking about and doing some mini trial runs for a final project.  They c
     - [The Anxieties of Big Data](http://thenewinquiry.com/essays/the-anxieties-of-big-data/), Kate Crawford
 
 #### Examples
-* [JSON Basics](https://alpha.editor.p5js.org/projects/B1INxoB1x)
-* [More JSON](http://alpha.editor.p5js.org/projects/SkubbjHyg)
-* [Weather Data](http://alpha.editor.p5js.org/projects/SJeFZjBkx)
-* [Giphy API](http://alpha.editor.p5js.org/projects/HymZGjrye)
-* [Wordnik API](http://alpha.editor.p5js.org/projects/rkJCfiSJx)
+* [JSON Basics](http://alpha.editor.p5js.org/icm/sketches/ryEKxHIpb)
+* [JSON from Corpora](http://alpha.editor.p5js.org/icm/sketches/rJ4jxSL6b)
+* [Weather Data](http://alpha.editor.p5js.org/icm/sketches/SymlbHIaW)
+* [Giphy API](http://alpha.editor.p5js.org/icm/sketches/BJZXWSLp-)
+* [Wordnik API](http://alpha.editor.p5js.org/icm/sketches/B18EWHLpZ)
 * [NYTimes](https://alpha.editor.p5js.org/icm/sketches/SyWfOmBTZ)
-* [ITP Project Finder API](https://alpha.editor.p5js.org/projects/rkcxdg7ke)
-* [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F16/tree/gh-pages/week3-apis-data)
+* [ITP Project Finder API](http://alpha.editor.p5js.org/icm/sketches/Hk4GfS8Tb)
+* [Wikipedia API](http://alpha.editor.p5js.org/icm/sketches/SJcgmBLTb)
+* [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F17/tree/master/week3-apis-data)
 * [More Data Examples from GSWP5](https://github.com/lmccart/gswp5.js-code/tree/master/12_Data)
-* In-Class
-  * [Wordnik](http://alpha.editor.p5js.org/projects/Bkb7WPU1l)
-  * [Flipping](http://alpha.editor.p5js.org/projects/Bk0UbLUJx)
-  * [Drag and Drop](http://alpha.editor.p5js.org/projects/rkwVCrIkl)
-  * [createImg()](http://alpha.editor.p5js.org/projects/B1SmhBLJx)
 
 #### Questions ([example questions](Example-Questions))
 
