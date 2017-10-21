@@ -50,6 +50,9 @@
 
 #### Questions ([example questions](Example-Questions))
    - How can I reset data with empty canvas(or browser) whenever the button is pressed?
+   - Advantages of JSON v. CSV?  Is JSON primarily a way to pull data from the web?
+   - If I pull data from relatively unformatted source (\n separated values), should I put it into JSON or an array of arrays?
+
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
