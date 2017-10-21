@@ -45,6 +45,22 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 #### Questions ([example questions](Example-Questions))
 
 ### Add Link Your Homework
+*All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!*
+* **James** -
+* **Terrick** -
+* **Itay** -
+* **Alan** -
+* **Rebecca** -
+* **Heng** -
+* **Asha** -
+* **Arnav** -
+* Stephanie -
+* Huiyi - 
+* Michael -
+* Carrie -
+* Lu -
+* Jenna -
+* Yan - 
 
 # Week 6
 
