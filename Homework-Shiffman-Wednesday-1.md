@@ -123,7 +123,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Keerthana -
 * Chelsea - [my sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/r1tPGHNa-)
 * Kai-Che - 
-* Gabriel - [Blog](http://brasilvr.com.br/icm-bouncing-ball-saga-6-function/)
+* Gabriel - [my sketch](http://alpha.editor.p5js.org/Brasil.Gabriel/sketches/BJmCGnfT-),[Blog](http://brasilvr.com.br/icm-bouncing-ball-saga-6-function/)
 * Yang - [Sketch About DOM](http://alpha.editor.p5js.org/yangyang/sketches/SJiyIX4ab) ,and [Another project combining Pcomp and ICM](http://yangyang.blog/2017/10/3d-interactive-cube-on-screen/);
 * Anita -[Sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/By4FNI46Z), still working on it, [blog](https://wp.nyu.edu/anita17/2017/10/18/icm-06/)
 * Roland - [very simple DADA sketch](http://alpha.editor.p5js.org/rollasoul/sketches/BJprh5VTW), [PComp-ICM project using serial](http://ouiouioui.space/itp/2017/10/17/pcomp-6-serial-communication-i-midterm-protoyping), [blog-post](http://ouiouioui.space/itp/2017/10/18/icm-6-html-css-dom-dada)
