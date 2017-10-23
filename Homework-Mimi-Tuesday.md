@@ -56,6 +56,7 @@
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Kathy Wu -- [icm week 9](https://wordpress.com/post/kaaaaathy.wordpress.com/2359), [stop & frisk 2016](http://alpha.editor.p5js.org/kathymakes/sketches/B1BgPCDTZ)
 
 ## Week 6
 1. TEST YOURSELF
