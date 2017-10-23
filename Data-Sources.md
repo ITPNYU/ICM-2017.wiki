@@ -26,4 +26,4 @@
 * [UN] (https://www.undata-api.org/)
 * [CDC] (https://tools.cdc.gov/syndication/api.aspx)
 * [OECD] (https://data.oecd.org/api/)
-* [Global Health Observatory data repository] (http://apps.who.int/gho/data/node.home)
+* Global Health Observatory data repository - (http://apps.who.int/gho/data/node.home)
