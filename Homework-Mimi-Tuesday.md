@@ -1,4 +1,34 @@
-## Week 9
+## Week 8
+1. DO: 
+   - Create a sketch that uses external media (sound or video).  Some ideas are:
+      - Make something responsive to microphone input.
+      - Create a "photobooth" with augmented snapshots from a camera. 
+      - Create a "painting" system that colors pixels according to camera input. 
+   - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
+
+2. READ
+   - [Using Viewport Meta-tag to Format Web Page for Devices](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
+   - [Hammer.js](http://hammerjs.github.io/)
+   - [Touch Event Listeners](http://p5js.org/reference/#group-Events)
+3. Examples + Resources
+   - In Class:
+      * [Image Reference](https://p5js.org/reference/#group-Image)
+      * [p5.dom Media Element](https://p5js.org/reference/#/libraries/p5.dom)
+      * [p5.Sound Library](https://p5js.org/reference/#/libraries/p5.sound)
+      * [Pointillist Totoro](http://alpha.editor.p5js.org/mimi/sketches/r1FIO-3kg)
+      * [Capture + Paint](https://alpha.editor.p5js.org/mimi/sketches/S116RijTZ)
+      * [SoundBall()](http://alpha.editor.p5js.org/mimi/sketches/BkTEkyd1g)
+      * [Do-A-Deer](http://alpha.editor.p5js.org/mimi/sketches/SytAfnoTZ)
+   - [Mobile Examples](https://github.com/ITPNYU/ICM-2015/tree/master/10_mobile)
+   - [Mobile Examples from Jiashan](https://github.com/OhJia/p5MobileWebExamples)
+
+#### Questions ([example questions](Example-Questions))
+   * I need to review how to use and find the array values from a JSON file - Samantha
+ 
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+
+## Week 7
 0. [SIGN UP TO PRESENT](https://docs.google.com/a/nyu.edu/spreadsheets/d/1aRodMTj4g7dBZFFjMbGxTNvIEUUf2XAsby5nZXOxWMc/edit?usp=sharing)
 
 1. TEST YOURSELF
