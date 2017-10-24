@@ -63,6 +63,8 @@
    * Jesse Simpson --[ICM Week 7](https://jessesimpson.tumblr.com/post/166733669804/data-sets-how-happy-in-somerville), [How Happy in Somerville?](https://alpha.editor.p5js.org/jps723/sketches/rkD-eXop-) 
    * Marco Wylie -- [ICM Week 7](http://www.chattinoutloud.com/2017/10/23/icm-week-7-tonys-working-website/)
    * Effy Fan -- [ICM midterm](https://effyfan.wordpress.com/2017/10/23/icm-midterm/), [CO2 Emissions Map](http://alpha.editor.p5js.org/effyfan/sketches/Sy9TdBna-)
+   * Beverly Chou -- [ICM Week 7](https://beverlychou.com/itp/2017/10/24/icm-week-7/), [cat/dog gif slider](https://beverlychou.com/ICM/W7-p5-cat-dog-gif-slider-giphy-api/), [input your own gif slider](https://beverlychou.com/ICM/W7-p5-general-gif-slider-giphy-api/)
+
   
 
 ## Week 6
