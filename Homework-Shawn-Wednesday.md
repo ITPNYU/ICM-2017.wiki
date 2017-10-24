@@ -51,13 +51,13 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Itay** -
 * **Alan** -
 * **Rebecca** -
-* **Heng** -
 * **Asha** -
 * **Arnav** -
+* **Carrie** -
 * Stephanie -
 * Huiyi - 
 * Michael -
-* Carrie -
+* Heng -
 * Lu -
 * Jenna -
 * Yan - 
