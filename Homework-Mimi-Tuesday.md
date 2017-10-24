@@ -1,9 +1,9 @@
 ## Week 8
 1. DO: 
-   - Create a sketch that uses external media (sound or video).  Some ideas are:
+   - Create a sketch that uses external media (sound, images or video).  Some ideas are:
       - Make something responsive to microphone input.
       - Create a "photobooth" with augmented snapshots from a camera. 
-      - Create a "painting" system that colors pixels according to camera input. 
+      - Create a "painting" system that colors pixels according to images, video or camera input. 
    - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
 2. READ
