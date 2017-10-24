@@ -51,7 +51,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Fanchi** -
 * **Ruilin** -
 * **Sandy** -
-* **Lauren** -
+* **Lauren** - [Wind-Powered Animation Blog](hhttp://itp.laurenrace.life/2017/10/24/icm-im-only-happy-when-it-rains/) [Wind-Powered Animation Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/rJOAJe2T-) 
 * Mai -
 * Erin -
 * Tee -
