@@ -58,6 +58,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Kathy Wu -- [icm week 9](https://wordpress.com/post/kaaaaathy.wordpress.com/2359), [stop & frisk 2016](http://alpha.editor.p5js.org/kathymakes/sketches/B1BgPCDTZ)
    * Yeonhee Lee --[ICM Week 7](http://www.yeonheelee.com/icm-week-7/), [Weather Map](http://alpha.editor.p5js.org/yeony102/sketches/SkgDJTY6-) 
+   * Maria --[ICM Week 7: HTML2](https://hrs284.tumblr.com/post/166692897736/icm-week-7-html-2), [New Dessert Site](http://alpha.editor.p5js.org/full/SJvCj95a-) 
 
 ## Week 6
 1. TEST YOURSELF
