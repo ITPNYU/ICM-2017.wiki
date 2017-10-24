@@ -60,7 +60,7 @@
    * Kathy Wu -- [icm week 9](https://wordpress.com/post/kaaaaathy.wordpress.com/2359), [stop & frisk 2016](http://alpha.editor.p5js.org/kathymakes/sketches/B1BgPCDTZ)
    * Yeonhee Lee --[ICM Week 7](http://www.yeonheelee.com/icm-week-7/), [Weather Map](http://alpha.editor.p5js.org/yeony102/sketches/SkgDJTY6-) 
    * Maria --[ICM Week 7: HTML2](https://hrs284.tumblr.com/post/166692897736/icm-week-7-html-2), [New Dessert Site](http://alpha.editor.p5js.org/full/SJvCj95a-) 
-   * Jesse Simpson --[ICM Week 7](), [How Happy?](https://alpha.editor.p5js.org/jps723/sketches/rkD-eXop-) 
+   * Jesse Simpson --[ICM Week 7](), [How Happy in Somerville?](https://alpha.editor.p5js.org/jps723/sketches/rkD-eXop-) 
    * Marco Wylie -- [ICM Week 7](http://www.chattinoutloud.com/2017/10/23/icm-week-7-tonys-working-website/)
 
 ## Week 6
