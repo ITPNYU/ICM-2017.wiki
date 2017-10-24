@@ -65,7 +65,8 @@
    * Effy Fan -- [ICM midterm](https://effyfan.wordpress.com/2017/10/23/icm-midterm/), [CO2 Emissions Map](http://alpha.editor.p5js.org/effyfan/sketches/Sy9TdBna-)
    * Beverly Chou -- [ICM Week 7](https://beverlychou.com/itp/2017/10/24/icm-week-7/), [cat/dog gif slider](https://beverlychou.com/ICM/W7-p5-cat-dog-gif-slider-giphy-api/), [input your own gif slider](https://beverlychou.com/ICM/W7-p5-general-gif-slider-giphy-api/)
    * Kimberly Lin -- [ICM Week 7](http://www.madbunnykim.com/2017/10/24/icm-week-7/#more-434), [Herbs and Spices](http://alpha.editor.p5js.org/madbunnykim/sketches/S1ANuw3Tb)
-  
+   * Haiyi Huang -- [Working with Data]( http://www.haiyihuangblog.com/2017/10/24/working-with-data/), [Wiki Search](http://alpha.editor.p5js.org/haiyiii/sketches/BJwARh36W)
+
 ## Week 6
 1. TEST YOURSELF
    - Complete the [Quiz](https://docs.google.com/a/nyu.edu/document/d/1vXSWoWX_bsn78g3d1PeH1j-bilVHTcRyChQVBbzWXeI/edit?usp=sharing)
