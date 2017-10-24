@@ -62,7 +62,7 @@
    * Maria --[ICM Week 7: HTML2](https://hrs284.tumblr.com/post/166692897736/icm-week-7-html-2), [New Dessert Site](http://alpha.editor.p5js.org/full/SJvCj95a-) 
    * Jesse Simpson --[ICM Week 7](https://jessesimpson.tumblr.com/post/166733669804/data-sets-how-happy-in-somerville), [How Happy in Somerville?](https://alpha.editor.p5js.org/jps723/sketches/rkD-eXop-) 
    * Marco Wylie -- [ICM Week 7](http://www.chattinoutloud.com/2017/10/23/icm-week-7-tonys-working-website/)
-  * Marco Wylie -- [ICM midterm](https://effyfan.wordpress.com/2017/10/23/icm-midterm/), [CO2 Emissions Map]()
+   * Effy Fan -- [ICM midterm](https://effyfan.wordpress.com/2017/10/23/icm-midterm/), [CO2 Emissions Map]()
   
 
 ## Week 6
