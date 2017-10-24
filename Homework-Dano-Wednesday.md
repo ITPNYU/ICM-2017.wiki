@@ -36,6 +36,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 #### Examples
 * [JSON Basics](http://alpha.editor.p5js.org/icm/sketches/ryEKxHIpb)
+* [JSON Formatter](https://jsonformatter.curiousconcept.com/)
 * [JSON from Corpora](http://alpha.editor.p5js.org/icm/sketches/rJ4jxSL6b)
 * [Weather Data](http://alpha.editor.p5js.org/icm/sketches/SymlbHIaW)
 * [Giphy API](http://alpha.editor.p5js.org/icm/sketches/BJZXWSLp-)
