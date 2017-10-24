@@ -68,6 +68,7 @@
    * Haiyi Huang -- [Working with Data]( http://www.haiyihuangblog.com/2017/10/24/working-with-data/), [Wiki Search](http://alpha.editor.p5js.org/haiyiii/sketches/BJwARh36W)
    * Stephanie Hagemeister -- [Data and Code](http://www.itpsteph.com/2017/10/24/data-code/), [No Borders, All Love](http://alpha.editor.p5js.org/stephanierenee/sketches/H1gMVA8ab)
    * Simon Jensen -- [ICM WEEK 7](http://www.simonmarqvard.com/2017/10/24/444/), [Copenhagen data](http://alpha.editor.p5js.org/Simonmarqvard/sketches/By3qqr3pW)
+   * Aidan Nelson -- [One Year of Citi Biking](http://www.aidanjnelson.com/2017/10/24/one-year-of-citibiking/), [Code (does not work in online editor)](http://alpha.editor.p5js.org/AidanNelson/sketches/Hyuky0npb)
 
 ## Week 6
 1. TEST YOURSELF
