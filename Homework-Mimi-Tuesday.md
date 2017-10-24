@@ -27,8 +27,8 @@
       * [Cornell bird data](https://confluence.cornell.edu/display/CLOISAPI/eBird-1.1-RecentNearbyObservations)
 
 3. READ / WATCH
-   - [Videos 10.1-10.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
-   - [Videos 11.1-11.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
+   - [Videos: Images/Video 11.1-11.8](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
+   - [Videos: Sound 17.1-17.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
    - Chapter 7 in Getting Started with P5.js
    - Additional Resources
       - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
