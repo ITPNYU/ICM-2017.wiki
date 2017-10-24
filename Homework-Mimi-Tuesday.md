@@ -66,7 +66,7 @@
    * Beverly Chou -- [ICM Week 7](https://beverlychou.com/itp/2017/10/24/icm-week-7/), [cat/dog gif slider](https://beverlychou.com/ICM/W7-p5-cat-dog-gif-slider-giphy-api/), [input your own gif slider](https://beverlychou.com/ICM/W7-p5-general-gif-slider-giphy-api/)
    * Kimberly Lin -- [ICM Week 7](http://www.madbunnykim.com/2017/10/24/icm-week-7/#more-434), [Herbs and Spices](http://alpha.editor.p5js.org/madbunnykim/sketches/S1ANuw3Tb)
    * Haiyi Huang -- [Working with Data]( http://www.haiyihuangblog.com/2017/10/24/working-with-data/), [Wiki Search](http://alpha.editor.p5js.org/haiyiii/sketches/BJwARh36W)
-   * Stephanie Hagemeister -- [Data and Code](http://www.itpsteph.com/2017/10/24/data-code/), [No Borders, All Love](http://alpha.editor.p5js.org/stephanierenee/sketches/H1gMVA8ab)
+   * Stephanie Hagemeister -- [Data and Code](http://www.itpsteph.com/2017/10/24/data-code/), [No Borders, All Love](http://alpha.editor.p5js.org/stephanierenee/sketches/r1nFYAh6-)
    * Simon Jensen -- [ICM WEEK 7](http://www.simonmarqvard.com/2017/10/24/444/), [Copenhagen data](http://alpha.editor.p5js.org/Simonmarqvard/sketches/By3qqr3pW)
    * Aidan Nelson -- [One Year of Citi Biking](http://www.aidanjnelson.com/2017/10/24/one-year-of-citibiking/), [Code (does not work in online editor)](http://alpha.editor.p5js.org/AidanNelson/sketches/Hyuky0npb)
 
