@@ -45,7 +45,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 ### Add Link Your Homework
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!*
 * **Shawn** - [more meteorite landings](http://alpha.editor.p5js.org/ShawnMa/sketches/H1LmdvTT-) | [blog](https://shawnmasite.wordpress.com/2017/10/25/meteorite-landings/)
-* **Phil** -
+* **Phil** - [pizzzaa toppings](http://alpha.editor.p5js.org/dongphilyoo/sketches/H1N6fHHp-)
 * **Tong** -
 * **Yinghua** - [Torn Between Video](https://youtu.be/hcCfGrZRqQg) [Torn Between Code](https://gist.github.com/yinghuayang/cbc60c8fb753f53ca42e2c3b995609f7)
 * **Fanchi** -
