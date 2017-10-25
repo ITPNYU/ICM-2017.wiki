@@ -50,7 +50,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Yinghua** -
 * **Fanchi** -
 * **Ruilin** - [Word Counts](https://alpha.editor.p5js.org/Really/sketches/rkn4kX6ab) | [Word Counts With Not Working Button](http://alpha.editor.p5js.org/Really/sketches/BJL9196pZ)
-* **Sandy** -
+* **Sandy** -[Fortune Teller](http://alpha.editor.p5js.org/yhh305/sketches/BkPJ8yopZ) | Blog pending
 * **Lauren** - [Wind-Powered Animation Blog](http://itp.laurenrace.life/2017/10/24/icm-im-only-happy-when-it-rains/) | [Wind-Powered Animation Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/rJOAJe2T-) 
 * Mai -
 * Erin -
