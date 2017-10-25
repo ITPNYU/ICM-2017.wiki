@@ -41,11 +41,11 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 #### Questions ([example questions](Example-Questions))
 * Need API-inspiration? [Check the public-APIs Git](https://github.com/toddmotto/public-apis) (Roland)
-* In video 10.6 [here](https://www.youtube.com/watch?v=4UoUqnjUC2c&index=6&list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r) , how is the term data defined in the function gotData?()?  It looks like it's not defined anywhere on its own. Is it part of p5.js? -Elizabeth
+* In my code I'm still a little unclear on how the term data defined in the function gotData().  It looks like it's not defined anywhere on its own. Is it part of p5.js or the JSON function? -Elizabeth
 * How to load only one field from the data file (pre-load is taking too long) ? - Ayal
 ### Add Link Your Homework
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!*
-* **Elizabeth** -
+* **Elizabeth** - [Sketch](http://alpha.editor.p5js.org/fergfluff/sketches/HkGf9_TaW) [Blog}(http://www.itpblogelizabethferguson.com/2017/10/25/class-8-intro-to-comp-media-create-your-own-birding-list-from-live-data/)
 * **Ilana** -
 * **Gabriel** -
 * **Ivy** -
