@@ -47,9 +47,10 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * [More Data Examples from A2Z](https://github.com/shiffman/A2Z-F17/tree/master/week3-apis-data)
 
 #### Questions ([example questions](Example-Questions))
+* How to send JSON files with username and password to login to API?
 
 ### Add Link Your Homework
-* Andrew Urodov – 
+* Andrew Urodov – [GIF Search](http://alpha.editor.p5js.org/andrewurodov/sketches/ryfPEaj6-)
 * Mengzhen Xiao – 
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade --
