@@ -1,4 +1,4 @@
-## Week 9
+## Week 8
 
 Here's another mini trial run for a final project. Just like last week, all students should complete the assignment but only 1/2 will present in class.
 
