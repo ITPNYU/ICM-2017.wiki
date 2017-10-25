@@ -17,7 +17,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 #### Examples
 - Video
-    - [Basic Video Capture](https://alpha.editor.p5js.org/projects/SyOh8YAye)
+    - [Basic Video Capture](https://alpha.editor.p5js.org/icm/sketches/rkmkoUTaW)
     - [Photobooth](https://alpha.editor.p5js.org/projects/rytSuKAke)
     - [Movie playback](https://alpha.editor.p5js.org/projects/Hks-DtA1x)
     - [Slitscan](https://alpha.editor.p5js.org/projects/rJjgsFAJg)
