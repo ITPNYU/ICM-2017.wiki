@@ -58,7 +58,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Huiyi - 
 * Michael -
 * Heng -
-* Lu - [http://alpha.editor.p5js.org/techlu/sketches/r1M8pGCpW]
+* Lu - [Gooey] (http://alpha.editor.p5js.org/techlu/sketches/r1M8pGCpW)
 * Jenna -
 * Yan - 
 
