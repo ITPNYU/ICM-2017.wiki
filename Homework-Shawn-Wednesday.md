@@ -53,7 +53,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Rebecca** -
 * **Asha** -
 * **Arnav** -
-* **Carrie** -
+* **Carrie** - (http://carriesijiawang.com/marxism-in-1989/)
 * Stephanie -
 * Huiyi - 
 * Michael -
