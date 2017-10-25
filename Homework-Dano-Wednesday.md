@@ -422,3 +422,8 @@ Create a sketch that varies and is a little interesting (for instance):
 * Sam Chasan -- [Why to Code](http://www.samuelchasan.com/icm/2017/9/1/why-to-code)
 * Martin Calvino -- [draw with numbers + why to code] (https://www.martincalvino.co/single-post/2017/09/07/intro-computational-media)
 * Jason Yung -- http://itp.jasonyung.ca/2017/09/13/icm-homework-week-1-dano/
+
+
+
+
+https://itp.nyu.edu/classes/dance-f16/kinect/#kinect_examples
