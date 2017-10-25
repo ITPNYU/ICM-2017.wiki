@@ -45,12 +45,13 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * How to load only one field from the data file (pre-load is taking too long) ? - Ayal
 * How to make the map stay at fixed point rather than moving and how to crop out and use only a certain region? Anita
 * How to use the new mapbox? The image either load too long ? (Ella)
+* My button is not working at all😭😭😭, I wish people can search meteor by the mass..Maybe I did something wrong made it not working at all..(Ivy)
 ### Add Link Your Homework
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!*
 * **Elizabeth** - [Sketch](http://alpha.editor.p5js.org/fergfluff/sketches/HkGf9_TaW), [Blog](http://www.itpblogelizabethferguson.com/2017/10/25/class-8-intro-to-comp-media-create-your-own-birding-list-from-live-data/)
 * **Ilana** -
 * **Gabriel** -
-* **Ivy** -
+* **Ivy** -[sketch](http://alpha.editor.p5js.org/xmhany/sketches/HyVAjQ2TZ)
 * **Roland** -
 * **Anita** -[sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/BJmei_pa-), [blog](https://wp.nyu.edu/anita17/2017/10/25/icm-06-2/)
 * **Kai-Che** -
