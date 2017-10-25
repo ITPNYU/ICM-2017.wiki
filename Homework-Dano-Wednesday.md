@@ -53,7 +53,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Andrew Urodov – [GIF Search](http://alpha.editor.p5js.org/andrewurodov/sketches/ryfPEaj6-)
 * Mengzhen Xiao – 
 * Luna Olavarría Gallegos — [debt](http://alpha.editor.p5js.org/luna.og/sketches/BJuPV69a-)
-* Adekemi Sijuwade --
+* Adekemi Sijuwade -- [Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/Skh8w8Rpb)
 * Dom Chang -- 
 * Blair Simmons --
 * Sam Chasan -- 
