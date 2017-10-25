@@ -78,6 +78,26 @@
    - [Video & Sound Examples](https://github.com/ITPNYU/ICM-2015/tree/master/09_video_sound)
    - [Getting Started with p5.js Chapters 7](https://github.com/lmccart/gswp5.js-code/tree/master/07_Media)
 
+5. More Sound and Video resources from Shiffman
+- Video
+    - [Basic Video Capture](https://alpha.editor.p5js.org/icm/sketches/rkmkoUTaW)
+    - [Photobooth](https://alpha.editor.p5js.org/icm/sketches/Sy6QiI6ab)
+    - [Movie playback](https://alpha.editor.p5js.org/projects/Hks-DtA1x)
+    - [Slitscan](https://alpha.editor.p5js.org/icm/sketches/ryYqoI6pW)
+    - [Brightness mirror](https://alpha.editor.p5js.org/icm/sketches/SyeOs86a-)
+    - [Checkbox mirror](https://alpha.editor.p5js.org/icm/sketches/SkNnoIT6Z)
+    - [kinectron](http://alpha.editor.p5js.org/projects/S1e05_AJe)
+    - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp16_video)
+    - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_video)
+* Sound
+    - [play and pause music](https://alpha.editor.p5js.org/projects/Sy_UotCye)
+    - [sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
+    - [major scale](https://alpha.editor.p5js.org/projects/rJ-yV90Jx)
+    - [mic input](https://alpha.editor.p5js.org/icm/sketches/SkiKjDTaZ)
+    - [FFT Spectrum](http://alpha.editor.p5js.org/icm/sketches/Bk43svaaZ)
+    - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
+    - [More from sound tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
+
 #### Questions ([example questions](Example-Questions))
    - How can I reset data with empty canvas(or browser) whenever the button is pressed?
    - Advantages of JSON v. CSV?  Is JSON primarily a way to pull data from the web?
