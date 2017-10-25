@@ -423,6 +423,8 @@ Create a sketch that varies and is a little interesting (for instance):
 * Martin Calvino -- [draw with numbers + why to code] (https://www.martincalvino.co/single-post/2017/09/07/intro-computational-media)
 * Jason Yung -- http://itp.jasonyung.ca/2017/09/13/icm-homework-week-1-dano/
 
+
+## Week 7.5  [ICMadness](https://itpnyu.github.io/ICMadness/)
 ## Week 8
 
 Here's another mini trial run for a final project. Just like last week, all students should complete the assignment but only 1/2 will present in class.
