@@ -60,7 +60,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Ella -
 * Keerthana -
 * Chelsea -
-* Ayal - [The Sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/HyRd2x2aW)
+* Ayal - [The Sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/HyRd2x2aW), [Blog](http://www.ayalrosenberg.com/2017/10/25/data-assignment/)
 
 
 # Week 6
