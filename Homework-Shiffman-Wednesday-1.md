@@ -54,7 +54,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!*
 * **Elizabeth** - [Sketch](http://alpha.editor.p5js.org/fergfluff/sketches/HkGf9_TaW), [Blog](http://www.itpblogelizabethferguson.com/2017/10/25/class-8-intro-to-comp-media-create-your-own-birding-list-from-live-data/)
 * **Gabriel** -
-* **Ivy** -[sketch](http://alpha.editor.p5js.org/xmhany/sketches/HyVAjQ2TZ)[blog](https://wp.nyu.edu/ivycookiemonster/wp-admin/post.php?post=428&action=edit)
+* **Ivy** -[sketch](http://alpha.editor.p5js.org/xmhany/sketches/HyVAjQ2TZ),[blog](https://wp.nyu.edu/ivycookiemonster/wp-admin/post.php?post=428&action=edit)
 * **Roland** -[sketch](http://alpha.editor.p5js.org/rollasoul/sketches/SJoY9RaaW), [blog](http://ouiouioui.space/itp/2017/10/25/icm-apis-coffee-tarot-itp-winter-show-ideas)
 * **Anita** -[sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/BJmei_pa-), [blog](https://wp.nyu.edu/anita17/2017/10/25/icm-06-2/)
 * **Kai-Che** -[sketch](https://alpha.editor.p5js.org/kaichehung/sketches/ByjJi-CTZ)
