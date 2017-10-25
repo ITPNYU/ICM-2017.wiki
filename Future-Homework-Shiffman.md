@@ -24,6 +24,8 @@ Here's another mini trial run for a final project. Just like last week, all stud
     - [Slitscan](https://alpha.editor.p5js.org/icm/sketches/ryYqoI6pW)
     - [Brightness mirror](https://alpha.editor.p5js.org/icm/sketches/SyeOs86a-)
     - [Checkbox mirror](https://alpha.editor.p5js.org/icm/sketches/SkNnoIT6Z)
+    - [Tracking](https://alpha.editor.p5js.org/dano/sketches/rJjdmrCaW);
+    - [Tracking Better](https://alpha.editor.p5js.org/dano/sketches/rJR9QBRp-);
     - [kinectron](http://alpha.editor.p5js.org/projects/S1e05_AJe)
     - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp16_video)
     - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_video)
