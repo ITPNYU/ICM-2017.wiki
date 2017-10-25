@@ -47,7 +47,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 ### Add Link Your Homework
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!*
 * **James** - [Word Cloud](https://alpha.editor.p5js.org/pondjames007/sketches/HyPW3vj6b)
-* **Terrick** -
+* **Terrick** - [Homecoming Week != sleep] (http://alpha.editor.p5js.org/Terrick03/sketches/H1slWhapW)
 * **Itay** -
 * **Alan** - [°F & °C](https://alpha.editor.p5js.org/boysonhudson/sketches/HJxlMK6p-)
 * **Rebecca** -
