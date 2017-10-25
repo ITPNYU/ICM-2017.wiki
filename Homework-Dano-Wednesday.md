@@ -55,7 +55,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Mengzhen Xiao – [Weather Search](http://alpha.editor.p5js.org/amyxiao/sketches/Hk4DdLtab)
 * Luna Olavarría Gallegos — [debt](http://alpha.editor.p5js.org/luna.og/sketches/BJuPV69a-)
 * Adekemi Sijuwade -- [Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/Skh8w8Rpb),[Blog](http://adekemi.itp.afrikatoday.com/blog/data-frustration)
-* Dom Chang -- 
+* Dom Chang -- [CitiBike CSV to Google Maps](http://alpha.editor.p5js.org/patchbae/sketches/r1maxPRpW)
 * Blair Simmons --
 * Sam Chasan -- [APIs are the Holy Grail](http://www.samuelchasan.com/icm/2017/10/24/application-program-interfaces-apis-the-holy-grail)
 * Jason Yung - 
