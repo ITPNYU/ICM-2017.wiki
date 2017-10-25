@@ -51,7 +51,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Itay** -
 * **Alan** - [°F & °C](https://alpha.editor.p5js.org/boysonhudson/sketches/HJxlMK6p-)
 * **Rebecca** -
-* **Asha** - [Collective Animals](http://alpha.editor.p5js.org/AshAvenue/sketches/HJ1QcCp6Z)
+* **Asha** - [Collective Animals](http://alpha.editor.p5js.org/AshAvenue/sketches/HJ1QcCp6Z) [Weather API](http://alpha.editor.p5js.org/AshAvenue/sketches/SkElKA6pW)
 * **Arnav** - [offensive fortune teller && weather viz](arnavwaghblog.wordpress.com/2017/10/25/week-7_icm_data-viz-with-p5/)
 * **Carrie** - [Marxism in 1989](http://carriesijiawang.com/marxism-in-1989/)
 * Stephanie -
