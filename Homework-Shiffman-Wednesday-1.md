@@ -47,6 +47,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * How to use the new mapbox? The image either load too long ? (Ella)
 * My button is not working at all😭😭😭, I wish people can search meteor by the mass..Maybe I did something wrong made it not working at all..(Ivy)
 * How can I get rid of the cross-origin error when copying it from local server to web-editor / remote server?(Roland)
+* In my project, I need to reload a table every minute. My problem is, if I try to access it before the reloading is done, an error will occur. Is there any way I can know when the reloading is done?(Yang)
 ### Add Link Your Homework
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal and you can switch too!*
 * **Elizabeth** - [Sketch](http://alpha.editor.p5js.org/fergfluff/sketches/HkGf9_TaW), [Blog](http://www.itpblogelizabethferguson.com/2017/10/25/class-8-intro-to-comp-media-create-your-own-birding-list-from-live-data/)
