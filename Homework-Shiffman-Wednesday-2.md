@@ -47,7 +47,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Shawn** - [more meteorite landings](http://alpha.editor.p5js.org/ShawnMa/sketches/H1LmdvTT-)
 * **Phil** -
 * **Tong** -
-* **Yinghua** - [Torn Between](https://gist.github.com/yinghuayang/cbc60c8fb753f53ca42e2c3b995609f7)
+* **Yinghua** - [Torn Between Video](https://youtu.be/hcCfGrZRqQg) [Torn Between Code](https://gist.github.com/yinghuayang/cbc60c8fb753f53ca42e2c3b995609f7)
 * **Fanchi** -
 * **Ruilin** - [Word Counts](https://alpha.editor.p5js.org/Really/sketches/rkn4kX6ab) | [Word Counts With Not Working Button](http://alpha.editor.p5js.org/Really/sketches/BJL9196pZ)
 * **Sandy** -[Fortune Teller](http://alpha.editor.p5js.org/yhh305/sketches/BkPJ8yopZ) | Blog pending
