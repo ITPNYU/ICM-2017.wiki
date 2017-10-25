@@ -48,6 +48,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 #### Questions ([example questions](Example-Questions))
 * How to send JSON files with username and password to login to API?
+* How to include multiple APIs? 
 
 ### Add Link Your Homework
 * Andrew Urodov – [GIF Search](http://alpha.editor.p5js.org/andrewurodov/sketches/ryfPEaj6-)
@@ -56,7 +57,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Adekemi Sijuwade -- [Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/Skh8w8Rpb)
 * Dom Chang -- 
 * Blair Simmons --
-* Sam Chasan -- 
+* Sam Chasan -- [APIs are the Holy Grail](http://www.samuelchasan.com/icm/2017/10/24/application-program-interfaces-apis-the-holy-grail)
 * Jason Yung - 
 
 # Week 6
