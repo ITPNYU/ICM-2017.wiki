@@ -52,7 +52,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 ### Add Link Your Homework
 * Andrew Urodov – [GIF Search](http://alpha.editor.p5js.org/andrewurodov/sketches/ryfPEaj6-)
 * Mengzhen Xiao – 
-* Luna Olavarría Gallegos — 
+* Luna Olavarría Gallegos — [debt](http://alpha.editor.p5js.org/luna.og/sketches/BJuPV69a-)
 * Adekemi Sijuwade --
 * Dom Chang -- 
 * Blair Simmons --
