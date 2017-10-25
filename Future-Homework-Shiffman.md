@@ -7,7 +7,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
     - Create a "photobooth" with augmented snapshots from a camera.
     - Create a "painting" system that colors pixels according to camera input or a video.
 2. Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-3. READ AND WATCH (optional):
+3. Resources
     - Chapter 7 in Getting Started with p5.js.
     - [p5.js sound tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
     - [p5.js video and pixels tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
