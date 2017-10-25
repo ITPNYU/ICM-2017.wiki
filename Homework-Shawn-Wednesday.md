@@ -55,7 +55,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Arnav** - [offensive fortune teller && weather viz](arnavwaghblog.wordpress.com/2017/10/25/week-7_icm_data-viz-with-p5/)
 * **Carrie** - [Marxism in 1989](http://carriesijiawang.com/marxism-in-1989/)
 * Stephanie -
-* Huiyi - 
+* Huiyi - [Google Street](https://alpha.editor.p5js.org/full/H14VXh6pb)
 * Michael -
 * Heng -
 * Lu - [Gooey](http://alpha.editor.p5js.org/techlu/sketches/r1M8pGCpW)
