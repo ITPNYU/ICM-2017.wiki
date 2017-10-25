@@ -44,8 +44,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
     - [FFT Spectrum](http://alpha.editor.p5js.org/icm/sketches/Bk43svaaZ)
     - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
     - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
-
-#### Examples from Class
+- Examples from Class
     - [Mic Fun](https://alpha.editor.p5js.org/shawn/sketches/SyaeHLA6W) - Mic as variable
     - [Disgusting Video](https://alpha.editor.p5js.org/shawn/sketches/HJUAHICab) - Video by the pixel
     - [Audio Generate Pain](http://alpha.editor.p5js.org/shawn/sketches/rk6vNUA6-) - Audio Oscillator
