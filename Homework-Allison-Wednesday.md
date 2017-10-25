@@ -374,6 +374,7 @@ As always, all in-class examples can be browsed [here](https://alpha.editor.p5js
 
 Media used in class:
 
+* [transit.mov](http://static.decontextualize.com/transit.mov) (swiped from Shiffman's examples) 
 * ["I was wrong"](http://creative-coding.decontextualize.com/sketches/iwaswrong.mp4)
 * Kitty: [JPEG version](http://creative-coding.decontextualize.com/sketches/kitty.jpg) and [PNG version](http://creative-coding.decontextualize.com/sketches/kitty_transparent.png) ([original, used under creative commons license](https://www.flickr.com/photos/makoto-suzuki/8750156403))
 * [Filet-O-Fish](https://commons.wikimedia.org/wiki/File:Filet-O-Fish_transparent.png)
@@ -390,12 +391,24 @@ BONUS: *Don't* make a video mirror or a sound board.
 
 Examples:
 
-* [Slitscan](https://alpha.editor.p5js.org/projects/rJjgsFAJg)
-* [Checkbox mirror](https://alpha.editor.p5js.org/projects/BJ0SYt01g)
-* [Sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
-* [Major scale](https://alpha.editor.p5js.org/projects/rJ-yV90Jx)
-* [Mic input](https://alpha.editor.p5js.org/projects/Hy5Ob90Jl)
-* [FFT Spectrum](https://alpha.editor.p5js.org/projects/ryDPG9Ayl)
+- Video
+    - [Basic Video Capture](https://alpha.editor.p5js.org/icm/sketches/rkmkoUTaW)
+    - [Photobooth](https://alpha.editor.p5js.org/icm/sketches/Sy6QiI6ab)
+    - [Movie playback](https://alpha.editor.p5js.org/projects/Hks-DtA1x)
+    - [Slitscan](https://alpha.editor.p5js.org/icm/sketches/ryYqoI6pW)
+    - [Brightness mirror](https://alpha.editor.p5js.org/icm/sketches/SyeOs86a-)
+    - [Checkbox mirror](https://alpha.editor.p5js.org/icm/sketches/SkNnoIT6Z)
+    - [kinectron](http://alpha.editor.p5js.org/projects/S1e05_AJe)
+    - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp16_video)
+    - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_video)
+* Sound
+    - [play and pause music](https://alpha.editor.p5js.org/projects/Sy_UotCye)
+    - [sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
+    - [major scale](https://alpha.editor.p5js.org/projects/rJ-yV90Jx)
+    - [mic input](https://alpha.editor.p5js.org/icm/sketches/SkiKjDTaZ)
+    - [FFT Spectrum](http://alpha.editor.p5js.org/icm/sketches/Bk43svaaZ)
+    - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
+    - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
 
 Further reading:
 
