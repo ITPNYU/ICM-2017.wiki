@@ -53,7 +53,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Anita** -
 * **Kai-Che** -
 * **Kellee** -
-* Ellen - [Sketch](http://alpha.editor.p5js.org/enickles/sketches/rJKRWdaT-), [Post](https://ellennickles.com/itpblog/2017/10/22/week-7-data-and-apis)
+* Ellen - [Sketch](http://alpha.editor.p5js.org/enickles/sketches/rJKRWdaT-), [Fullscreen](http://alpha.editor.p5js.org/full/rJKRWdaT-), [Fullscreen2](http://alpha.editor.p5js.org/full/rJNZuk6TW), [Post](https://ellennickles.com/itpblog/2017/10/22/week-7-data-and-apis)
 * Chengtao -
 * Yang -
 * MH -
