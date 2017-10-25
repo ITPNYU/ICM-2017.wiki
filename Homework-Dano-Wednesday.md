@@ -51,7 +51,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 
 ### Add Link Your Homework
 * Andrew Urodov – [GIF Search](http://alpha.editor.p5js.org/andrewurodov/sketches/ryfPEaj6-)
-* Mengzhen Xiao – [Weather Search]（http://alpha.editor.p5js.org/amyxiao/sketches/Hk4DdLtab）
+* Mengzhen Xiao – [Weather Search](http://alpha.editor.p5js.org/amyxiao/sketches/Hk4DdLtab)
 * Luna Olavarría Gallegos — [debt](http://alpha.editor.p5js.org/luna.og/sketches/BJuPV69a-)
 * Adekemi Sijuwade -- [Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/Skh8w8Rpb)
 * Dom Chang -- 
