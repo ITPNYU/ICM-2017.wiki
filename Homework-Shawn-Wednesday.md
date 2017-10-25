@@ -49,7 +49,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **James** -
 * **Terrick** -
 * **Itay** -
-* **Alan** -
+* **Alan** - [°F & °C](https://alpha.editor.p5js.org/boysonhudson/sketches/HJxlMK6p-)
 * **Rebecca** -
 * **Asha** -
 * **Arnav** - [offensive fortune teller && weather viz](arnavwaghblog.wordpress.com/2017/10/25/week-7_icm_data-viz-with-p5/)
