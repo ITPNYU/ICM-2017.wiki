@@ -56,8 +56,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Roland** -[sketch](http://alpha.editor.p5js.org/rollasoul/sketches/SJoY9RaaW), [blog](http://ouiouioui.space/itp/2017/10/25/icm-apis-coffee-tarot-itp-winter-show-ideas)
 * **Anita** -[sketch](http://alpha.editor.p5js.org/Anita1nyu/sketches/BJmei_pa-), [blog](https://wp.nyu.edu/anita17/2017/10/25/icm-06-2/)
 * **Kai-Che** -
-* **Kellee** -
 * **Ellen** - [Sketch](http://alpha.editor.p5js.org/enickles/sketches/rJKRWdaT-), [Fullscreen](http://alpha.editor.p5js.org/full/rJKRWdaT-), [Fullscreen2](http://alpha.editor.p5js.org/full/rJNZuk6TW), [Post](https://ellennickles.com/itpblog/2017/10/22/week-7-data-and-apis)
+* Kellee -
 * Ilana -
 * Chengtao -
 * Yang -
