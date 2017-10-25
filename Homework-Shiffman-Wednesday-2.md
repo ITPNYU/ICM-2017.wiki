@@ -57,7 +57,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Tee -
 * Nicolas -
 * Vince -
-* Meicheng -
+* Meicheng -[map study](http://alpha.editor.p5js.org/mj1999/sketches/ByTMIGCT-)
 * YuHao -
 
 # Week 6
