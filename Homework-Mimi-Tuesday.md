@@ -6,24 +6,23 @@
       - Create a "painting" system that colors pixels according to images, video or camera input. 
    - Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
 
-2. READ
+2. READ + RUN CODE
    - [Using Viewport Meta-tag to Format Web Page for Devices](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
    - [Hammer.js](http://hammerjs.github.io/)
    - [Touch Event Listeners](http://p5js.org/reference/#group-Events)
    - [Look ahead: Mobile Examples](https://github.com/ITPNYU/ICM-2015/tree/master/10_mobile)
    - [Look ahead: Mobile Examples from Jiashan](https://github.com/OhJia/p5MobileWebExamples)
 
-3. Examples + Resources
-   - In Class:
-      * [Image Reference](https://p5js.org/reference/#group-Image)
-      * [p5.dom Media Element](https://p5js.org/reference/#/libraries/p5.dom)
-      * [p5.Sound Library](https://p5js.org/reference/#/libraries/p5.sound)
-      * [Pointillist Totoro](http://alpha.editor.p5js.org/mimi/sketches/r1FIO-3kg)
-      * [Capture + Paint](https://alpha.editor.p5js.org/mimi/sketches/S116RijTZ)
-      * [SoundBall()](http://alpha.editor.p5js.org/mimi/sketches/BkTEkyd1g)
-      * [Do-A-Deer](http://alpha.editor.p5js.org/mimi/sketches/SytAfnoTZ)
+3. LINKS FROM CLASS
+   * [Image Reference](https://p5js.org/reference/#group-Image)
+   * [p5.dom Media Element](https://p5js.org/reference/#/libraries/p5.dom)
+   * [p5.Sound Library](https://p5js.org/reference/#/libraries/p5.sound)
+   * [Pointillist Totoro](http://alpha.editor.p5js.org/mimi/sketches/r1FIO-3kg)
+   * [Capture + Paint](https://alpha.editor.p5js.org/mimi/sketches/S116RijTZ)
+   * [SoundBall()](http://alpha.editor.p5js.org/mimi/sketches/BkTEkyd1g)
+   * [Do-A-Deer](http://alpha.editor.p5js.org/mimi/sketches/SytAfnoTZ)
 
-5. More Sound and Video resources from Shiffman
+4. More Sound and Video resources from Shiffman
    - Video
       - [Basic Video Capture](https://alpha.editor.p5js.org/icm/sketches/rkmkoUTaW)
       - [Photobooth](https://alpha.editor.p5js.org/icm/sketches/Sy6QiI6ab)
