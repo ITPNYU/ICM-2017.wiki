@@ -13,8 +13,6 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Week 8
 
-Here's another mini trial run for a final project. Just like last week, all students should complete the assignment but only 1/2 will present in class.
-
 1. Create a sketch that uses external media (sound or video).  Some ideas are:
     - Make something responsive to microphone input.
     - Create a "photobooth" with augmented snapshots from a camera.
@@ -50,6 +48,16 @@ Here's another mini trial run for a final project. Just like last week, all stud
     - [FFT Spectrum](http://alpha.editor.p5js.org/icm/sketches/Bk43svaaZ)
     - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
     - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
+
+* Andrew Urodov – 
+* Mengzhen Xiao –
+* Luna Olavarría Gallegos — 
+* Adekemi Sijuwade -- 
+* Dom Chang -- 
+* Blair Simmons --
+* Sam Chasan --
+* Jason Yung - 
+
 
 # Week 7
 
