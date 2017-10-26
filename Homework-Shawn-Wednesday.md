@@ -116,7 +116,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Terrick** - [Homecoming Week != sleep](http://alpha.editor.p5js.org/Terrick03/sketches/H1slWhapW)
 * **Itay** -
 * **Alan** - [°F & °C](https://alpha.editor.p5js.org/boysonhudson/sketches/HJxlMK6p-)
-* **Rebecca** -
+* **Rebecca** -In progress-- [api sketch](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/HJSrUmC6Z) [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/26/apis-google-map-quest/)
 * **Asha** - [Collective Animals](http://alpha.editor.p5js.org/AshAvenue/sketches/HJ1QcCp6Z) [Weather API](http://alpha.editor.p5js.org/AshAvenue/sketches/SkElKA6pW)
 * **Arnav** - [offensive fortune teller && weather viz](arnavwaghblog.wordpress.com/2017/10/25/week-7_icm_data-viz-with-p5/)
 * **Carrie** - [Marxism in 1989](http://carriesijiawang.com/marxism-in-1989/)
