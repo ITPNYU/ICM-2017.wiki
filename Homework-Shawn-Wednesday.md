@@ -246,6 +246,7 @@ function draw() {
 * Itay -- Unfinished Sketch (https://alpha.editor.p5js.org/ItayNiv/sketches/By7bEpin-)
 * Arnav -- [some experiments](https://arnavwaghblog.wordpress.com/2017/10/11/icm_week-5_objectsarrays/)
 * Stephanie -- [lionChase BlogPost](https://wp.nyu.edu/skyfullof_sp/week-5-lionchase/), [lionChase](http://alpha.editor.p5js.org/stephaniepaige/sketches/r1pY3sJAb)
+* Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-)[blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
 
 ## Week 4
 
@@ -290,6 +291,7 @@ function draw() {
 * Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rJ_6Qp-nb  http://alpha.editor.p5js.org/mfuller/sketches/BJpZbQM3b http://alpha.editor.p5js.org/mfuller/sketches/Hy9AP7Mn- http://alpha.editor.p5js.org/mfuller/sketches/SyxrfVz2W
 * Arnav -- [Basic](http://alpha.editor.p5js.org/Arnav/sketches/B1pQCvYo-)
 * Terrick Gutierrez -- http://alpha.editor.p5js.org/Terrick03/sketches/ByFmfcM3b
+* Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-)[blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
 ## Week 3
 
 #### Assignment
