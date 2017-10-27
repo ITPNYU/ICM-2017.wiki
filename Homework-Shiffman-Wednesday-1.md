@@ -26,7 +26,8 @@ Here's another mini trial run for a final project. Just like last week, all stud
 #### Examples
 - Video
     - [Basic Video Capture](https://alpha.editor.p5js.org/icm/sketches/rkmkoUTaW)
-    - [Photobooth](https://alpha.editor.p5js.org/icm/sketches/Sy6QiI6ab)
+    - [Simple Photobooth](https://alpha.editor.p5js.org/icm/sketches/S1Q8Z-e0-)
+    - [Photobooth Grid](https://alpha.editor.p5js.org/icm/sketches/Sy6QiI6ab)
     - [Movie playback](https://alpha.editor.p5js.org/projects/Hks-DtA1x)
     - [Slitscan](https://alpha.editor.p5js.org/icm/sketches/ryYqoI6pW)
     - [Brightness mirror](https://alpha.editor.p5js.org/icm/sketches/SyeOs86a-)
