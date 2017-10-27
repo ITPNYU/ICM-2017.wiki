@@ -116,7 +116,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Terrick** - [Homecoming Week != sleep](http://alpha.editor.p5js.org/Terrick03/sketches/H1slWhapW)
 * **Itay** -
 * **Alan** - [°F & °C](https://alpha.editor.p5js.org/boysonhudson/sketches/HJxlMK6p-)
-* **Rebecca** -In progress-- [api sketch](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/HJSrUmC6Z) [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/26/apis-google-map-quest/)
+* **Rebecca** -In progress-- [api sketch](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/HJSrUmC6Z), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/26/apis-google-map-quest/)
 * **Asha** - [Collective Animals](http://alpha.editor.p5js.org/AshAvenue/sketches/HJ1QcCp6Z) [Weather API](http://alpha.editor.p5js.org/AshAvenue/sketches/SkElKA6pW)
 * **Arnav** - [offensive fortune teller && weather viz](arnavwaghblog.wordpress.com/2017/10/25/week-7_icm_data-viz-with-p5/)
 * **Carrie** - [Marxism in 1989](http://carriesijiawang.com/marxism-in-1989/)
@@ -246,7 +246,7 @@ function draw() {
 * Itay -- Unfinished Sketch (https://alpha.editor.p5js.org/ItayNiv/sketches/By7bEpin-)
 * Arnav -- [some experiments](https://arnavwaghblog.wordpress.com/2017/10/11/icm_week-5_objectsarrays/)
 * Stephanie -- [lionChase BlogPost](https://wp.nyu.edu/skyfullof_sp/week-5-lionchase/), [lionChase](http://alpha.editor.p5js.org/stephaniepaige/sketches/r1pY3sJAb)
-* Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-)[blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
+* Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
 
 ## Week 4
 
@@ -291,7 +291,7 @@ function draw() {
 * Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rJ_6Qp-nb  http://alpha.editor.p5js.org/mfuller/sketches/BJpZbQM3b http://alpha.editor.p5js.org/mfuller/sketches/Hy9AP7Mn- http://alpha.editor.p5js.org/mfuller/sketches/SyxrfVz2W
 * Arnav -- [Basic](http://alpha.editor.p5js.org/Arnav/sketches/B1pQCvYo-)
 * Terrick Gutierrez -- http://alpha.editor.p5js.org/Terrick03/sketches/ByFmfcM3b
-* Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-)[blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
+* Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
 ## Week 3
 
 #### Assignment
@@ -340,7 +340,7 @@ function draw() {
  [button/slider](https://alpha.editor.p5js.org/ItayNiv/sketches/B1rnv2djb) & [Sketch](https://alpha.editor.p5js.org/ItayNiv/sketches/ByK982ujb)
 
 
-* Rebecca Skurnik -- [Ferris Wheel Operator blog](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/09/27/ferris-wheel-operator/)[Ferris Wheel Operator p5 sketch](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/HyO_4CIjW) 
+* Rebecca Skurnik -- [Ferris Wheel Operator blog](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/09/27/ferris-wheel-operator/), [Ferris Wheel Operator p5 sketch](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/HyO_4CIjW) 
 
 * Arnav Wagh & Heng Tang -- [Heng's Blog](http://heng.hosting.nyu.edu/uncategorized/the-matrix-icm-week-3/), [The Matrix](http://alpha.editor.p5js.org/Arnav/sketches/B1p72VYob)
 
