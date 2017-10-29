@@ -123,7 +123,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Stephanie - [BlogSoonCome!](); [BestGiphyAward x API](http://alpha.editor.p5js.org/stephaniepaige/sketches/S14ClQg0b)
 * Huiyi - [Google Street](https://alpha.editor.p5js.org/full/H14VXh6pb)
 * Michael -
-* Heng -
+* Heng - [Pokemon API](http://www.stardusteleven.com/2017/10/29/icm-week-7-pokemon-api/)
 * Lu - [Gooey](http://alpha.editor.p5js.org/techlu/sketches/r1M8pGCpW)
 * Jenna -
 * Yan - 
