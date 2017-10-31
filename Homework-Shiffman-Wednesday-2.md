@@ -64,7 +64,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * Phil - 
 * Yinghua - 
 * Sandy -
-* Lauren - 
+* Lauren - [Painting With Your Face Sketch](http://alpha.editor.p5js.org/lauren_race/sketches/ryavxrr0Z) | [Painting With Your Face Blog](http://itp.laurenrace.life/2017/10/30/icm-playing-with-video/) 
 
 # Week 7
 
