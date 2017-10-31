@@ -50,6 +50,7 @@
    * Joohyun -- [ICM Week 8](http://www.parkjoohyun.com/2017/10/27/week-8-marvel-studios-fanfare/), [Marvel Studios Fanfare](https://alpha.editor.p5js.org/JoohyunPark/sketches/BJzMo3yA-), [Universe](https://alpha.editor.p5js.org/full/ry9bwO-Cb)
    * Kathy Wu -- [icm week 8](https://kaaaaathy.wordpress.com/2017/10/30/cam-doodler/), [cam doodler](https://alpha.editor.p5js.org/full/B1sZUM4Rb), [code version](https://alpha.editor.p5js.org/kathymakes/sketches/B1sZUM4Rb)
   * Marco Wylie -- [ICM Week 8](http://www.chattinoutloud.com/2017/10/30/icm-week-8-pumpkin-drum-kit/),[Pumpkin Drum Kit](http://alpha.editor.p5js.org/marcowylie/sketches/S136BBBR-)
+* Azalea Vaseghi -- [ICM Week 8](http://azaleavaseghi.com/ITP_blog/2017/10/31/icm-week-8/), [Witchify](https://alpha.editor.p5js.org/full/HJYD3UBCW)
 ## Week 7
 0. [SIGN UP TO PRESENT](https://docs.google.com/a/nyu.edu/spreadsheets/d/1aRodMTj4g7dBZFFjMbGxTNvIEUUf2XAsby5nZXOxWMc/edit?usp=sharing)
 
