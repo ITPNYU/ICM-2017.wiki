@@ -65,7 +65,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * Roland -
 * Anita -
 * Kai-Che -
-* Ellen - [video](https://www.youtube.com/watch?v=tuZ765C42A4), [post](https://ellennickles.com/itpblog/2017/10/29/week-8-color-sound-pen-iteration-3),[sketch](http://alpha.editor.p5js.org/enickles/sketches/ryvM7OXA-)
+* Ellen - [video](https://www.youtube.com/watch?v=tuZ765C42A4), [post](https://ellennickles.com/itpblog/2017/10/29/week-8-color-sound-pen-iteration-3), [sketch](http://alpha.editor.p5js.org/enickles/sketches/ryvM7OXA-)
 
 
 # Week 7
