@@ -60,6 +60,7 @@
 * Beverly -- [ICM Week 8](https://beverlychou.com/itp/2017/10/31/icm-week-8/), [Webcam Synth](https://beverlychou.com/ICM/W8-p5-webcam-synth/)
 * Yifan Liu -- [ICM Midterm - Video & Sound](https://wp.nyu.edu/yifan_liu/2017/10/31/icm-midterm-video-sound/), [Video & Sound](https://alpha.editor.p5js.org/full/Bk2k6jrCW)
 * Aidan Nelson -- [Pixel Manipulation](http://www.aidanjnelson.com/2017/10/31/pixel-manipulation/)
+* Stephanie Hagemeister [Mirror Mirror](https://alpha.editor.p5js.org/stephanierenee/sketches/HJVRzmSRW)
 
 
 
