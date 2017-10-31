@@ -60,7 +60,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * Terrick -
 * Itay -
 * Alan - 
-* Asha - [blog post](https://wp.nyu.edu/ashaveeraswamy_itp/2017/10/31/icm-week-7-5-icm-madness/), [Clickle Tickle](http://alpha.editor.p5js.org/AshAvenue/sketches/rJlLRG80W)
+* Asha - [ICM-madness + Vid Capture Blog](https://wp.nyu.edu/ashaveeraswamy_itp/2017/10/31/icm-week-7-5-icm-madness/), [Clickle Tickle](http://alpha.editor.p5js.org/AshAvenue/sketches/rJlLRG80W)
 * Arnav - 
 * Carrie -
 * **Rebecca** -
