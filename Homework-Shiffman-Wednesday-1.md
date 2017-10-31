@@ -58,7 +58,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **MH** -
 * **Ella** -
 * **Keerthana** -
-* **Chelsea** -
+* **Chelsea** - [sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/Hk1G9rS0Z)
 * **Ayal** - 
 * Elizabeth -
 * Ivy -
