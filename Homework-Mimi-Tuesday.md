@@ -57,6 +57,7 @@
 * Jesse -- [ICM Week 8](https://jessesimpson.tumblr.com/post/166975467804/pixelate), [Pixelate](https://alpha.editor.p5js.org/jps723/sketches/SJ4IPcBRW)
 * Yeonhee -- [ICM Week 8](http://www.yeonheelee.com/icm-week-8/), [Trick or Track](http://alpha.editor.p5js.org/yeony102/sketches/HyMXNUf0-)
 * Beverly -- [ICM Week 8](https://beverlychou.com/itp/2017/10/31/icm-week-8/), [Webcam Synth](https://beverlychou.com/ICM/W8-p5-webcam-synth/)
+* Yifan Liu -- [ICM Midterm - Video & Sound](https://wp.nyu.edu/yifan_liu/2017/10/31/icm-midterm-video-sound/), [Video & Sound](https://alpha.editor.p5js.org/full/Bk2k6jrCW)
 
 
 
