@@ -332,6 +332,7 @@ through a web API). Interpret this data visually or interactively.
 Look here for potential data sets:
 
 * [Datasets Subreddit](https://www.reddit.com/r/datasets/)
+* [Awesome Public Datasets](https://github.com/caesar0301/awesome-public-datasets)
 * [NYC Open Data](https://nycopendata.socrata.com/)
 * [Data.gov](http://www.data.gov/)
 * [ProgrammableWeb](http://www.programmableweb.com/)
