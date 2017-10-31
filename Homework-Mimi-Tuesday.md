@@ -63,7 +63,7 @@
 * Stephanie Hagemeister [Mirror Mirror](https://alpha.editor.p5js.org/stephanierenee/sketches/HJVRzmSRW)
 * Eva Chen -- [Pixel Mirror](https://wp.nyu.edu/evachen/2017/10/31/week-8-video/)[Sketch](http://alpha.editor.p5js.org/EvaYipeng/sketches/rJgerZL0W)
 * Simon Jensen -- [Sound capture](https://alpha.editor.p5js.org/Simonmarqvard/sketches/S15HAZrRb)
-* Effy Fan -- [Slit Scan](http://alpha.editor.p5js.org/effyfan/sketches/H1hnSz8RW）
+* Effy Fan -- [Slit Scan](http://alpha.editor.p5js.org/effyfan/sketches/H1hnSz8RW)
 
 
 
