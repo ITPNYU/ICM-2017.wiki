@@ -44,6 +44,7 @@
 
 #### Questions ([example questions](Example-Questions))
    * Your question here
+   * How to deal with very slow animations?  Techniques to speed up sketches?
  
 #### Homework Links
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
@@ -58,7 +59,7 @@
 * Yeonhee -- [ICM Week 8](http://www.yeonheelee.com/icm-week-8/), [Trick or Track](http://alpha.editor.p5js.org/yeony102/sketches/HyMXNUf0-)
 * Beverly -- [ICM Week 8](https://beverlychou.com/itp/2017/10/31/icm-week-8/), [Webcam Synth](https://beverlychou.com/ICM/W8-p5-webcam-synth/)
 * Yifan Liu -- [ICM Midterm - Video & Sound](https://wp.nyu.edu/yifan_liu/2017/10/31/icm-midterm-video-sound/), [Video & Sound](https://alpha.editor.p5js.org/full/Bk2k6jrCW)
-
+* Aidan Nelson -- [Pixel Manipulation](http://www.aidanjnelson.com/2017/10/31/pixel-manipulation/)
 
 
 
