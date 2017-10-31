@@ -1,4 +1,5 @@
 #### APIs that might be interesting
+
 * [ProgrammableWeb](http://www.programmableweb.com/)
 * http://en.wikipedia.org/wiki/List_of_open_APIs
 * https://gist.github.com/afeld/4952991
@@ -21,9 +22,14 @@
 * [Pokemon API](http://pokeapi.co/)
 * [Star Wars API](https://swapi.co/)
 * [Soundcloud API] (https://developers.soundcloud.com/docs/api/guide)
-* [IBM Watson] (https://watson-api-explorer.mybluemix.net/)
-* [Instagram] (https://www.instagram.com/developer/)
-* [UN] (https://www.undata-api.org/)
-* [CDC] (https://tools.cdc.gov/syndication/api.aspx)
-* [OECD] (https://data.oecd.org/api/)
+* [IBM Watson](https://watson-api-explorer.mybluemix.net/)
+* [Instagram](https://www.instagram.com/developer/)
+* [UN](https://www.undata-api.org/)
+* [CDC](https://tools.cdc.gov/syndication/api.aspx)
+* [OECD](https://data.oecd.org/api/)
 * [Global Health Observatory data repository](http://apps.who.int/gho/data/node.home)
+
+#### Where to find interesting (non-API) data sets
+
+* [Datasets Subreddit](https://www.reddit.com/r/datasets/)
+* [Awesome Public Datasets](https://github.com/caesar0301/awesome-public-datasets)
