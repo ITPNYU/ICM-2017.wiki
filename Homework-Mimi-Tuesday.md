@@ -1,7 +1,7 @@
 ## Week 10
 0. Sign-up to present:
    * Next Week:
-      * Your name here
+      * Yeonhee/Joohyun/Maria
       * Your name here
       * Your name here
       * Your name here
