@@ -1,3 +1,47 @@
+## Week 10
+0. Sign-up to present:
+   * Next Week:
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+
+   * Next Next Week:
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+      * Your name here
+
+1. Complete [Quiz](https://docs.google.com/a/nyu.edu/spreadsheets/d/14FM5DqzrcpCgscNaVcgzKmr9pFNUCe8jKUZqeWEXMn8/edit?usp=sharing) with your partner
+
+2. Final Project Proposals: 5 minutes of slides, sketches...something to ILLUSTRATE what's in your head.
+   * **Collect inspirations**: Quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: Drawings, Images, Videos, Sounds, Text
+   * **Collect code**: Your own sketches. Other people's sketches.
+   * **Collect ideas for title?**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
+      * What are you unsure of? Conceptually and technically.
+3. Links from Class
+   * [Download Sensor Kinetics iOS](https://itunes.apple.com/us/app/sensor-kinetics/id579040333?mt=8)
+   * [Download Sensor Kinetics Android](https://play.google.com/store/apps/details?id=com.innoventions.sensorkinetics&hl=en)
+   * [Debugging iOS](https://appletoolbox.com/2014/05/use-web-inspector-debug-mobile-safari/)
+   * [Debugging Android](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/?hl=en)
+   * [Viewport Tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
+   * [p5 Events Reference](https://p5js.org/reference/#group-Events)
+   * [Mobile Examples](https://github.com/ITPNYU/ICM-2017#10----mobile)
+ 
 ## Week 8
 1. DO: 
    - Create a sketch that uses external media (sound, images or video).  Some ideas are:
