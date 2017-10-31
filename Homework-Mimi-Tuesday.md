@@ -52,7 +52,7 @@
   * Marco Wylie -- [ICM Week 8](http://www.chattinoutloud.com/2017/10/30/icm-week-8-pumpkin-drum-kit/),[Pumpkin Drum Kit](http://alpha.editor.p5js.org/marcowylie/sketches/S136BBBR-)
 * Azalea Vaseghi -- [ICM Week 8](http://azaleavaseghi.com/ITP_blog/2017/10/31/icm-week-8/), [Witchify](https://alpha.editor.p5js.org/full/HJYD3UBCW)
 * Maria -- [ICM Week 8: Video & Sound](https://hrs284.tumblr.com/post/166972311836/icm-week-8-video-sound), [Music Visualizer (live)](http://alpha.editor.p5js.org/full/ryxUAVSAW), [Music Visualizer (sketch)](http://alpha.editor.p5js.org/hyershin/sketches/ryxUAVSAW)
-
+* Chengchao -- [ICM Week 8](http://www.chengchao.tech/2017/10/31/icm-vs/), [Video ICM](https://alpha.editor.p5js.org/ChaoChris/sketches/ryJBSQS0-)
 ## Week 7
 0. [SIGN UP TO PRESENT](https://docs.google.com/a/nyu.edu/spreadsheets/d/1aRodMTj4g7dBZFFjMbGxTNvIEUUf2XAsby5nZXOxWMc/edit?usp=sharing)
 
