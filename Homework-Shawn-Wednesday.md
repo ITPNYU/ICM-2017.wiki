@@ -52,6 +52,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 
 #### Questions ([example questions](Example-Questions))
+*Rebecca - Is it possible to please go over kinect/kinectron? I don't understand what it is and how it is used.
 
 ### Add Link Your Homework
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters.*
