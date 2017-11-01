@@ -64,7 +64,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * Arnav - 
 * Carrie -
 * **Rebecca** -
-* **Stephanie** -
+* **Stephanie** - [Happy Strangerween!](http://alpha.editor.p5js.org/stephaniepaige/sketches/BkYuHt8CZ)
 * **Huiyi** - 
 * **Michael** -
 * **Heng** -
@@ -121,7 +121,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * **Asha** - [Collective Animals](http://alpha.editor.p5js.org/AshAvenue/sketches/HJ1QcCp6Z) [Weather API](http://alpha.editor.p5js.org/AshAvenue/sketches/SkElKA6pW)
 * **Arnav** - [offensive fortune teller && weather viz](arnavwaghblog.wordpress.com/2017/10/25/week-7_icm_data-viz-with-p5/)
 * **Carrie** - [Marxism in 1989](http://carriesijiawang.com/marxism-in-1989/)
-* Stephanie - [BlogSoonCome!](); [BestGiphyAward x API](http://alpha.editor.p5js.org/stephaniepaige/sketches/S14ClQg0b)
+* Stephanie - [BestGiphyAward x API](http://alpha.editor.p5js.org/stephaniepaige/sketches/S14ClQg0b)
 * Huiyi - [Google Street](https://alpha.editor.p5js.org/full/H14VXh6pb)
 * Michael -
 * Heng - [Pokemon API](http://www.stardusteleven.com/2017/10/29/icm-week-7-pokemon-api/)
