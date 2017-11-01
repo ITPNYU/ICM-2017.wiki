@@ -64,7 +64,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * Arnav - 
 * Carrie -
 * **Rebecca** -
-* **Stephanie** - [Happy Strangerween!](http://alpha.editor.p5js.org/stephaniepaige/sketches/BkYuHt8CZ)
+* **Stephanie** - [Happy Strangerween Fullscreen](http://alpha.editor.p5js.org/full/BkYuHt8CZ), [Happy Strangerween Sketch!](http://alpha.editor.p5js.org/stephaniepaige/sketches/BkYuHt8CZ)
 * **Huiyi** - 
 * **Michael** -
 * **Heng** -
