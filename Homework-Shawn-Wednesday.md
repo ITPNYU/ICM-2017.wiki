@@ -93,7 +93,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Rebecca** -
 * **Stephanie** - [Happy Strangerween Fullscreen](http://alpha.editor.p5js.org/full/BkYuHt8CZ), [Happy Strangerween Sketch!](http://alpha.editor.p5js.org/stephaniepaige/sketches/BkYuHt8CZ)
 * **Huiyi** - 
-* **Michael** -
+* **Michael** - My Puffin name is http://alpha.editor.p5js.org/mfuller/sketches/SkBhB8PAZ http://alpha.editor.p5js.org/mfuller/sketches/ry_jCl8RZ
 * **Heng** -
 * **Lu** - 
 * **Jenna** - [Binaural Beat Machine](https://alpha.editor.p5js.org/xujenna/sketches/S1cdfPLA-), [Blog Post](http://www.xujenna.com/itp_blog/2017/11/01/binaural-beat-machine/)
