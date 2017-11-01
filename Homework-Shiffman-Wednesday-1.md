@@ -53,7 +53,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 *All students should complete the assignments for this week only ~ half of you will present. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal!*
 * **Gabriel** -[sketch03](https://alpha.editor.p5js.org/Brasil.Gabriel/sketches/SJfc-C8RW),[sketch button](https://alpha.editor.p5js.org/Brasil.Gabriel/sketches/B1QTtaL0-)
 * **Kellee** - [sketch](http://alpha.editor.p5js.org/kdmassey2/sketches/SJPUh28C-)
-* **Ilana** -
+* **Ilana** - [sketch](http://alpha.editor.p5js.org/bonder/sketches/Hk-HRo8Cb)
 * **Chengtao** - [sketch1](https://alpha.editor.p5js.org/PeachYi/sketches/HJr4Gdz0W), [sketch2](https://alpha.editor.p5js.org/PeachYi/sketches/HJzdNpLRb)
 * **Yang** - [Codes](https://github.com/EonYang/Jump) - [Sketch](http://yangyang.blog/pages/Jump/index.html);
 * **MH** - [data+three.js](http://alpha.editor.p5js.org/full/HkAf2ewRb)
