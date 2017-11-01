@@ -4,7 +4,7 @@
       * Yeonhee/Joohyun/Maria
       * Marco
       * Kathy
-      * Your name here
+      * Stephanie
       * Your name here
       * Your name here
       * Your name here
