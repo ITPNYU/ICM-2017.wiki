@@ -3,6 +3,7 @@
 
 ### Interesting projects:
 * [[Inspiration]]
+* [[Final-Project-Examples]]
 
 ### Homework documentation
 * [[Homework-Allison-Wednesday]]
