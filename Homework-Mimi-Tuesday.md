@@ -7,7 +7,7 @@
       * Stephanie
       * Jesse
       * Effy
-      * Aidan
+      * Aidan & Simon
       * Your name here
       * Your name here
 
