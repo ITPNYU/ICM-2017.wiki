@@ -90,7 +90,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * Asha - [ICM-madness + Vid Capture Blog](https://wp.nyu.edu/ashaveeraswamy_itp/2017/10/31/icm-week-7-5-icm-madness/), [Clickle Tickle](http://alpha.editor.p5js.org/AshAvenue/sketches/rJlLRG80W)
 * Arnav - 
 * Carrie - [Detroit Part 1](http://carriesijiawang.com/detroit-part-1/)
-* **Rebecca** -[Blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/26/experimenting-with-3d-and-sound/) , [TrippyVid sketch] (https://alpha.editor.p5js.org/rebeccaskurnik/sketches/BykXG_C6W)
+* **Rebecca** -[Blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/26/experimenting-with-3d-and-sound/),[TrippyVid sketch](https://alpha.editor.p5js.org/rebeccaskurnik/sketches/BykXG_C6W)
 * **Stephanie** - [Happy Strangerween Fullscreen](http://alpha.editor.p5js.org/full/BkYuHt8CZ), [Happy Strangerween Sketch!](http://alpha.editor.p5js.org/stephaniepaige/sketches/BkYuHt8CZ)
 * **Huiyi** - 
 * **Michael** - My Puffin name is http://alpha.editor.p5js.org/mfuller/sketches/SkBhB8PAZ http://alpha.editor.p5js.org/mfuller/sketches/ry_jCl8RZ
