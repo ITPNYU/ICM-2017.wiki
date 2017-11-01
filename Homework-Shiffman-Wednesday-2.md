@@ -47,7 +47,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
     - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
 
 #### Questions
-
+* why I can't directly use the value of "vol(vol = amp.getLevel())", and have to set up another variable to use the vol value(i.e.let diachanger= map(vol, 0.1, 1, 0, 200))?-Ruilin
 ### Add Link Your Homework
 *All students should complete the assignments for this week only ~ half of you will present. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal!*
 * **Ruilin** - [Music Visualization 1](https://alpha.editor.p5js.org/Really/sketches/ByNk56ICb)||[Music Visualization 2](https://alpha.editor.p5js.org/Really/sketches/SyhIHRU0W)
