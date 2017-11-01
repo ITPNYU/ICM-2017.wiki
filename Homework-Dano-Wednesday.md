@@ -497,4 +497,4 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2017/wiki/Final-Project-Examples).
 
 
-
+https://appletoolbox.com/2014/05/use-web-inspector-debug-mobile-safari/
