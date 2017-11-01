@@ -55,7 +55,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Tong** -
 * **Mai** -
 * **Erin** -
-* **Tee** -
+* **Tee** -[Moony](http://alpha.editor.p5js.org/TeeReggler/sketches/Bk6NY_vCZ)
 * **Nicolas** -
 * **Vince** - [Sticky Monster's Beatbox] (https://alpha.editor.p5js.org/vinskim/sketches/Hy1Pnx4RW)
 * **Meicheng** -
