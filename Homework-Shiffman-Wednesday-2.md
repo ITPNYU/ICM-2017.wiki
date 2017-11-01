@@ -53,7 +53,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Ruilin** - [Music Visualization 1](https://alpha.editor.p5js.org/Really/sketches/ByNk56ICb)||[Music Visualization 2](https://alpha.editor.p5js.org/Really/sketches/SyhIHRU0W)
 * **Fanchi** - [i am seriously happy with this now](https://alpha.editor.p5js.org/rumexinaction/sketches/BJgnstL0b)||[blog](rumexinaction.wordpress.com/2017/11/01/itp_icm_se1_ep8/)
 * **Tong** -[Christmas Song](https://alpha.editor.p5js.org/tongwu_/sketches/rk28bXLA-)
-* **Mai** -
+* **Mai** - [Negative Imprint](https://alpha.editor.p5js.org/mai/sketches/HJd4DTL0b)
 * **Erin** - [Whale Song](http://alpha.editor.p5js.org/Nire/sketches/H1MHZFD0Z)
 * **Tee** -[Moony](http://alpha.editor.p5js.org/TeeReggler/sketches/Bk6NY_vCZ) | [blog](http://www.iamreggler.com/external-media-sketch/)
 * **Nicolas** - [emotional](https://alpha.editor.p5js.org/nicosanin/sketches/rJn0VfbRW)
