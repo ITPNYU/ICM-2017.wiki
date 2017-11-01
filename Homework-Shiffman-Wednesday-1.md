@@ -58,7 +58,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Yang** - [Codes](https://github.com/EonYang/Jump) - [Sketch](http://yangyang.blog/pages/Jump/index.html);
 * **MH** -
 * **Ella** -[Fullscreen](http://alpha.editor.p5js.org/full/BylxmyvR-), [Sketch](http://alpha.editor.p5js.org/ellacyt/sketches/BylxmyvR-), [Blog](http://www.ellachung.tech/?p=457)
-* **Keerthana** -
+* **Keerthana** - [sketch](http://alpha.editor.p5js.org/keerthanapareddy/sketches/ryZi_JwCW)
 * **Chelsea** - [sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/Hk1G9rS0Z), [blog](https://wordpress.com/post/itploveschelsea.wordpress.com/1337)
 * **Ayal** - [Skêtch](http://alpha.editor.p5js.org/Ayal1987/sketches/r1gnW4IRW), [Blœg](http://www.ayalrosenberg.com/2017/10/25/data-assignment/)
 * Elizabeth - [video](https://vimeo.com/240617951), [post](http://www.itpblogelizabethferguson.com/2017/10/31/class-9-intro-to-comp-media-sound/)
