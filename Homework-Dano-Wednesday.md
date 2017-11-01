@@ -56,7 +56,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dom Chang -- [Simple Kaleido](https://alpha.editor.p5js.org/patchbae/sketches/HJhZ05PC-)
 * Blair Simmons --
 * Sam Chasan --
-* Jason Yung - [Mike Tyson Punch Out (head tracking)](https://alpha.editor.p5js.org/jsy360/sketches/SkAVxFPR-)
+* Jason Yung - [Mike Tyson Punch Out (head tracking)](https://alpha.editor.p5js.org/jsy360/sketches/SkAVxFPR-), [Video to BigBoard (Neopixels)](http://itp.jasonyung.ca/2017/10/31/video-to-big-board-icm/)
 
 
 # Week 7
