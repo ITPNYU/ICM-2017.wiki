@@ -6,7 +6,7 @@
       * Kathy
       * Stephanie
       * Jesse
-      * Your name here
+      * Effy
       * Your name here
       * Your name here
       * Your name here
