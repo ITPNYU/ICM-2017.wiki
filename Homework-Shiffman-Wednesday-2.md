@@ -56,7 +56,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Mai** -
 * **Erin** - [Whale Song](http://alpha.editor.p5js.org/Nire/sketches/H1MHZFD0Z)
 * **Tee** -[Moony](http://alpha.editor.p5js.org/TeeReggler/sketches/Bk6NY_vCZ) | [blog](http://www.iamreggler.com/external-media-sketch/)
-* **Nicolas** -
+* **Nicolas** - [emotional] (https://alpha.editor.p5js.org/nicosanin/sketches/rJn0VfbRW)
 * **Vince** - [Sticky Monster's Beatbox] (https://alpha.editor.p5js.org/vinskim/sketches/Hy1Pnx4RW)
 * **Meicheng** -
 * **YuHao** - [Light so show something] (https://alpha.editor.p5js.org/yuhaokosteven/sketches/rJQyWkPA-)
