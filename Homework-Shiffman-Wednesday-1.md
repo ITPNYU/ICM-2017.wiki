@@ -47,6 +47,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
     - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
 
 #### Questions
+* getUserMedia does not work on iOS 11 Safari: asks for camera access, then displays black screen (using latest p5 Version 0.5.16) (Roland)
 
 ### Add Link Your Homework
 *All students should complete the assignments for this week only ~ half of you will present. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal!*
@@ -62,7 +63,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Ayal** - [Skêtch](http://alpha.editor.p5js.org/Ayal1987/sketches/r1gnW4IRW), [Blœg](http://www.ayalrosenberg.com/2017/10/25/data-assignment/)
 * Elizabeth - [video](https://vimeo.com/240617951), [post](http://www.itpblogelizabethferguson.com/2017/10/31/class-9-intro-to-comp-media-sound/)
 * Ivy -
-* Roland -
+* Roland - [sketch fullscreen] (https://alpha.editor.p5js.org/full/SJTWvE8CW),[sketch](https://alpha.editor.p5js.org/rollasoul/sketches/SJTWvE8CW)
 * Anita -
 * Kai-Che -
 * Ellen - [video](https://www.youtube.com/watch?v=tuZ765C42A4), [post](https://ellennickles.com/itpblog/2017/10/29/week-8-color-sound-pen-iteration-3), [sketch](http://alpha.editor.p5js.org/enickles/sketches/ryvM7OXA-)
