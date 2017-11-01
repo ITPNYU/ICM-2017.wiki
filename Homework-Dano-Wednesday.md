@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Andrew Urodov – [Zoom and color](https://alpha.editor.p5js.org/andrewurodov/sketches/BJ_kukbAZ)
 * Mengzhen Xiao –[Electronic Piano](http://alpha.editor.p5js.org/amyxiao/sketches/r1U6jxLRZ)
-* Luna Olavarría Gallegos — [Group project-mic input](https://alpha.editor.p5js.org/AidanNelson/sketches/rkCr-1WAZ), [GIF](https://media.giphy.com/media/l1J9uXdvmqqY8Lo6A/giphy.gif), [reverb button](http://alpha.editor.p5js.org/luna.og/sketches/rkQgT_vRW)
+* Luna Olavarría Gallegos — [Group project-mic input](https://alpha.editor.p5js.org/AidanNelson/sketches/rkCr-1WAZ), [GIF](https://media.giphy.com/media/l1J9uXdvmqqY8Lo6A/giphy.gif), [reverb button](http://alpha.editor.p5js.org/luna.og/sketches/rkQgT_vRW), [failed paint brush w camera](https://alpha.editor.p5js.org/luna.og/sketches/SJarKFvC-)
 * Adekemi Sijuwade -- [Sound and Video, random](http://alpha.editor.p5js.org/Kemlove/sketches/rJpRrMxR-), [ICM Madness](http://alpha.editor.p5js.org/Kemlove/sketches/H1eLoDvRW)
 * Dom Chang -- [Simple Kaleido](https://alpha.editor.p5js.org/patchbae/sketches/HJhZ05PC-)
 * Blair Simmons --
