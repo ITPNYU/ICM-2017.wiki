@@ -59,7 +59,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Nicolas** -
 * **Vince** - [Sticky Monster's Beatbox] (https://alpha.editor.p5js.org/vinskim/sketches/Hy1Pnx4RW)
 * **Meicheng** -
-* **YuHao** -
+* **YuHao** - [Light so show something] (https://alpha.editor.p5js.org/yuhaokosteven/sketches/rJQyWkPA-)
 * Shawn - [Waving your arm](http://alpha.editor.p5js.org/ShawnMa/sketches/BkQif0VC-) | [blog](https://shawnmasite.wordpress.com/2017/10/31/control-the-frequency-by-waving-your-arm/)
 * Phil - 
 * Yinghua - 
