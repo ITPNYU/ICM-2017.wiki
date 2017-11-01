@@ -295,7 +295,7 @@ week 5 above. We'll review these assignments when we meet on October 18th.)
 Please [watch the video
 tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6a-SQiI4RtIwuOrLJGnel0r)
 for working with APIs in p5.js. Review and [contribute to this wiki list of
-data sources](https://github.com/ITPNYU/ICM-2016/wiki/Data-Sources) in
+data sources](https://github.com/ITPNYU/ICM-2017/wiki/Data-Sources) in
 anticipation of in-class exercises next week.
 
 To read:
@@ -441,7 +441,7 @@ Examples from class:
 * [Device rotation](http://alpha.editor.p5js.org/projects/Bk_HlMdgl)
 
 Other examples and notes on [the class
-syllabus](https://github.com/ITPNYU/ICM-2016).
+syllabus](https://github.com/ITPNYU/ICM-2017).
 
 ### Review for next week
 
