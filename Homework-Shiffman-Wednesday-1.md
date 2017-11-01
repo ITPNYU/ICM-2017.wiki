@@ -60,7 +60,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Keerthana** -
 * **Chelsea** - [sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/Hk1G9rS0Z)
 * **Ayal** - 
-* Elizabeth - [video of interaction](https://vimeo.com/240617951), [video of screen](https://vimeo.com/240090805), [post](http://www.itpblogelizabethferguson.com/2017/10/31/class-9-intro-to-comp-media-sound/), [sketch that requires serial](http://alpha.editor.p5js.org/fergfluff/sketches/rJUMPcSRb), [sketch you can play online without serial](http://alpha.editor.p5js.org/fergfluff/sketches/HywJ3HL0W)
+* Elizabeth - [video](https://vimeo.com/240617951), [post](http://www.itpblogelizabethferguson.com/2017/10/31/class-9-intro-to-comp-media-sound/)
 * Ivy -
 * Roland -
 * Anita -
