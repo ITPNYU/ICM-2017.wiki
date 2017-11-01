@@ -60,7 +60,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Vince** -
 * **Meicheng** -
 * **YuHao** -
-* Shawn - 
+* Shawn - [Waving your arm](http://alpha.editor.p5js.org/ShawnMa/sketches/BkQif0VC-) | 
 * Phil - 
 * Yinghua - 
 * Sandy -
