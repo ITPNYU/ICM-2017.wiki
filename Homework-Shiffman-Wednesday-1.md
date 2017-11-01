@@ -54,7 +54,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Gabriel** -[sketch03](https://alpha.editor.p5js.org/Brasil.Gabriel/sketches/SJfc-C8RW),[sketch button](https://alpha.editor.p5js.org/Brasil.Gabriel/sketches/B1QTtaL0-)
 * **Kellee** - [sketch](http://alpha.editor.p5js.org/kdmassey2/sketches/SJPUh28C-)
 * **Ilana** -
-* **Chengtao** -
+* **Chengtao** - [sketch1](https://alpha.editor.p5js.org/PeachYi/sketches/HJr4Gdz0W), [sketch2](https://alpha.editor.p5js.org/PeachYi/sketches/HJzdNpLRb)
 * **Yang** - [Codes](https://github.com/EonYang/Jump) - [Sketch](http://yangyang.blog/pages/Jump/index.html);
 * **MH** - [data+three.js](http://alpha.editor.p5js.org/full/HkAf2ewRb)
 * **Ella** -[Fullscreen](http://alpha.editor.p5js.org/full/BylxmyvR-), [Sketch](http://alpha.editor.p5js.org/ellacyt/sketches/BylxmyvR-), [Blog](http://www.ellachung.tech/?p=457)
