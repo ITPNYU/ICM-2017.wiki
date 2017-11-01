@@ -83,7 +83,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 ### Add Link Your Homework
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters.*
-* James -
+* James - [Play with RGB](https://alpha.editor.p5js.org/pondjames007/sketches/B1jntW4CZ)
 * Terrick - (http://alpha.editor.p5js.org/Terrick03/sketches/H1gDpgSa-)
 * Itay -
 * Alan - 
