@@ -56,10 +56,10 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Mai** -
 * **Erin** - [Whale Song](http://alpha.editor.p5js.org/Nire/sketches/H1MHZFD0Z)
 * **Tee** -[Moony](http://alpha.editor.p5js.org/TeeReggler/sketches/Bk6NY_vCZ) | [blog](http://www.iamreggler.com/external-media-sketch/)
-* **Nicolas** - [emotional] (https://alpha.editor.p5js.org/nicosanin/sketches/rJn0VfbRW)
-* **Vince** - [Sticky Monster's Beatbox] (https://alpha.editor.p5js.org/vinskim/sketches/Hy1Pnx4RW)
+* **Nicolas** - [emotional](https://alpha.editor.p5js.org/nicosanin/sketches/rJn0VfbRW)
+* **Vince** - [Sticky Monster's Beatbox](https://alpha.editor.p5js.org/vinskim/sketches/Hy1Pnx4RW)
 * **Meicheng** -[Banananananan](http://alpha.editor.p5js.org/mj1999/sketches/H1llrE8Rb)[banana blog](https://wordpress.com/post/meichengjiablog.wordpress.com/875)
-* **YuHao** - [Light so show something] (https://alpha.editor.p5js.org/yuhaokosteven/sketches/rJQyWkPA-)
+* **YuHao** - [Light so show something](https://alpha.editor.p5js.org/yuhaokosteven/sketches/rJQyWkPA-)
 * Shawn - [Waving your arm](http://alpha.editor.p5js.org/ShawnMa/sketches/BkQif0VC-) | [blog](https://shawnmasite.wordpress.com/2017/10/31/control-the-frequency-by-waving-your-arm/)
 * Phil - [The Wall - GitHub repo](https://github.com/dongphilyoo/The-Wall)
 * Yinghua - 
