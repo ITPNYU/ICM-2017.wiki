@@ -497,4 +497,12 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2017/wiki/Final-Project-Examples).
 
 
-https://appletoolbox.com/2014/05/use-web-inspector-debug-mobile-safari/
+3. Links for Mobile
+   * [Download Sensor Kinetics iOS](https://itunes.apple.com/us/app/sensor-kinetics/id579040333?mt=8)
+   * [Download Sensor Kinetics Android](https://play.google.com/store/apps/details?id=com.innoventions.sensorkinetics&hl=en)
+   * [Debugging iOS](https://appletoolbox.com/2014/05/use-web-inspector-debug-mobile-safari/)
+   * [Debugging Android](https://developers.google.com/web/tools/chrome-devtools/remote-debugging/?hl=en)
+   * [Viewport Tag](https://developer.mozilla.org/en-US/docs/Mozilla/Mobile/Viewport_meta_tag)
+   * [p5 Events Reference](https://p5js.org/reference/#group-Events)
+   * [Mobile Examples](https://github.com/ITPNYU/ICM-2017#10----mobile)
+
