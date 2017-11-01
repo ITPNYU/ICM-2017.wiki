@@ -55,7 +55,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Kellee** - [sketch](http://alpha.editor.p5js.org/kdmassey2/sketches/SJPUh28C-)
 * **Ilana** -
 * **Chengtao** -
-* **Yang** -
+* **Yang** - [Codes](https://github.com/EonYang/Jump) - [Sketch](http://yangyang.blog/pages/Jump/index.html);
 * **MH** -
 * **Ella** -[Fullscreen](http://alpha.editor.p5js.org/full/BylxmyvR-), [Sketch](http://alpha.editor.p5js.org/ellacyt/sketches/BylxmyvR-), [Blog](http://www.ellachung.tech/?p=457)
 * **Keerthana** -
