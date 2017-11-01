@@ -47,7 +47,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
     - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
 
 #### Questions
-* getUserMedia does not work on iOS 11 Safari: asks for camera access, then displays black screen (using latest p5 Version 0.5.16) (Roland)
+* getUserMedia does not work on iOS 11 Safari: asks for camera access, then displays black screen / using latest p5 Version 0.5.16 (Roland)
 
 ### Add Link Your Homework
 *All students should complete the assignments for this week only ~ half of you will present. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal!*
