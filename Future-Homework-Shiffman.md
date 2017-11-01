@@ -1,39 +1,24 @@
-## Week 8
+## Final Project Proposals
+Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
+  1. Keeping things simple and small in scope is a plus.  If your project idea is a big one, consider documenting the larger idea but implementing just a small piece of it.  
+  2. Also think about making a final project for a small audience, even one single person like a family member or friend. . . or yourself.  This can be a good way to focus your idea and design process.  "Generalizing" the idea can come later (or maybe not at all.)
+  3. Final projects can be collaborations with anyone in any class.
+  4. Final projects can be one part of a larger project integrated with Physical Computing or another class.
 
-Here's another mini trial run for a final project. Just like last week, all students should complete the assignment but only 1/2 will present in class.
+### What you need to do now:
+1. Final Project Proposals: a few minutes of slides, sketches...something to ILLUSTRATE what's in your head.  
+   * **Collect inspirations**: How did you become interested in this idea? quotes, photographs, products, projects, people, music, political events, social ills.
+   * **Collect source material**: drawings, images, videos, sounds, text
+   * **Collect code**: your own sketches and/or other people's sketches.
+   * **Collect ideas for title**
+   * **Collect ideas for 1-sentence description?**
+   * **Context?** Who's it for? How will people experience it? Is it interactive? Is it practical? Is it for fun? Is it emotional? Is it to provoke something?
+   * **Collect questions for your classmates.**
+      * What are you unsure of? Conceptually and technically.
+2. Plan to present your idea in ~2-3 minutes leaving about 5 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
 
-1. Create a sketch that uses external media (sound or video).  Some ideas are:
-    - Make something responsive to microphone input.
-    - Create a "photobooth" with augmented snapshots from a camera.
-    - Create a "painting" system that colors pixels according to camera input or a video.
-2. Create a blog post documenting your work. Also include links to other projects that serve as references, inspiration, or deal with similar ideas as your piece.
-3. Resources
-    - Chapter 7 in Getting Started with p5.js.
-    - [p5.js sound tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aFcVjlDAkkGIixw70s7jpW)
-    - [p5.js video and pixels tutorials](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6aKKsDHZdDvN6oCJ2hRY_Ig)
-   - [p5.sound reference](http://p5js.org/reference/#/libraries/p5.sound)
-   - [Video/capture: p5.MediaElement reference](http://p5js.org/reference/#/p5.MediaElement)
-   - [Computer Vision Tutorials in Processing](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6bw0bVn4M63p8TMJf3OhGy8) squint and it's the same as p5.js.
-   - [kinectron instructions](https://itp.nyu.edu/classes/dance-f16/kinect/#kinect_examples) 
+### Final Project Proposals
 
-#### Examples
-- Video
-    - [Basic Video Capture](https://alpha.editor.p5js.org/icm/sketches/rkmkoUTaW)
-    - [Photobooth](https://alpha.editor.p5js.org/icm/sketches/Sy6QiI6ab)
-    - [Movie playback](https://alpha.editor.p5js.org/projects/Hks-DtA1x)
-    - [Slitscan](https://alpha.editor.p5js.org/icm/sketches/ryYqoI6pW)
-    - [Brightness mirror](https://alpha.editor.p5js.org/icm/sketches/SyeOs86a-)
-    - [Checkbox mirror](https://alpha.editor.p5js.org/icm/sketches/SkNnoIT6Z)
-    - [Tracking](https://alpha.editor.p5js.org/dano/sketches/rJjdmrCaW);
-    - [Tracking Better](https://alpha.editor.p5js.org/dano/sketches/rJR9QBRp-);
-    - [kinectron](http://alpha.editor.p5js.org/projects/S1e05_AJe)
-    - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp16_video)
-    - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_video)
-* Sound
-    - [play and pause music](https://alpha.editor.p5js.org/projects/Sy_UotCye)
-    - [sound synthesis](https://alpha.editor.p5js.org/projects/BJpSZ9Cyg)
-    - [major scale](https://alpha.editor.p5js.org/projects/rJ-yV90Jx)
-    - [mic input](https://alpha.editor.p5js.org/icm/sketches/SkiKjDTaZ)
-    - [FFT Spectrum](http://alpha.editor.p5js.org/icm/sketches/Bk43svaaZ)
-    - [More from Learning Processing](https://github.com/shiffman/LearningProcessing-p5.js/tree/master/chp20_sound)
-    - [More from video tutorials](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js_sound)
+#### Presenters 11/9
+
+#### Presenters 11/17
