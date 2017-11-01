@@ -52,7 +52,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew Urodov – [Zoom and color](https://alpha.editor.p5js.org/andrewurodov/sketches/BJ_kukbAZ)
 * Mengzhen Xiao –
 * Luna Olavarría Gallegos — [Group project-mic input](https://alpha.editor.p5js.org/AidanNelson/sketches/rkCr-1WAZ), [GIF](https://media.giphy.com/media/l1J9uXdvmqqY8Lo6A/giphy.gif), [reverb button](http://alpha.editor.p5js.org/luna.og/sketches/rkQgT_vRW)
-* Adekemi Sijuwade -- [Sound and Video, random](http://alpha.editor.p5js.org/Kemlove/sketches/rJpRrMxR-)
+* Adekemi Sijuwade -- [Sound and Video, random](http://alpha.editor.p5js.org/Kemlove/sketches/rJpRrMxR-), [ICM Madness](http://alpha.editor.p5js.org/Kemlove/sketches/H1eLoDvRW)
 * Dom Chang -- 
 * Blair Simmons --
 * Sam Chasan --
