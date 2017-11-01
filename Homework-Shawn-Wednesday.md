@@ -62,7 +62,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * Alan - 
 * Asha - [ICM-madness + Vid Capture Blog](https://wp.nyu.edu/ashaveeraswamy_itp/2017/10/31/icm-week-7-5-icm-madness/), [Clickle Tickle](http://alpha.editor.p5js.org/AshAvenue/sketches/rJlLRG80W)
 * Arnav - 
-* Carrie -
+* Carrie - [Detroit Part 1](http://carriesijiawang.com/detroit-part-1/)
 * **Rebecca** -
 * **Stephanie** - [Happy Strangerween Fullscreen](http://alpha.editor.p5js.org/full/BkYuHt8CZ), [Happy Strangerween Sketch!](http://alpha.editor.p5js.org/stephaniepaige/sketches/BkYuHt8CZ)
 * **Huiyi** - 
