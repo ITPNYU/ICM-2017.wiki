@@ -51,7 +51,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 ### Add Link Your Homework
 *All students should complete the assignments for this week only ~ half of you will present. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal!*
 * **Ruilin** - [Music Visualization 1](https://alpha.editor.p5js.org/Really/sketches/ByNk56ICb)||[Music Visualization 2](https://alpha.editor.p5js.org/Really/sketches/SyhIHRU0W)
-* **Fanchi** - [i am seriously happy with this now](https://alpha.editor.p5js.org/rumexinaction/sketches/BJgnstL0b)||[blog](rumexinaction.wordpress.com/2017/11/01/itp_icm_se1_ep8/)
+* **Fanchi** - [i am seriously happy with this now](https://alpha.editor.p5js.org/rumexinaction/sketches/BJgnstL0b)||[blog](https://rumexinaction.wordpress.com/2017/11/01/itp_icm_se1_ep8/)
 * **Tong** -[Christmas Song](https://alpha.editor.p5js.org/tongwu_/sketches/rk28bXLA-)
 * **Mai** - [negative imprint](https://alpha.editor.p5js.org/mai/sketches/HJd4DTL0b)|[trippy ghost cam](https://alpha.editor.p5js.org/mai/sketches/ryYCTnUCZ)
 * **Erin** - [Whale Song](http://alpha.editor.p5js.org/Nire/sketches/H1MHZFD0Z)
