@@ -69,7 +69,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Michael** -
 * **Heng** -
 * **Lu** - 
-* **Jenna** -
+* **Jenna** - [Binaural Beat Machine](https://alpha.editor.p5js.org/xujenna/sketches/S1cdfPLA-), [Blog Post](http://www.xujenna.com/itp_blog/2017/11/01/binaural-beat-machine/)
 * **Yan** - 
 
 # Week 7
