@@ -105,7 +105,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Luna Olavarría Gallegos — [debt](http://alpha.editor.p5js.org/luna.og/sketches/BJuPV69a-)
 * Adekemi Sijuwade -- [Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/Skh8w8Rpb),[Blog](http://adekemi.itp.afrikatoday.com/blog/data-frustration)
 * Dom Chang -- [CitiBike CSV to Google Maps](http://alpha.editor.p5js.org/patchbae/sketches/SywXDORT-)
-* Blair Simmons --
+* Blair Simmons -- [linguistic garbage](http://alpha.editor.p5js.org/blairsimmons/sketches/BJaAfUBAZ),[working wordnik example](http://alpha.editor.p5js.org/blairsimmons/sketches/HyYgdN8RW), [non working experiments with oxford dictionary](https://alpha.editor.p5js.org/blairsimmons/sketches/rJuWNkECZ)
 * Sam Chasan -- [APIs are the Holy Grail](http://www.samuelchasan.com/icm/2017/10/24/application-program-interfaces-apis-the-holy-grail)
 * Jason Yung - 
 
