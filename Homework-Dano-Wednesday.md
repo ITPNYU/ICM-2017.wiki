@@ -88,7 +88,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Luna Olavarría Gallegos — [Group project-mic input](https://alpha.editor.p5js.org/AidanNelson/sketches/rkCr-1WAZ), [GIF](https://media.giphy.com/media/l1J9uXdvmqqY8Lo6A/giphy.gif), [reverb button](http://alpha.editor.p5js.org/luna.og/sketches/rkQgT_vRW), [failed paint brush w camera](https://alpha.editor.p5js.org/luna.og/sketches/SJarKFvC-)
 * Adekemi Sijuwade -- [Sound and Video, random](http://alpha.editor.p5js.org/Kemlove/sketches/rJpRrMxR-), [ICM Madness](http://alpha.editor.p5js.org/Kemlove/sketches/H1eLoDvRW)
 * Dom Chang -- [Simple Kaleido](https://alpha.editor.p5js.org/patchbae/sketches/HJhZ05PC-)
-* Blair Simmons -- [under developed dom video](https://alpha.editor.p5js.org/blairsimmons/sketches/HyAXHcwCZ)
+* Blair Simmons -- [simple dom video](https://alpha.editor.p5js.org/blairsimmons/sketches/HyAXHcwCZ)
 * Sam Chasan --
 * Jason Yung - [Mike Tyson Punch Out (head tracking)](https://alpha.editor.p5js.org/jsy360/sketches/SkAVxFPR-), [Video to BigBoard (Neopixels)](http://itp.jasonyung.ca/2017/10/31/video-to-big-board-icm/)
 
