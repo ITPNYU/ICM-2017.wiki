@@ -51,7 +51,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Andrew Urodov – 
 * Mengzhen Xiao –
-* Luna Olavarría Gallegos — 
+* Luna Olavarría Gallegos — [Group project-mic input](https://alpha.editor.p5js.org/AidanNelson/sketches/rkCr-1WAZ), [GIF](https://media.giphy.com/media/l1J9uXdvmqqY8Lo6A/giphy.gif)
 * Adekemi Sijuwade -- [Sound and Video, random](http://alpha.editor.p5js.org/Kemlove/sketches/rJpRrMxR-)
 * Dom Chang -- 
 * Blair Simmons --
