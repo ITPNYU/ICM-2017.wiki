@@ -3,7 +3,7 @@
    * Next Week:
       * Yeonhee/Joohyun/Maria
       * Marco
-      * Your name here
+      * Kathy
       * Your name here
       * Your name here
       * Your name here
