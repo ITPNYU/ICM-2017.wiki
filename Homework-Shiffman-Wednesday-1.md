@@ -63,7 +63,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Ayal** - [Skêtch](http://alpha.editor.p5js.org/Ayal1987/sketches/r1gnW4IRW), [Blœg](http://www.ayalrosenberg.com/2017/10/25/data-assignment/)
 * Elizabeth - [video](https://vimeo.com/240617951), [post](http://www.itpblogelizabethferguson.com/2017/10/31/class-9-intro-to-comp-media-sound/)
 * Ivy -
-* Roland - [sketch fullscreen](https://alpha.editor.p5js.org/full/SJTWvE8CW), [sketch](https://alpha.editor.p5js.org/rollasoul/sketches/SJTWvE8CW)
+* Roland - [sketch fullscreen](https://alpha.editor.p5js.org/full/SJTWvE8CW), [sketch](https://alpha.editor.p5js.org/rollasoul/sketches/SJTWvE8CW), [blog](http://ouiouioui.space/itp/2017/11/1/icm-video-sound-bonsais-still-some-coffee-tarot)
 * Anita -
 * Kai-Che -
 * Ellen - [video](https://www.youtube.com/watch?v=tuZ765C42A4), [post](https://ellennickles.com/itpblog/2017/10/29/week-8-color-sound-pen-iteration-3), [sketch](http://alpha.editor.p5js.org/enickles/sketches/ryvM7OXA-)
