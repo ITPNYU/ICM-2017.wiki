@@ -85,7 +85,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 *All students should complete the assignments for this week and next but only 1/2 will present each week. Names in bold are assigned presenters.*
 * James - [Play with RGB](https://alpha.editor.p5js.org/pondjames007/sketches/B1jntW4CZ)
 * Terrick - (http://alpha.editor.p5js.org/Terrick03/sketches/H1gDpgSa-)
-* Itay -
+* Itay - [https://itayniv.github.io/citywind/]
 * Alan - 
 * Asha - [ICM-madness + Vid Capture Blog](https://wp.nyu.edu/ashaveeraswamy_itp/2017/10/31/icm-week-7-5-icm-madness/), [Clickle Tickle](http://alpha.editor.p5js.org/AshAvenue/sketches/rJlLRG80W)
 * Arnav - 
