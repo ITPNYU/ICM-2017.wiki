@@ -51,7 +51,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 
 ### Add Link Your Homework
 *All students should complete the assignments for this week only ~ half of you will present. Names in bold are assigned presenters, but anyone is welcome to show also. This is informal!*
-* **Gabriel** -
+* **Gabriel** -[sketch03](https://alpha.editor.p5js.org/Brasil.Gabriel/sketches/SJfc-C8RW),[sketch button](https://alpha.editor.p5js.org/Brasil.Gabriel/sketches/B1QTtaL0-)
 * **Kellee** - [sketch](http://alpha.editor.p5js.org/kdmassey2/sketches/SJPUh28C-)
 * **Ilana** -
 * **Chengtao** -
