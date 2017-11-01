@@ -59,7 +59,7 @@ Here's another mini trial run for a final project. Just like last week, all stud
 * **Ella** -
 * **Keerthana** -
 * **Chelsea** - [sketch](http://alpha.editor.p5js.org/Chelsea-chenchen/sketches/Hk1G9rS0Z)
-* **Ayal** - 
+* **Ayal** - [Skêtch] (http://alpha.editor.p5js.org/Ayal1987/sketches/r1gnW4IRW), [Blœg](http://www.ayalrosenberg.com/2017/10/25/data-assignment/)
 * Elizabeth - [video](https://vimeo.com/240617951), [post](http://www.itpblogelizabethferguson.com/2017/10/31/class-9-intro-to-comp-media-sound/)
 * Ivy -
 * Roland -
