@@ -29,12 +29,23 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
       * What are you unsure of? Conceptually and technically.
 2. Plan to present your idea in ~5 minutes leaving about 10 minutes for discussion.  You can present your idea however you like visually, but make sure you also document your thoughts in a blog post linked below.
 
+3. Links for Mobile
+   * [Mobile Examples](https://github.com/ITPNYU/ICM-2017#10----mobile)
+
 ### Final Project Proposals
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2017/wiki/Final-Project-Examples).
 
+### Final Project Presentation Materials
+* Andrew Urodov – 
+* Mengzhen Xiao –
+* Luna Olavarría Gallegos — 
+* Adekemi Sijuwade --
+* Dom Chang -- 
+* Blair Simmons -- 
+* Sam Chasan --
+* Jason Yung - 
 
-3. Links for Mobile
-   * [Mobile Examples](https://github.com/ITPNYU/ICM-2017#10----mobile)
+
 
 
 ## Week 7.5  [ICMadness](https://itpnyu.github.io/ICMadness/)   All sections meet Friday, October 27, 11am-2pm!
