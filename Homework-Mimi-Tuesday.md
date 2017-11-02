@@ -8,7 +8,7 @@
       * Jesse
       * Effy
       * Aidan & Simon
-      * Your name here
+      * Kim
       * Your name here
 
    * Next Next Week:
