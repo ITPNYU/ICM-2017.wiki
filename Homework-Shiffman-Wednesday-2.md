@@ -28,8 +28,23 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2017/wiki/Final-Project-Examples).
 
 #### Presenters 11/9
+* Ruilin
+* Vince
+* Phil
+* YuHao
+* Nicolas
+* Shawn
+* Sandy
+* Lauren
 
 #### Presenters 11/17
+* Mai
+* Yinghua
+* Erin
+* Meicheng
+* Tee
+* Tong
+* Fanchi
 
 ## Week 8
 
