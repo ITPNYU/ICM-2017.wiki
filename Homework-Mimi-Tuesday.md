@@ -13,7 +13,7 @@
 
    * Next Next Week:
       * Azalea Vaseghi
-      * Your name here
+      * Beverly
       * Your name here
       * Your name here
       * Your name here
