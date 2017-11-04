@@ -36,10 +36,10 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Shawn
 * Sandy
 * Lauren
+* Yinghua
 
 #### Presenters 11/17
 * Mai
-* Yinghua
 * Erin
 * Meicheng
 * Tee
