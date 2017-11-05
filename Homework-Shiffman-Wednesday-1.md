@@ -34,7 +34,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Ivy -
 * Elizabeth -
 * Ayal -
-* Roland -
+* Roland - [http://ouiouioui.space/#/675000068886/](general project info), [https://github.com/rollasoul/cunei](code), [https://vimeo.com/241412008](sample video)
 * Ellen -
 
 #### Presenters 11/17
