@@ -11,3 +11,4 @@
 * [Video Machine by Dror and Mint](https://github.com/dodiku/the_video_machine_v2)
 * [Virtual Baseball Simulator by Katie, Grant, Alex](http://www.katattakacs.com/itp/2016/12/19/all-about-that-baseball/)
 * [Alaska by Eric](https://www.wenqili.com/blog/2016/12/8/icm-final-alaska-aka-iceberg)
+* [Conversation Amplifier](https://drive.google.com/file/d/0Bw2i0Av-G4vxYnR2bXl0VEFqUjQ/view)
