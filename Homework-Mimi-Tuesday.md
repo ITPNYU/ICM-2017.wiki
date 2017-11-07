@@ -7,7 +7,7 @@
       * Stephanie
       * Jesse
       * Effy
-      * Aidan & Simon
+      * Aidan & Simon [Take the Money and Run](https://docs.google.com/a/nyu.edu/presentation/d/1GyV80HSgjfsX_4ohPi8SU0tG3vAp0oOEbZtYnGnPkQ4/edit?usp=sharing)
       * Kim
       * Your name here
 
