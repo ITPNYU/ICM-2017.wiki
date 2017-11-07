@@ -16,7 +16,7 @@
       * Beverly
       * Chengchao Zhu/ Yifan Liu
       * Marco
-      * Your name here
+      * Haiyi
       * Your name here
       * Your name here
       * Your name here
