@@ -35,7 +35,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Elizabeth -
 * Ayal -
 * Roland - [general project info](http://ouiouioui.space/#/675000068886/), [processing-code](https://github.com/rollasoul/cunei), [sample video](https://vimeo.com/241412008)
-* Ellen -
+* Ellen - [blog post] (https://ellennickles.com/itpblog/2017/11/5/week-9-final-project-proposal)
 
 #### Presenters 11/17
 * Ella -
