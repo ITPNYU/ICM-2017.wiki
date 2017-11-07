@@ -1,4 +1,4 @@
-## Week 10
+## Week 11
 0. Sign-up to present:
    * Next Week:
       * Yeonhee/Joohyun/Maria [A History of Communication](https://docs.google.com/a/nyu.edu/presentation/d/1rtigmTxMbcY85PPUjNuo2W0BKnHY4UWy8lIvqsp9BLg/edit?usp=sharing)
