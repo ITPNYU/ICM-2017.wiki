@@ -5,7 +5,7 @@
       * Kathy
       * Stephanie
       * Jesse [ICM Final Project Proposal](https://jessesimpson.tumblr.com/post/167206057804/icm-pcom-final-project-proposal), [Title: TBD](https://drive.google.com/a/nyu.edu/file/d/1OqmPib5nZy3k9m8yB11H0qVSD2UEC_oA/view?usp=sharing)
-      * Effy
+      * Effy [ICM Final Project Proposal](https://effyfan.wordpress.com/2017/11/07/icm-week-9/)
       * Aidan & Simon [Take the Money and Run](https://docs.google.com/a/nyu.edu/presentation/d/1GyV80HSgjfsX_4ohPi8SU0tG3vAp0oOEbZtYnGnPkQ4/edit?usp=sharing)
       * Kim [ICM Final Project Proposal](http://www.madbunnykim.com/2017/11/07/icm-week-10-final-project-proposal/),[Observed](https://docs.google.com/a/nyu.edu/presentation/d/1cHpQZ3fp-u3vGOMdPuyDOeqUcm7t13qnSsxXuOm9ePI/edit?usp=sharing)
 
