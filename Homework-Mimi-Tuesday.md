@@ -8,7 +8,7 @@
       * Jesse
       * Effy
       * Aidan & Simon [Take the Money and Run](https://docs.google.com/a/nyu.edu/presentation/d/1GyV80HSgjfsX_4ohPi8SU0tG3vAp0oOEbZtYnGnPkQ4/edit?usp=sharing)
-      * Kim
+      * Kim [ICM Final Project Proposal](http://www.madbunnykim.com/2017/11/07/icm-week-10-final-project-proposal/),[Observed](https://docs.google.com/a/nyu.edu/presentation/d/1cHpQZ3fp-u3vGOMdPuyDOeqUcm7t13qnSsxXuOm9ePI/edit?usp=sharing)
       * Your name here
 
    * Next Next Week:
