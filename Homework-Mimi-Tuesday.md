@@ -2,7 +2,7 @@
 0. Sign-up to present:
    * Next Week:
       * Yeonhee/Joohyun/Maria [A History of Communication](https://docs.google.com/a/nyu.edu/presentation/d/1rtigmTxMbcY85PPUjNuo2W0BKnHY4UWy8lIvqsp9BLg/edit?usp=sharing)
-      * Marco
+      * Your Name Here
       * Kathy
       * Stephanie
       * Jesse [ICM Final Project Proposal](https://jessesimpson.tumblr.com/post/167206057804/icm-pcom-final-project-proposal), [Title: TBD](https://drive.google.com/a/nyu.edu/file/d/1OqmPib5nZy3k9m8yB11H0qVSD2UEC_oA/view?usp=sharing)
@@ -15,7 +15,7 @@
       * Azalea Vaseghi
       * Beverly
       * Chengchao Zhu/ Yifan Liu
-      * Your name here
+      * Marco
       * Your name here
       * Your name here
       * Your name here
