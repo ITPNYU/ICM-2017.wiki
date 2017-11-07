@@ -35,7 +35,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Nicolas
 * Shawn
 * Sandy
-* Lauren
+* Lauren - [Paulexa](http://itp.laurenrace.life/2017/11/07/icm-final-project-proposal/)
 * Yinghua
 
 #### Presenters 11/17
