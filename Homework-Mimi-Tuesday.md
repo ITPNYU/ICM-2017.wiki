@@ -1,4 +1,13 @@
 ## Week 11
+   * [Kinect Cheat Sheet](https://docs.google.com/a/nyu.edu/document/d/1TQuZBvQSzv7q75Anmc8SOQrV_uo0A2LwaVhBfJINDT4/edit?usp=sharing)
+   * [Kinect v1 versus v2](http://www.imaginativeuniversal.com/blog/2014/03/05/Quick-Reference-Kinect-1-vs-Kinect-2/)
+   * [How does depth sensing work?](https://www.gamasutra.com/blogs/DanielLau/20131127/205820/The_Science_Behind_Kinects_or_Kinect_10_versus_20.php)
+   * [Getting Started with Kinect by Shiffman](http://shiffman.net/p5/kinect/)
+   * [3D shapes in p5](http://alpha.editor.p5js.org/p5/sketches/H11SrhfT-Fb)
+   * [Kinectron + 3D Skeleton in p5](http://alpha.editor.p5js.org/mimi/sketches/rkW2cMfKg)
+   * Face tracking: [Code] (https://github.com/auduno/clmtrackr) | [Demo](https://www.auduno.com/clmtrackr/examples/facedeform.html) | [How it works](https://www.auduno.com/2014/01/05/fitting-faces/) | [p5 Examples](https://github.com/ITPNYU/ICM-2015/tree/master/09_video_sound/02_capture)
+
+## Week 10
 0. Sign-up to present:
    * Next Week:
       * Yeonhee/Joohyun/Maria [A History of Communication](https://docs.google.com/a/nyu.edu/presentation/d/1rtigmTxMbcY85PPUjNuo2W0BKnHY4UWy8lIvqsp9BLg/edit?usp=sharing)
