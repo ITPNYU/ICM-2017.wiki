@@ -34,7 +34,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * YuHao
 * Nicolas
 * Shawn [DJs, put your hands up](https://shawnmasite.wordpress.com/2017/11/06/the-future-forestpending-title/)
-* Sandy
+* Sandy [Wearable ECG](http://www.sandyhsieh.com/blog/2017/11/06/pcompicm-final-project-proposal-wearable-ecg/)
 * Lauren - [Paulexa](http://itp.laurenrace.life/2017/11/07/icm-final-project-proposal/)
 * Yinghua
 
