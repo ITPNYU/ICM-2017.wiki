@@ -36,7 +36,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2017/wiki/Final-Project-Examples).
 
 ### Final Project Presentation Materials
-* Andrew Urodov – 
+* Andrew Urodov – [Valuable comments](http://rgho.st/private/7jf4Wssvm/ebaddd5cca5a62a07dcc9b222d83323f)
 * Mengzhen Xiao –
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- [Google heat maps](https://alpha.editor.p5js.org/Kemlove/sketches/HJn6QdJkz), [Malaria Data](http://alpha.editor.p5js.org/Kemlove/sketches/H1-ZCQSCW), [Myo.js into p5.js](https://github.com/thalmiclabs/myo.js/blob/master/myo.js)
