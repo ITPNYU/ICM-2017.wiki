@@ -37,7 +37,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Rebecca -
 * Stephanie - 
 * Huiyi - 
-* Michael - 
+* Michael -  http://www.michaelfuller56.com/2017/11/08/a-macro-art-project/
 * Heng - 
 * Lu -  
 * Jenna - 
