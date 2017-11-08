@@ -28,7 +28,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2017/wiki/Final-Project-Examples).
 
 #### Presenters 11/9
-* Ruilin
+* Ruilin [Let's READ!](https://ruilinliu.wordpress.com/2017/11/08/itp-icm-final-project-proposal/)
 * Vince
 * Phil
 * YuHao
