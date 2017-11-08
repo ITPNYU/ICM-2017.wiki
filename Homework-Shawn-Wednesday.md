@@ -38,7 +38,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Stephanie - [steviePaigesBlog](https://wp.nyu.edu/skyfullof_sp/week-10-bom-timeline/)
 * Huiyi - https://chillchillchillblog.wordpress.com/2017/11/08/icm-pcom-final-idea/ , http://chillchillchillblog.wordpress.com/2017/11/08/pcom-icm-final-idea-2-becoming-a-machine/
 * Michael -  http://www.michaelfuller56.com/2017/11/08/a-macro-art-project/
-* Heng - 
+* Heng - [Final Project Proposal] (http://www.stardusteleven.com/2017/11/08/icm-week-9-final-project-proposals/)
 * Lu -  http://wangluapplication.wixsite.com/iticm/single-post/2017/11/08/Final-Project-Proposals
 * Jenna - http://www.xujenna.com/itp_blog/2017/11/08/icmpcomp-final-project/
 * Yan - 
