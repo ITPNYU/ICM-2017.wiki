@@ -41,7 +41,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- [Google heat maps](https://alpha.editor.p5js.org/Kemlove/sketches/HJn6QdJkz), [Malaria Data](http://alpha.editor.p5js.org/Kemlove/sketches/H1-ZCQSCW), [Myo.js into p5.js](https://github.com/thalmiclabs/myo.js/blob/master/myo.js)
 * Dom Chang -- 
-* Blair Simmons -- 
+* Blair Simmons -- https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/
 * Sam Chasan --
 * Jason Yung - [Hero w/ a Thousand Faces](http://itp.jasonyung.ca/2017/11/07/icm-final-concept-nov-8/)
 
