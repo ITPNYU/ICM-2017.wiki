@@ -29,7 +29,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 * James - 
 * Terrick - 
-* Itay - 
+* Itay - http://blog.itayniv.com/
 * Alan - 
 * Asha - 
 * Arnav - https://arnavwaghblog.wordpress.com/2017/11/08/project-proposal-for-final-project_fall-17/
