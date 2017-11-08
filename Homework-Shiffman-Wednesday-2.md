@@ -33,7 +33,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Phil
 * YuHao
 * Nicolas
-* Shawn
+* Shawn [DJs, put your hands up](https://shawnmasite.wordpress.com/2017/11/06/the-future-forestpending-title/)
 * Sandy
 * Lauren - [Paulexa](http://itp.laurenrace.life/2017/11/07/icm-final-project-proposal/)
 * Yinghua
