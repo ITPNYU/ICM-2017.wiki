@@ -43,7 +43,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Dom Chang -- 
 * Blair Simmons -- 
 * Sam Chasan --
-* Jason Yung - 
+* Jason Yung - [Hero w/ a Thousand Faces](http://itp.jasonyung.ca/2017/11/07/icm-final-concept-nov-8/)
 
 
 
