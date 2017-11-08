@@ -42,7 +42,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Adekemi Sijuwade -- [Google heat maps](https://alpha.editor.p5js.org/Kemlove/sketches/HJn6QdJkz), [Malaria Data](http://alpha.editor.p5js.org/Kemlove/sketches/H1-ZCQSCW), [Myo.js into p5.js](https://github.com/thalmiclabs/myo.js/blob/master/myo.js)
 * Dom Chang -- [Pixel Phones](https://patchbae.github.io/Pixel-Phones/)
 * Blair Simmons -- https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/
-* Sam Chasan --
+* Sam Chasan --[Fly Like an Eagle](http://www.samuelchasan.com/icm/2017/11/6/mapping-to-kinect)
 * Jason Yung - [Hero w/ a Thousand Faces](http://itp.jasonyung.ca/2017/11/07/icm-final-concept-nov-8/)
 
 
