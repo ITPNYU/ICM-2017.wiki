@@ -29,7 +29,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenters 11/9
 * Kai -
-* Keerthana -
+* Keerthana - [Blog Post](https://keerthanapareddy.com/2017/11/08/final-project-ideas-2/)
 * Gabriel
 * Ivy -[blog post](https://wp.nyu.edu/ivycookiemonster/2017/11/08/icm-final-proposal/)
 * Elizabeth - [blog post](http://www.itpblogelizabethferguson.com/2017/11/08/class-10-intro-to-comp-media-finals-proposal-collage-character-portrait/)
