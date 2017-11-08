@@ -39,7 +39,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Andrew Urodov – 
 * Mengzhen Xiao –
 * Luna Olavarría Gallegos — 
-* Adekemi Sijuwade --
+* Adekemi Sijuwade -- [Google heat maps](https://alpha.editor.p5js.org/Kemlove/sketches/HJn6QdJkz), [Malaria Data](http://alpha.editor.p5js.org/Kemlove/sketches/H1-ZCQSCW), [Myo.js into p5.js](https://github.com/thalmiclabs/myo.js/blob/master/myo.js)
 * Dom Chang -- 
 * Blair Simmons -- 
 * Sam Chasan --
