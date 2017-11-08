@@ -34,7 +34,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Asha - 
 * Arnav - https://arnavwaghblog.wordpress.com/2017/11/08/project-proposal-for-final-project_fall-17/
 * Carrie - 
-* Rebecca -
+* Rebecca - https://wp.nyu.edu/tisch-rebeccaskurnik/2017/11/08/final-icm-project/
 * Stephanie - 
 * Huiyi - 
 * Michael -  http://www.michaelfuller56.com/2017/11/08/a-macro-art-project/
