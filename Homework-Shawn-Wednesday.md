@@ -40,7 +40,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Michael -  http://www.michaelfuller56.com/2017/11/08/a-macro-art-project/
 * Heng - 
 * Lu -  http://wangluapplication.wixsite.com/iticm/single-post/2017/11/08/Final-Project-Proposals
-* Jenna - 
+* Jenna - http://www.xujenna.com/itp_blog/2017/11/08/icmpcomp-final-project/
 * Yan - 
 
 
