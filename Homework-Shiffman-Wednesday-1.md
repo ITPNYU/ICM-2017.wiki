@@ -33,7 +33,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Gabriel
 * Ivy -
 * Elizabeth - [blog post](http://www.itpblogelizabethferguson.com/2017/11/08/class-10-intro-to-comp-media-finals-proposal-collage-character-portrait/)
-* Ayal -
+* Ayal - [Błog](http://www.ayalrosenberg.com/2017/11/07/final-project-demo-1/) , [sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/r1RmqtiR-)
 * Roland - [general project info](http://ouiouioui.space/itp/2017/11/6/pcomp-icm-final-project-idea), [processing-code](https://github.com/rollasoul/cunei), [sample video](https://vimeo.com/241412008)
 * Ellen - [blog post](https://ellennickles.com/itpblog/2017/11/5/week-9-final-project-proposal)
 
