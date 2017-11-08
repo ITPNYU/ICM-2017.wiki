@@ -36,7 +36,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Shawn [DJs, put your hands up](https://shawnmasite.wordpress.com/2017/11/06/the-future-forestpending-title/)
 * Sandy [Wearable ECG](http://www.sandyhsieh.com/blog/2017/11/06/pcompicm-final-project-proposal-wearable-ecg/)
 * Lauren - [Paulexa](http://itp.laurenrace.life/2017/11/07/icm-final-project-proposal/)
-* Yinghua
+* Yinghua - [TrashCan] (https://www.yangyinghua.xyz/computational-media/2017/11/8/trashcan-gamified-trashcans-to-save-the-world)
 
 #### Presenters 11/17
 * Mai
