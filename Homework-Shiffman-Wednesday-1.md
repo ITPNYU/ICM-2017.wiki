@@ -38,7 +38,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Ellen - [blog post](https://ellennickles.com/itpblog/2017/11/5/week-9-final-project-proposal)
 
 #### Presenters 11/17
-* Ella -
+* Ella - [blog post](http://www.ellachung.tech/2017/11/07/week-9-final-project-proposal/)
 * MH -
 * Kellee -
 * Chengtao -
