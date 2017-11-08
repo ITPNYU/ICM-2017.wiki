@@ -44,7 +44,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Meicheng
 * Tee
 * Tong
-* Fanchi
+* Fanchi - [Braindata](https://wordpress.com/post/rumexinaction.wordpress.com/551)
 
 ## Week 8
 
