@@ -28,7 +28,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
   * [Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2017/wiki/Final-Project-Examples).
 
 * James - http://www.jhjameshuang.com/blog/icm/final-project-thoughts/
-* Terrick - 
+* Terrick - http://www.terrickgutierrez.com/icm/
 * Itay - http://blog.itayniv.com/
 * Alan - 
 * Asha - https://wp.nyu.edu/ashaveeraswamy_itp/2017/11/07/pc-week-9-augmented-virtuality-final-project-bom/
