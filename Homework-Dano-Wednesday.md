@@ -38,7 +38,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 ### Final Project Presentation Materials
 * Andrew Urodov – [Valuable comments](http://rgho.st/private/7jf4Wssvm/ebaddd5cca5a62a07dcc9b222d83323f)
 * Mengzhen Xiao –
-* Luna Olavarría Gallegos — 
+* Luna Olavarría Gallegos — [idea!](https://wp.nyu.edu/luna/2017/11/08/final-project-proposal/ )
 * Adekemi Sijuwade -- [Google heat maps](https://alpha.editor.p5js.org/Kemlove/sketches/HJn6QdJkz), [Malaria Data](http://alpha.editor.p5js.org/Kemlove/sketches/H1-ZCQSCW), [Myo.js into p5.js](https://github.com/thalmiclabs/myo.js/blob/master/myo.js)
 * Dom Chang -- 
 * Blair Simmons -- https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/
