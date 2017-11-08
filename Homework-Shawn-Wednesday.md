@@ -32,7 +32,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Itay - 
 * Alan - 
 * Asha - 
-* Arnav - 
+* Arnav - https://arnavwaghblog.wordpress.com/2017/11/08/project-proposal-for-final-project_fall-17/
 * Carrie - 
 * Rebecca -
 * Stephanie - 
