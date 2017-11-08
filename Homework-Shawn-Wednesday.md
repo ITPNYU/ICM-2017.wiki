@@ -35,7 +35,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Arnav - https://arnavwaghblog.wordpress.com/2017/11/08/project-proposal-for-final-project_fall-17/
 * Carrie - http://carriesijiawang.com/museum-of-plastic-age-planning/
 * Rebecca - https://wp.nyu.edu/tisch-rebeccaskurnik/2017/11/08/final-icm-project/
-* Stephanie - 
+* Stephanie - [steviePaigesBlog](https://wp.nyu.edu/skyfullof_sp/week-10-bom-timeline/)
 * Huiyi - https://chillchillchillblog.wordpress.com/2017/11/08/icm-pcom-final-idea/ , http://chillchillchillblog.wordpress.com/2017/11/08/pcom-icm-final-idea-2-becoming-a-machine/
 * Michael -  http://www.michaelfuller56.com/2017/11/08/a-macro-art-project/
 * Heng - 
