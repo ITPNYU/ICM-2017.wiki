@@ -33,7 +33,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Alan - 
 * Asha - https://wp.nyu.edu/ashaveeraswamy_itp/2017/11/07/pc-week-9-augmented-virtuality-final-project-bom/
 * Arnav - https://arnavwaghblog.wordpress.com/2017/11/08/project-proposal-for-final-project_fall-17/
-* Carrie - 
+* Carrie - http://carriesijiawang.com/museum-of-plastic-age-planning/
 * Rebecca - https://wp.nyu.edu/tisch-rebeccaskurnik/2017/11/08/final-icm-project/
 * Stephanie - 
 * Huiyi - 
