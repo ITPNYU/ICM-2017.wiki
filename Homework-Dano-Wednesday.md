@@ -20,6 +20,7 @@ You should be trying a few technical proofs of concepts.  Identify technologies 
 * wondering why anyone will care, maybe if I connected it with heat
 * looking into relays for turning on and off heat lamps
 
+## Links to your journal posts
 * Andrew Urodov – 
 * Mengzhen Xiao –
 * Luna Olavarría Gallegos — 
