@@ -9,6 +9,30 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Do Your Final Project Proposals
+You should be trying a few technical proofs of concepts.  Identify technologies that might help you and see if you can get a hello world to work.  You can make suggestions for demos for next week.  Keep a bullet point journal of your progress in a running blog post and link it below.  eg
+
+* decided to work on project about the sun
+* not going to worry about generality for now
+* found database of solar energy with api at solar.com
+* jenny told me that my problem was with cross domain error and needed to add jsonp
+* got data in json showing in cosole
+* wondering why anyone will care, maybe if I connected it with heat
+* looking into relays for turning on and off heat lamps
+
+* Andrew Urodov – 
+* Mengzhen Xiao –
+* Luna Olavarría Gallegos — 
+* Adekemi Sijuwade -- 
+* Dom Chang -- 
+* Blair Simmons -- 
+* Sam Chasan --
+* Jason Yung - 
+
+## Demo suggestions for next class:
+
+* suggestion 1
+* 
 
 ## Final Project Proposals
 Final projects are a creative idea inspired by the concepts in this class.  There is no requirement to use a particular aspect of programming.  The idea and your enjoyment and interest in the idea is what counts. Some things to remember.
