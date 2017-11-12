@@ -483,7 +483,7 @@ http://alpha.editor.p5js.org/PeachYi/sketches/Syv8GgjqW)
 * Elizabeth --[my blog post](http://www.itpblogelizabethferguson.com/2017/09/17/class-2-variables-and-animating/), [my sketch](http://alpha.editor.p5js.org/fergfluff/sketches/HJaD8moqZ)
 * Gabriel --
 * Kai-Che -- [my sketch](https://alpha.editor.p5js.org/kaichehung/sketches/H15aRLJsW),[my blog]not yet done :P
-* Keerthana -- [my blog](https://keerthanapareddy.com/category/computational-media/), [MySketch](https://alpha.editor.p5js.org/keerthanapareddy/sketches/BJYC8R1iZ)
+* Keerthana -- [my blog](https://keerthanapareddy.com/category/computational-media/), [MySketch](http://alpha.editor.p5js.org/keerthanapareddy/sketches/HJ3L_mHyM)
 * MH --
 
 ## Week 1
