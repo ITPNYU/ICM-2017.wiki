@@ -30,7 +30,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * James - http://www.jhjameshuang.com/blog/icm/final-project-thoughts/
 * Terrick - http://www.terrickgutierrez.com/category/icm/
 * Itay - http://blog.itayniv.com/
-* Alan - 
+* Alan - https://medium.com/computational-media-by-boys-on-hudson/final-project-ideas-aeb8747bad99
 * Asha - https://wp.nyu.edu/ashaveeraswamy_itp/2017/11/07/pc-week-9-augmented-virtuality-final-project-bom/
 * Arnav - https://arnavwaghblog.wordpress.com/2017/11/08/project-proposal-for-final-project_fall-17/
 * Carrie - http://carriesijiawang.com/museum-of-plastic-age-planning/
