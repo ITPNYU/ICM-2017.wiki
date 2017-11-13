@@ -434,8 +434,6 @@ Inspiration
 
 Examples from class:
 
-* [touchIsDown](http://alpha.editor.p5js.org/projects/HyiehWOeg)
-* [touchX and touchY](http://alpha.editor.p5js.org/projects/By0rRZ_xg)
 * [Touch callbacks](http://alpha.editor.p5js.org/projects/BJ2E1fdll)
 * [Multitouch](http://alpha.editor.p5js.org/projects/SkHh1zOlx)
 * [Device rotation](http://alpha.editor.p5js.org/projects/Bk_HlMdgl)
@@ -476,7 +474,7 @@ for a few minutes on your idea, preferably with visual aid. Show us your
 inspirations or make a prototype (even if it's just on paper). Have an idea for
 a title in mind. Document your proposal on your blog and post a link to it below.
 
-[Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2016/wiki/Final-project-samples).
+[Here are some sample final project proposals](https://github.com/ITPNYU/ICM-2017/wiki/Final-Project-Examples).
 
 ## Week 10
 
