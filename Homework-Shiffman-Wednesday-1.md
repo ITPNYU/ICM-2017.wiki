@@ -31,6 +31,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Keerthana - [Blog Post](https://keerthanapareddy.com/2017/11/08/final-project-ideas-2/)
 * Gabriel
 * Ivy -[blog post](https://wp.nyu.edu/ivycookiemonster/2017/11/08/icm-final-proposal/)
+* Ella - [blog post](http://www.ellachung.tech/2017/11/07/week-9-final-project-proposal/)
 * Elizabeth - [blog post](http://www.itpblogelizabethferguson.com/2017/11/08/class-10-intro-to-comp-media-finals-proposal-collage-character-portrait/)
 * Ayal - [Błog](http://www.ayalrosenberg.com/2017/11/07/final-project-demo-1/) , [sketch](http://alpha.editor.p5js.org/Ayal1987/sketches/r1RmqtiR-)
 * Ellen - [blog post](https://ellennickles.com/itpblog/2017/11/5/week-9-final-project-proposal)
@@ -38,7 +39,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 #### Presenters 11/17
 * Kai -
 * Roland - [general project info](http://ouiouioui.space/itp/2017/11/6/pcomp-icm-final-project-idea), [processing-code](https://github.com/rollasoul/cunei), [sample video](https://vimeo.com/241412008)
-* Ella - [blog post](http://www.ellachung.tech/2017/11/07/week-9-final-project-proposal/)
 * MH -
 * Kellee -
 * Chengtao -
