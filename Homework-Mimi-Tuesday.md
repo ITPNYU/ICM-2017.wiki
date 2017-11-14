@@ -24,7 +24,7 @@
       * Chengchao Zhu/ Yifan Liu
       * Marco
       * Haiyi
-      * Eva
+      * Eva [ICM Final Proposal](https://wp.nyu.edu/evachen/2017/11/14/icm-final-proposal/)
 
 1. Complete [Quiz](https://docs.google.com/a/nyu.edu/spreadsheets/d/14FM5DqzrcpCgscNaVcgzKmr9pFNUCe8jKUZqeWEXMn8/edit?usp=sharing) with your partner
 
