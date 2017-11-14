@@ -22,7 +22,7 @@
       * Azalea Vaseghi
       * Beverly
       * Chengchao Zhu/ Yifan Liu
-      * Marco
+      * Marco [Final Proposal](http://www.chattinoutloud.com/2017/11/13/final-concept/)
       * Haiyi
       * Eva [ICM Final Proposal](https://wp.nyu.edu/evachen/2017/11/14/icm-final-proposal/)
 
