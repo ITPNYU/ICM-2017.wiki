@@ -1,3 +1,11 @@
+## Week 12
+   * [The Internets Cheat Sheet](https://docs.google.com/a/nyu.edu/document/d/1eB9zxzN_m4x9Vrt8HHytGtxUZbc5cduJC3GeQCAeNZY/edit?usp=sharing)
+   * [Python SimpleHTTPServer](https://docs.python.org/2/library/simplehttpserver.html)
+   * [Terminal Commands Explainer](https://explainshell.com/explain?cmd=ls+-lah+file.ext)
+   * [Getting started with git](https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/)
+   * [Git Cheat Sheet](https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf)
+   * [Full Stack Development Diagram](https://i.pinimg.com/originals/4a/9c/4e/4a9c4e6959ffcd7d0b01aaf9e8c0845a.png)
+
 ## Week 11
    * [Kinect Cheat Sheet](https://docs.google.com/a/nyu.edu/document/d/1TQuZBvQSzv7q75Anmc8SOQrV_uo0A2LwaVhBfJINDT4/edit?usp=sharing)
    * [Kinect v1 versus v2](http://www.imaginativeuniversal.com/blog/2014/03/05/Quick-Reference-Kinect-1-vs-Kinect-2/)
