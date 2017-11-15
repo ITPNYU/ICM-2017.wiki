@@ -38,7 +38,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenters 11/17
 * Kai -
-* Roland - [general project info](http://ouiouioui.space/itp/2017/11/6/pcomp-icm-final-project-idea), [processing-code](https://github.com/rollasoul/cunei), [sample video](https://vimeo.com/241412008)
+* Roland - [project info](http://ouiouioui.space/itp/2017/11/15/icm-finals-update-another-insight-and-threejs), 
 * MH -
 * Kellee -
 * Chengtao - [My project](http://www.chengtaoyi.com/computational-media/)
