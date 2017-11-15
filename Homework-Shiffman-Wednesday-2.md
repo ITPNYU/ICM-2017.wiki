@@ -41,7 +41,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 
 #### Presenters 11/17
 * Mai
-* Erin
+* Erin - [Whale Song](http://voidbubble.com/2017/11/15/icm-final-proposal/)
 * Meicheng
 * Tee -[Music is life](http://www.iamreggler.com/final-project-proposals/)|[Moony](http://alpha.editor.p5js.org/TeeReggler/sketches/Bk6NY_vCZ)
 * Tong
