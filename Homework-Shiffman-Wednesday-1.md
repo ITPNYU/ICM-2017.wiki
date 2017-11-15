@@ -40,7 +40,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Kai - [BLOG](http://www.hungkaiche.com/2017/11/15/icm-mobile-and-final-proposal-week-10/)
 * Roland - [project outline](http://ouiouioui.space/itp/2017/11/15/icm-finals-update-another-insight-and-threejs) 
 * MH -
-* Kellee -
+* Kellee - [Blog](http://www.kellee.tech/2017/11/06/icm-final-project-proposal/)
 * Chengtao - [My project](http://www.chengtaoyi.com/computational-media/)
 * Ilana -
 * Anita -
