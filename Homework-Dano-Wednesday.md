@@ -21,10 +21,10 @@ You should be trying a few technical proofs of concepts.  Identify technologies 
 * looking into relays for turning on and off heat lamps
 
 ## Links to your journal posts
-* Andrew Urodov – [Positive comments](https://medium.com/@itpfall2017a/positive-comments-70780105910a)
 * Mengzhen Xiao –[Happy Wake](https://www.mengzhenxiao.com/single-post/2017/11/15/Happy-Wake---Final-Project-Journal)
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- 
+* Andrew Urodov – [Positive comments](https://medium.com/@itpfall2017a/positive-comments-70780105910a)
 * Dom Chang -- 
 * Blair Simmons -- [Cont.](https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/)
 * Sam Chasan --
