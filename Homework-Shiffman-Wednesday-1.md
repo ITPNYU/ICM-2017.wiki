@@ -44,7 +44,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Chengtao - [My project](http://www.chengtaoyi.com/computational-media/)
 * Ilana -
 * Anita -
-* Chelsea -
+* Chelsea - [my post](https://itploveschelsea.wordpress.com/2017/11/12/icm-final-project/)
 * Yang -
 
 ## Week 8
