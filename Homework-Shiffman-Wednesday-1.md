@@ -43,7 +43,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Kellee - [Blog](http://www.kellee.tech/2017/11/06/icm-final-project-proposal/)
 * Chengtao - [My project](http://www.chengtaoyi.com/computational-media/)
 * Ilana -
-* Anita -
+* Anita -[my post](https://wp.nyu.edu/anita17/2017/11/15/icm-final-project-proposal/)
 * Chelsea - [my post](https://itploveschelsea.wordpress.com/2017/11/12/icm-final-project/)
 * Yang - [My Concept](http://yangyang.blog/2017/11/simple-mirror-concept-icm-final-project/) - [Small Sketch](https://eonyang.github.io/simpleFace/)
 
