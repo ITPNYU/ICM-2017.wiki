@@ -42,7 +42,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Mai
 * Erin
 * Meicheng
-* Tee
+* Tee -[Music is life](https://http://www.iamreggler.com/final-project-proposals/)|[Moony](http://alpha.editor.p5js.org/TeeReggler/sketches/Bk6NY_vCZ)
 * Tong
 * Fanchi - [Braindata](https://wordpress.com/post/rumexinaction.wordpress.com/551)
 
