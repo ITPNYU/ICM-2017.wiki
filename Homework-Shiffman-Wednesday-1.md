@@ -45,7 +45,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Ilana -
 * Anita -
 * Chelsea - [my post](https://itploveschelsea.wordpress.com/2017/11/12/icm-final-project/)
-* Yang - [My Concept](http://yangyang.blog/2017/11/simple-mirror-concept-icm-final-project/)[Small Sketch](https://eonyang.github.io/simpleFace/)
+* Yang - [My Concept](http://yangyang.blog/2017/11/simple-mirror-concept-icm-final-project/) - [Small Sketch](https://eonyang.github.io/simpleFace/)
 
 ## Week 8
 
