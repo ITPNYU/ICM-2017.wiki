@@ -23,7 +23,7 @@ You should be trying a few technical proofs of concepts.  Identify technologies 
 ## Links to your journal posts
 * Mengzhen Xiao –[Happy Wake](https://www.mengzhenxiao.com/single-post/2017/11/15/Happy-Wake---Final-Project-Journal)
 * Luna Olavarría Gallegos — [proposal](https://wp.nyu.edu/luna/2017/11/08/final-project-proposal/)
-* Adekemi Sijuwade -- [Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/H1-ZCQSCW), [more Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/S1kn2Gqkz)
+* Adekemi Sijuwade -- [Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/H1-ZCQSCW), [more Malaria](http://alpha.editor.p5js.org/Kemlove/sketches/S1kn2Gqkz), [heat map] (https://alpha.editor.p5js.org/Kemlove/sketches/HJn6QdJkz)
 * Andrew Urodov – [Positive comments](https://medium.com/@itpfall2017a/positive-comments-70780105910a)
 * Dom Chang -- [Final Journal](https://patchbae.github.io/Final/)
 * Blair Simmons -- [Cont.](https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/)
