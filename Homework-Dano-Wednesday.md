@@ -21,7 +21,7 @@ You should be trying a few technical proofs of concepts.  Identify technologies 
 * looking into relays for turning on and off heat lamps
 
 ## Links to your journal posts
-* Andrew Urodov – 
+* Andrew Urodov – [Positive comments](https://medium.com/@itpfall2017a/positive-comments-70780105910a)
 * Mengzhen Xiao –
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- 
