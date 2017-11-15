@@ -28,7 +28,7 @@ You should be trying a few technical proofs of concepts.  Identify technologies 
 * Dom Chang -- 
 * Blair Simmons -- [Cont.](https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/)
 * Sam Chasan --
-* Jason Yung - 
+* Jason Yung - http://itp.jasonyung.ca/2017/11/15/icm-final-journal/
 
 ## Demo suggestions for next class:
 
