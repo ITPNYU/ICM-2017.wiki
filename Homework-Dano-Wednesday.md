@@ -22,7 +22,7 @@ You should be trying a few technical proofs of concepts.  Identify technologies 
 
 ## Links to your journal posts
 * Andrew Urodov – [Positive comments](https://medium.com/@itpfall2017a/positive-comments-70780105910a)
-* Mengzhen Xiao –
+* Mengzhen Xiao –[Happy Wake](https://www.mengzhenxiao.com/single-post/2017/11/15/Happy-Wake---Final-Project-Journal)
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- 
 * Dom Chang -- 
