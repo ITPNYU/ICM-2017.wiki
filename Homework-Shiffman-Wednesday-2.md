@@ -37,6 +37,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Sandy [Wearable ECG](http://www.sandyhsieh.com/blog/2017/11/06/pcompicm-final-project-proposal-wearable-ecg/)
 * Lauren - [Paulexa](http://itp.laurenrace.life/2017/11/07/icm-final-project-proposal/)
 * Yinghua - [TrashCan](http://www.yangyinghua.xyz/computational-media/2017/11/8/trashcan-gamified-trashcans-to-save-the-world)
+* Fanchi - [Braindata](https://wordpress.com/post/rumexinaction.wordpress.com/551)
 
 #### Presenters 11/17
 * Mai
@@ -44,7 +45,6 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Meicheng
 * Tee -[Music is life](http://www.iamreggler.com/final-project-proposals/)|[Moony](http://alpha.editor.p5js.org/TeeReggler/sketches/Bk6NY_vCZ)
 * Tong
-* Fanchi - [Braindata](https://wordpress.com/post/rumexinaction.wordpress.com/551)
 
 ## Week 8
 
