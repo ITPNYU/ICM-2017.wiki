@@ -40,7 +40,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Fanchi - [Braindata](https://wordpress.com/post/rumexinaction.wordpress.com/551)
 
 #### Presenters 11/17
-* Mai
+* Mai - [Sphere](http://www.maispace.space/2017/11/14/sphere/)
 * Erin - [Whale Song](http://voidbubble.com/2017/11/15/icm-final-proposal/)
 * Meicheng [Final](https://meichengjiablog.wordpress.com/2017/11/08/final/)
 * Tee -[Music is life](http://www.iamreggler.com/final-project-proposals/)|[Moony](http://alpha.editor.p5js.org/TeeReggler/sketches/Bk6NY_vCZ)
