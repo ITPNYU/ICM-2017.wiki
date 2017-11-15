@@ -26,7 +26,7 @@ You should be trying a few technical proofs of concepts.  Identify technologies 
 * Luna Olavarría Gallegos — 
 * Adekemi Sijuwade -- 
 * Dom Chang -- 
-* Blair Simmons -- 
+* Blair Simmons -- [Cont.](https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/)
 * Sam Chasan --
 * Jason Yung - 
 
