@@ -25,7 +25,7 @@ You should be trying a few technical proofs of concepts.  Identify technologies 
 * Luna Olavarría Gallegos — [proposal](https://wp.nyu.edu/luna/2017/11/08/final-project-proposal/)
 * Adekemi Sijuwade -- 
 * Andrew Urodov – [Positive comments](https://medium.com/@itpfall2017a/positive-comments-70780105910a)
-* Dom Chang -- 
+* Dom Chang -- [Final Journal](https://patchbae.github.io/Final/)
 * Blair Simmons -- [Cont.](https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/)
 * Sam Chasan -- [Full Proposal](http://www.samuelchasan.com/ipc/2017/11/9/final-project-outline-fly-like-an-eagle)
 * Jason Yung - http://itp.jasonyung.ca/2017/11/15/icm-final-journal/
