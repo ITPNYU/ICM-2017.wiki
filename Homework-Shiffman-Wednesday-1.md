@@ -37,7 +37,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Ellen - [blog post](https://ellennickles.com/itpblog/2017/11/5/week-9-final-project-proposal)
 
 #### Presenters 11/17
-* Kai -
+* Kai - [BLOG](http://www.hungkaiche.com/2017/11/15/icm-mobile-and-final-proposal-week-10/)
 * Roland - [project outline](http://ouiouioui.space/itp/2017/11/15/icm-finals-update-another-insight-and-threejs) 
 * MH -
 * Kellee -
