@@ -11,7 +11,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 ## Links from the last class.
 
-* Outside Web Editors.  [Atom for example.](https://atom.io/)  Use "Download" menu item under file in the web editor to bring files down onto your computer.  Then open them within atom.
+* Outside Web Editors.  [Atom for example.](https://atom.io/)  Use "Download" menu item under file in the web editor to bring files down onto your computer.  Then open them within Atom.
 * There is a [Shiffman Video](https://www.youtube.com/watch?v=HZ4D3wDRaec) for this but it is a lot about a local server, I would just install "Atom Live Server" package (search in package installation preferences) within the Atom program.
 * [MLAB Example](https://alpha.editor.p5js.org/dano/sketches/S1NhkTu1G)
 1. * This example is showing three new things.  
