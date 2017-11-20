@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * [MLAB Example](https://alpha.editor.p5js.org/dano/sketches/S1NhkTu1G)
 1. * This example is showing three new things.  
 1. * MLAB database as server API  
-   1.    First make an account and get key at [MLABS](https://mlab.com/ and sign up for an acccount and get an apiKey)
+   1.    First make an account and get key at [MLABS](https://mlab.com/) and sign up for an account and get an apiKey
    1.    Make a database and then a collection within MLABS interface and plug those names and key into the code.
 1. * Some jquery calls, notice jquery added as library in html
 1. * Instead of giving name of callback function, just giving the function directly without a name (anonymous)
