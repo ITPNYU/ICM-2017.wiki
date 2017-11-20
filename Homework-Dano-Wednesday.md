@@ -13,8 +13,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Outside Web Editors.  [Atom for example.](https://atom.io/)  From the p5 web editor, use "Download" menu item under file menu to bring files down onto your computer.  Then open them within Atom.
 * There is a [Shiffman Video](https://www.youtube.com/watch?v=HZ4D3wDRaec) for this but it is a lot about a local server, I would just install "Atom Live Server" package (search in package installation preferences) within the Atom program.
-* [MLAB Example](https://alpha.editor.p5js.org/dano/sketches/S1NhkTu1G)
-* This example is showing three new things.  
+* [MLAB Example](https://alpha.editor.p5js.org/dano/sketches/S1NhkTu1G) is showing three new things.  
 1. * MLAB database as server API  
    1.    First make an account and get key at [MLABS](https://mlab.com/) and sign up for an account and get an apiKey
    1.    Make a database and then a collection within MLABS interface and plug those names and key into the code.
