@@ -13,12 +13,12 @@ A big part of learning at ITP is learning from each other. So share your work an
 
 * Outside Web Editors.  [Atom for example.](https://atom.io/)  [Shiffman Video](https://www.youtube.com/watch?v=HZ4D3wDRaec) is a lot about a local server, I would just install "Atom Live Server" package (search in package installation preferences) in Atom.
 *[MLAB Example](https://alpha.editor.p5js.org/dano/sketches/S1NhkTu1G)
-* This example is showing three new things.  
-# MLAB database as server API  
-   *  First make an account and get key at [MLABS](https://mlab.com/ and sign up for an acccount and get an apiKey)
-   *  Make a database and then a collection within MLABS interface and plug those names and key into the code.
-# Some jquery calls, notice jquery added as library in html
-# Instead of giving name of callback function, just giving the function directly without a name (anonymous)
+1. * This example is showing three new things.  
+1. * MLAB database as server API  
+1. 1.    First make an account and get key at [MLABS](https://mlab.com/ and sign up for an acccount and get an apiKey)
+1. 1.    Make a database and then a collection within MLABS interface and plug those names and key into the code.
+1. * Some jquery calls, notice jquery added as library in html
+1. * Instead of giving name of callback function, just giving the function directly without a name (anonymous)
 
 
 ## Do Your Final Project Proposals
