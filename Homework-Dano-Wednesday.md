@@ -9,6 +9,18 @@ A big part of learning at ITP is learning from each other. So share your work an
 2. Contribute a question.
 3. Post documentation in the form of a blog post.  Ideally something visual, some written thoughts, and code.  If you are struggling with your sketch and can't get things to work, you should feel free to put your energy into writing about what didn't work (and vent any frustrations!).
 
+## Links from the last class.
+
+* Outside Web Editors.  [Atom for example.](https://atom.io/)  [Shiffman Video](https://www.youtube.com/watch?v=HZ4D3wDRaec) is a lot about a local server, I would just install "Atom Live Server" package (search in package installation preferences) in Atom.
+*[MLAB Example](https://alpha.editor.p5js.org/dano/sketches/S1NhkTu1G)
+* This example is showing three new things.  
+# MLAB database as server API  
+   *  First make an account and get key at [MLABS](https://mlab.com/ and sign up for an acccount and get an apiKey)
+   *  Make a database and then a collection within MLABS interface and plug those names and key into the code.
+# Some jquery calls, notice jquery added as library in html
+# Instead of giving name of callback function, just giving the function directly without a name (anonymous)
+
+
 ## Do Your Final Project Proposals
 You should be trying a few technical proofs of concepts.  Identify technologies that might help you and see if you can get a hello world to work.  You can make suggestions for demos for next week.  Keep a bullet point journal of your progress in a running blog post and link it below.  eg
 
