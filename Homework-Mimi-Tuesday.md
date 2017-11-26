@@ -1,3 +1,21 @@
+## Week 14
+#### Homework Links
+   * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
+   * Beverly
+   * Eva
+   * Stephanie
+   * Chengchao + Yifan
+   * Yeonhee + Maria
+   * Azalea
+   * Simon + Aidan
+   * Marco
+   * Jesse
+   * Haiyi
+   * Effy
+   * Kimberly
+   * Joohyun
+   * Kathy
+
 ## Week 12
    * [The Internets Cheat Sheet](https://docs.google.com/a/nyu.edu/document/d/1eB9zxzN_m4x9Vrt8HHytGtxUZbc5cduJC3GeQCAeNZY/edit?usp=sharing)
    * [Python SimpleHTTPServer](https://docs.python.org/2/library/simplehttpserver.html)
