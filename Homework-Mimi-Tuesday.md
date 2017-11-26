@@ -1,5 +1,4 @@
 ## Week 14: Final Presentations!
-   * Aim for a 5 minute presentation
    * Someone else will demo your project
    * Prepare 3 open-ended questions. e.g. What's clear? What's confusing? (As opposed to yes-no questions like: Was that confusing?)
 
