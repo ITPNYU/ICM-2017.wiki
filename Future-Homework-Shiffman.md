@@ -14,11 +14,17 @@ MH, Ilana, Anita, Gabriel, Chengtao, Ayal, Keerthana, Elizabeth
 ### Group B Presenters: 10:15 - 11:15
 Roland, Kellee, Ella & Chelsea,Ivy, Yang, Ellen, Kai
 
+### 11:15 - 11:30
+* Course evaluations
+
 ## Afternoon
 
 ### Group A Presenters: 3:20 - 4:20
+Nicolas, Phil, YuHao, Tong, Sandy, Tee, Vince, Ruilin,
 
 ### Group B Presenters: 4:40 - 5:40
+Meicheng, Fanchi, Lauren, Erin, Yinghua, Mai, Shawn,
 
-
+### 5:40 - 5:50
+* Course evaluations
 
