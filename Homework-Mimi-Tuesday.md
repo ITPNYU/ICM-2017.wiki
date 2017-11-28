@@ -12,7 +12,7 @@
    * Azalea
    * Simon + Aidan
    * Marco -- [ICM Final](http://www.chattinoutloud.com/2017/11/27/icm-final/), [ICM Final](http://alpha.editor.p5js.org/marcowylie/sketches/ryw1cVclz)
-   * Jesse
+   * Jesse -- [ICM Final](https://jessesimpson.tumblr.com/post/167967802539/final-project)
    * Haiyi
    * Effy
    * Kim -- [ICM Final](http://www.madbunnykim.com/2017/11/27/icm-final-project-12-wenhai-street/), [12 Wenhai Street](http://alpha.editor.p5js.org/full/SJPTAOxgf)
