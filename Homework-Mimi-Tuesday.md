@@ -6,7 +6,7 @@
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
    * Beverly -- [ICM Final](https://beverlychou.com/itp/2017/11/28/icm-final-webcam-self-portraits/), [Webcam Self Portrait](https://beverlychou.com/ICM/webcamSelfPortraits/)
    * Eva -- [ICM-Final](https://wp.nyu.edu/evachen/2017/11/28/icm-final-v1-0/),[A collage of rivers and mountains](http://alpha.editor.p5js.org/EvaYipeng/sketches/HyT0vvqeM)
-   * Stephanie
+   * Stephanie -- [ICM Final - humandoing](http://alpha.editor.p5js.org/full/H1zRIkZlG)
    * Chengchao + Yifan -- [ICM FINAL – DANCE!](https://wp.nyu.edu/yifan_liu/2017/11/28/icm-final-dance/), [ICM-Final](http://alpha.editor.p5js.org/YifanLiu/sketches/S1cm9-slf)
    * Yeonhee + Maria
    * Azalea -- [ICM Final](https://alpha.editor.p5js.org/avaseghi/sketches/S1Wr_IcxM), [ICM Final](http://azaleavaseghi.com/ITP_blog/2017/11/28/icm-final/)
