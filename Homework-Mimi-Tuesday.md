@@ -15,7 +15,7 @@
    * Jesse
    * Haiyi
    * Effy
-   * Kimberly
+   * Kimberly -- [ICM Final](http://www.madbunnykim.com/2017/11/27/icm-final-project-12-wenhai-street/), [12 Wenhai Street](http://alpha.editor.p5js.org/full/SJPTAOxgf)
    * Joohyun
    * Kathy
 
