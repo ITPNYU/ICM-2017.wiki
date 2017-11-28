@@ -11,7 +11,7 @@
    * Yeonhee + Maria
    * Azalea
    * Simon + Aidan
-   * Marco
+   * Marco -- [ICM Final](http://www.chattinoutloud.com/2017/11/27/icm-final/), [ICM Final](http://alpha.editor.p5js.org/marcowylie/sketches/ryw1cVclz)
    * Jesse
    * Haiyi
    * Effy
