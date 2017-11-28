@@ -4,7 +4,7 @@
 
 #### Final Documentation
    * Your Name -- [Title of Blog Post](Link to Blog Post), [Title of Sketch](Link to Sketch) -- any other comments
-   * Beverly
+   * Beverly -- [ICM Final](https://beverlychou.com/itp/2017/11/28/icm-final-webcam-self-portraits/), [Webcam Self Portrait](https://beverlychou.com/ICM/webcamSelfPortraits/)
    * Eva
    * Stephanie
    * Chengchao + Yifan
