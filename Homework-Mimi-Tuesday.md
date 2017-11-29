@@ -8,7 +8,7 @@
    * Eva -- [ICM-Final](https://wp.nyu.edu/evachen/2017/11/28/icm-final-v1-0/),[A collage of rivers and mountains](http://alpha.editor.p5js.org/EvaYipeng/sketches/HyT0vvqeM)
    * Stephanie -- [ICM Final - humandoing](http://alpha.editor.p5js.org/full/H1zRIkZlG)
    * Chengchao + Yifan -- [ICM FINAL – DANCE!](https://wp.nyu.edu/yifan_liu/2017/11/28/icm-final-dance/), [ICM-Final](http://alpha.editor.p5js.org/YifanLiu/sketches/S1cm9-slf)
-   * Yeonhee + Maria -- [ICM + PCOMP: Final Project Progress](http://www.yeonheelee.com/icm-pcomp-final-project-progress/)
+   * Yeonhee + Maria -- [ICM FINAL](http://www.yeonheelee.com/icm-final/)
    * Azalea -- [ICM Final](https://alpha.editor.p5js.org/avaseghi/sketches/S1Wr_IcxM), [ICM Final](http://azaleavaseghi.com/ITP_blog/2017/11/28/icm-final/)
    * Simon + Aidan
    * Marco -- [ICM Final](http://www.chattinoutloud.com/2017/11/27/icm-final/), [ICM Final](http://alpha.editor.p5js.org/marcowylie/sketches/ryw1cVclz)
