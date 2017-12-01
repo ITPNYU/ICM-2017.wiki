@@ -13,7 +13,7 @@
    * Simon + Aidan
    * Marco -- [ICM Final](http://www.chattinoutloud.com/2017/11/27/icm-final/), [ICM Final](http://alpha.editor.p5js.org/marcowylie/sketches/ryw1cVclz)
    * Jesse -- [ICM Final](https://jessesimpson.tumblr.com/post/167967802539/final-project)
-   * Haiyi
+   * Haiyi -- [ICM Final](beanfaceblog.wordpress.com)
    * Effy -- [ICM Final Project](https://effyfan.wordpress.com/2017/11/28/icm-final-project-the-collective-mood/), [THE COLLECTIVE MOOD](http://alpha.editor.p5js.org/full/SyipgQogG)
    * Kim -- [ICM Final](http://www.madbunnykim.com/2017/11/27/icm-final-project-12-wenhai-street/), [12 Wenhai Street](http://alpha.editor.p5js.org/full/SJPTAOxgf)
    * Joohyun
