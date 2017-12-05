@@ -26,10 +26,10 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Asha
 * Arnav
 * BREAK
+* Huiyi
 * Carrie
 * Rebecca
 * Stephanie
-* Huiyi
 * Michael
 * Heng
 * Lu
