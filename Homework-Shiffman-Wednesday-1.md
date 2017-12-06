@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 15, please indicate below.
 * Ella & Ivy
-* Gabriel
+* Gabriel -[blog post](http://www.brasilvr.com.br/social-tree/)
 * Ayal
 * Anita
 * Kellee - [site](https://kelsin33.github.io/WhackAMole2017/)
