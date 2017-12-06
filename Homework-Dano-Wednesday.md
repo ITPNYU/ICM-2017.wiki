@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Luna Olavarría Gallegos — http://alpha.editor.p5js.org/luna.og/sketches/ryJkZPmZM
 * Adekemi Sijuwade -- 
 * Dom Chang -- 
-* Blair Simmons --
+* Blair Simmons -- My Program has to be run off my personal laptop. Regardless: http://alpha.editor.p5js.org/full/rJlWRVkbf
 * Sam Chasan --
 * Jason Yung - 
 
