@@ -26,7 +26,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Andrew Urodov – [Slides](http://rgho.st/6v8TY5SYc)
 * Mengzhen Xiao –[Happy Wake](https://www.mengzhenxiao.com/single-post/2017/12/06/HAPPY-WAKE---ICM-Final)
 * Luna Olavarría Gallegos — http://alpha.editor.p5js.org/luna.og/sketches/ryJkZPmZM
-* Adekemi Sijuwade -- 
+* Adekemi Sijuwade -- [Malaria Again](http://adekemi.itp.afrikatoday.com/blog/malaria-again)
 * Dom Chang -- [PixelServer Blog](https://patchbae.github.io/ICMFinal/) <br />
 My program requires a local server for the in-class demonstration.
 * Blair Simmons -- My Program has to be run off my personal laptop. Regardless: http://alpha.editor.p5js.org/full/rJlWRVkbf
