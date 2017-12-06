@@ -23,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ayal
 * Anita
 * Kellee
-* Ellen
+* Ellen - presenting in the hallway, table closest to the residents' office
 * Kai
 * Ilana
 * BREAK
