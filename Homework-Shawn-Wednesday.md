@@ -23,9 +23,9 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Terrick
 * Yan
 * Itay
-* Asha
 * Arnav - 5SQR [Sketch](http://alpha.editor.p5js.org/Arnav/sketches/HyZAgOHZz) ; [process](https://arnavwaghblog.wordpress.com/2017/12/05/visualgestural-musical-interface)
 * BREAK
+* Asha
 * Huiyi
 * Carrie- Preferably presenting in a dark space. [Project Page](http://carriesijiawang.com/portfolio_page/museum-of-plastic-age/); [Process](http://carriesijiawang.com/museum-of-plastic-age-work-in-progress/)
 * Rebecca
