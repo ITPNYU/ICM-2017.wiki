@@ -23,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of the classroom, please indicate below.
-* Andrew Urodov – 
+* Andrew Urodov – [Slides](http://rgho.st/6v8TY5SYc)
 * Mengzhen Xiao –
 * Luna Olavarría Gallegos — http://alpha.editor.p5js.org/luna.og/sketches/ryJkZPmZM
 * Adekemi Sijuwade -- 
