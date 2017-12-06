@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of the classroom, please indicate below.
 * Andrew Urodov – [Slides](http://rgho.st/6v8TY5SYc)
-* Mengzhen Xiao –
+* Mengzhen Xiao –[Happy Wake](https://www.mengzhenxiao.com/single-post/2017/12/06/HAPPY-WAKE---ICM-Final)
 * Luna Olavarría Gallegos — http://alpha.editor.p5js.org/luna.og/sketches/ryJkZPmZM
 * Adekemi Sijuwade -- 
 * Dom Chang -- 
