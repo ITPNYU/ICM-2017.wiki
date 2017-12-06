@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Dom Chang -- 
 * Blair Simmons -- My Program has to be run off my personal laptop. Regardless: http://alpha.editor.p5js.org/full/rJlWRVkbf
 * Sam Chasan -- [Fly Like an Eagle](http://www.samuelchasan.com/ipc/2017/12/5/fly-like-an-eagle)
-* Jason Yung - 
+* Jason Yung - [I Ching Video Machine](http://alpha.editor.p5js.org/jsy360/sketches/HkmE9epxz)
 
 ## Links from the last class.
 
