@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Arnav
 * BREAK
 * Huiyi
-* Carrie
+* Carrie- Preferably presenting in a dark space. [Project Page](http://carriesijiawang.com/portfolio_page/museum-of-plastic-age/) [Process](http://carriesijiawang.com/museum-of-plastic-age-work-in-progress/)
 * Rebecca
 * Stephanie
 * Michael
