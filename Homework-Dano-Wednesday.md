@@ -23,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of the classroom, please indicate below.
-* Andrew Urodov – [Slides](http://rgho.st/6v8TY5SYc)
+* Andrew Urodov – [EMO Comments Documentation](https://github.com/anurodov/emo-comments)
 * Mengzhen Xiao –[Happy Wake](https://www.mengzhenxiao.com/single-post/2017/12/06/HAPPY-WAKE---ICM-Final)
 * Luna Olavarría Gallegos — http://alpha.editor.p5js.org/luna.og/sketches/ryJkZPmZM
 * Adekemi Sijuwade -- [Malaria Again](http://adekemi.itp.afrikatoday.com/blog/malaria-again)
