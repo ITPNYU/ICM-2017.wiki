@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Adekemi Sijuwade -- [Malaria Again](http://adekemi.itp.afrikatoday.com/blog/malaria-again)
 * Dom Chang -- [PixelServer Blog](https://patchbae.github.io/ICMFinal/) <br />
 My program requires a local server for the in-class demonstration.
-* Blair Simmons -- My Program has to be run off my personal laptop. Regardless: http://alpha.editor.p5js.org/full/rJlWRVkbf
+* Blair Simmons -- [Documentation](https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/), My Program has to be run off my personal laptop. Regardless: http://alpha.editor.p5js.org/full/rJlWRVkbf
 * Sam Chasan -- [Fly Like an Eagle](http://www.samuelchasan.com/ipc/2017/12/5/fly-like-an-eagle)
 * Jason Yung - [I Ching Video Machine](http://alpha.editor.p5js.org/jsy360/sketches/HkmE9epxz) 
 
