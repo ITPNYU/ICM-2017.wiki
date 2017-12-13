@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Rebecca
 * Stephanie
 * Michael - Water and Fire in Motion  http://www.michaelfuller56.com/2017/12/09/water-and-fire-in-motion/
-* Heng
+* Heng - [Into the Darkness](https://wp.me/p9eAY8-4A)
 * Lu
 
 ## User Testing Week
