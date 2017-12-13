@@ -23,7 +23,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ayal
 * Anita
 * Kellee - [site](https://kelsin33.github.io/WhackAMole2017/)
-* Ellen - presenting in the hallway, table closest to the residents' office
+* Ellen - [blog post](https://ellennickles.com/itpblog/2017/12/3/weeks-14-and-15-heart-sync)
 * Kai Present at the lounge. [Blog](http://www.hungkaiche.com/2017/12/06/final-project/)
 * Ilana
 * BREAK
