@@ -18,7 +18,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 ### Schedule and links
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of the classroom, please indicate below.
-* Jenna—partially presenting outside of class
+* Jenna— [Documentation](http://www.xujenna.com/itp_blog/category/sem-1-finals/)
 * James and Alan
 * Terrick
 * Yan
