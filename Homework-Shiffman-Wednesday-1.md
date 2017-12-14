@@ -31,7 +31,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * MH
 * Keerthana
 * Elizabeth
-* Roland - [blog post](http://ouiouioui.space/itp/2017/12/14/icm-final-re-chat), [github-repo](https://github.com/rollasoul/vidfun)
+* Roland - [blog post](http://ouiouioui.space/itp/2017/12/14/icm-final-re-chat), [github-repo](https://github.com/rollasoul/vidfun), [video-walktrough](https://vimeo.com/247391758)
 * Chengtao
 * Yang
 
