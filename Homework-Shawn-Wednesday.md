@@ -378,7 +378,7 @@ function draw() {
 * Arnav -- [Basic](http://alpha.editor.p5js.org/Arnav/sketches/B1pQCvYo-)
 * Terrick Gutierrez -- http://alpha.editor.p5js.org/Terrick03/sketches/ByFmfcM3b
 * Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
-* Yan Zhang --[bouncing disco ball](http://alpha.editor.p5js.org/yangary/sketches/By0ED2wJM) [blog](
+* Yan Zhang --[shining baskethoop](http://alpha.editor.p5js.org/yangary/sketches/HJNKvxBkz) [blog](https://wp.nyu.edu/tisch-yanjiamu/2017/12/03/cleaner-code-for-shining-baskerhoop/)
 ## Week 3
 
 #### Assignment
@@ -489,7 +489,7 @@ function draw() {
 * Lu Wang -- [Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/20/When-you-clean-your-speaker), [Washing!](http://alpha.editor.p5js.org/techlu/sketches/r1E_7KksZ)
 * Alan Peng -- [Blog](https://medium.com/computational-media-by-boys-on-hudson/make-things-move-d6f59e1089c3), [Fuji Rocks](https://alpha.editor.p5js.org/boysonhudson/sketches/r1ACXpA5-)
 * Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rkaye9p9Z  can a balloon pull an object -- http://alpha.editor.p5js.org/mfuller/sketches/BJJel5Tc- can a balloon lift an object
-* Yan Zhang -- [shining basketball hoop with a moving basketball] (http://alpha.editor.p5js.org/yangary/sketches/HJNKvxBkz)  [Blog](https://wp.nyu.edu/tisch-yanjiamu/2017/10/17/shining-basketball-hoop/)
+* Yan Zhang -- [shining basketball hoop with a moving basketball] (https://alpha.editor.p5js.org/yangary/sketches/rk4D6F-Gz)  [Blog](https://wp.nyu.edu/tisch-yanjiamu/2017/10/17/shining-basketball-hoop/)
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
