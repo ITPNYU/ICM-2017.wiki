@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Stephanie - [The Happy Thoughts Project](https://wp.nyu.edu/skyfullof_sp/final-the-happy-thoughts-project/)
 * Michael - Water and Fire in Motion  http://www.michaelfuller56.com/2017/12/09/water-and-fire-in-motion/
 * Heng - [Into the Darkness](https://wp.me/p9eAY8-4A)
-* Lu - [The future forest] (http://wangluapplication.wixsite.com/iticm/single-post/2017/12/15/Final-Project-Documentation)
+* Lu - [The future forest](http://wangluapplication.wixsite.com/iticm/single-post/2017/12/15/Final-Project-Documentation)
 ## User Testing Week
 
 The testing will follow a speed "round robin" format. The class will be divided into two groups and we'll do two rounds. For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes. We'll rotate so that all "testers" will try each project and provide feedback.
