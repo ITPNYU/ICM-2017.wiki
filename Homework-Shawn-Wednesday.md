@@ -336,6 +336,7 @@ function draw() {
 * Arnav -- [some experiments](https://arnavwaghblog.wordpress.com/2017/10/11/icm_week-5_objectsarrays/)
 * Stephanie -- [lionChase BlogPost](https://wp.nyu.edu/skyfullof_sp/week-5-lionchase/), [lionChase](http://alpha.editor.p5js.org/stephaniepaige/sketches/r1pY3sJAb)
 * Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
+* Yan Zhang -- [bouncing disco ball] (http://alpha.editor.p5js.org/yangary/sketches/By0ED2wJM) [blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/11/10/bouncing-disco-ball/)
 
 ## Week 4
 
@@ -381,6 +382,7 @@ function draw() {
 * Arnav -- [Basic](http://alpha.editor.p5js.org/Arnav/sketches/B1pQCvYo-)
 * Terrick Gutierrez -- http://alpha.editor.p5js.org/Terrick03/sketches/ByFmfcM3b
 * Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
+* Yan Zhang --[bouncing disco ball](http://alpha.editor.p5js.org/yangary/sketches/By0ED2wJM) [blog](
 ## Week 3
 
 #### Assignment
