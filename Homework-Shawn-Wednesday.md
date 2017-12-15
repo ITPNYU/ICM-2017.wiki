@@ -273,8 +273,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Alan Peng -- [Emoji Machine with DOM](http://alpha.editor.p5js.org/boysonhudson/sketches/Skkx6tm6W), [Emoji Machine with DOM not working](http://alpha.editor.p5js.org/boysonhudson/sketches/BylNZfVp-)
 * Terrick Gutierrez - [blog], [Speaker](http://alpha.editor.p5js.org/full/H1gDpgSa-), [Speaker w/ code](http://alpha.editor.p5js.org/Terrick03/sketches/H1gDpgSa-), [Volume](http://alpha.editor.p5js.org/Terrick03/sketches/B18Jw6m6W)
 * Stephanie P Chambers -- [BlogSoonCome!](), [MySpiritUnicorn](http://alpha.editor.p5js.org/stephaniepaige/sketches/Sk2U9NxC-)
-
-
+* Yan Zhang [scrolling images] (https://alpha.editor.p5js.org/yangary/sketches/SJtuc0t1M) [blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/11/13/overview-of-cities/)
 
 ## Week 5
 
