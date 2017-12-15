@@ -213,8 +213,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Heng - [Pokemon API](http://www.stardusteleven.com/2017/10/29/icm-week-7-pokemon-api/)
 * Lu - [Gooey](http://alpha.editor.p5js.org/techlu/sketches/r1M8pGCpW)
 * Jenna -
-* Yan - 
-
+* Yan - [Searching for Giphy](https://alpha.editor.p5js.org/yangary/sketches/B17heOWfz) [blog](https://wp.nyu.edu/tisch-yanjiamu/2017/11/15/searching-for-giphys/)
 # Week 6
 
 ### READ / REVIEW
