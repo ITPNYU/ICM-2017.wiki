@@ -334,7 +334,7 @@ function draw() {
 * Arnav -- [some experiments](https://arnavwaghblog.wordpress.com/2017/10/11/icm_week-5_objectsarrays/)
 * Stephanie -- [lionChase BlogPost](https://wp.nyu.edu/skyfullof_sp/week-5-lionchase/), [lionChase](http://alpha.editor.p5js.org/stephaniepaige/sketches/r1pY3sJAb)
 * Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
-* Yan Zhang -- [bouncing disco ball] (http://alpha.editor.p5js.org/yangary/sketches/By0ED2wJM) [blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/11/10/bouncing-disco-ball/)
+* Yan Zhang -- [bouncing disco ball] (http://alpha.editor.p5js.org/yangary/sketches/By0ED2wJM) [blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/10/25/bouncing-disco-ball/)
 
 ## Week 4
 
@@ -435,7 +435,7 @@ function draw() {
 
 * Terrick Gutierrez, Stephanie Chambers and Jenna XU -- [Blog Post](https://wp.nyu.edu/skyfullof_sp/2017/09/27/gameboy/), [Gameboy](https://alpha.editor.p5js.org/xujenna/sketches/SJ7qkIFi-), [Tupac] (http://alpha.editor.p5js.org/full/rJdz9LYj-)
 * Yan Zhang [color click] (http://alpha.editor.p5js.org/yangary/sketches/S1EFyS8yM)
-[blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/11/04/color-buttons/)
+[blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/10/21/color-buttons/)
 ## Week 2
 
 0. REVIEW - If you haven't already...
@@ -491,7 +491,7 @@ function draw() {
 * Lu Wang -- [Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/20/When-you-clean-your-speaker), [Washing!](http://alpha.editor.p5js.org/techlu/sketches/r1E_7KksZ)
 * Alan Peng -- [Blog](https://medium.com/computational-media-by-boys-on-hudson/make-things-move-d6f59e1089c3), [Fuji Rocks](https://alpha.editor.p5js.org/boysonhudson/sketches/r1ACXpA5-)
 * Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rkaye9p9Z  can a balloon pull an object -- http://alpha.editor.p5js.org/mfuller/sketches/BJJel5Tc- can a balloon lift an object
-* Yan Zhang -- [shining basketball hoop with a moving basketball] (http://alpha.editor.p5js.org/yangary/sketches/HJNKvxBkz)  [Blog](https://wp.nyu.edu/tisch-yanjiamu/2017/11/02/shining-basketball-hoop/)
+* Yan Zhang -- [shining basketball hoop with a moving basketball] (http://alpha.editor.p5js.org/yangary/sketches/HJNKvxBkz)  [Blog](https://wp.nyu.edu/tisch-yanjiamu/2017/10/17/shining-basketball-hoop/)
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
@@ -540,4 +540,4 @@ Loading images larger than 100X100 cause sketch to brake, any ideas why?
 * Lu Wang --[Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/13/Moving-speaker) [Moving Speaker](http://alpha.editor.p5js.org/techlu/sketches/r1W1z8Iqb)
 * Arnav Wagh -- [ICM First class blog post](https://arnavwaghblog.wordpress.com/2017/09/13/computational-media-and-my-first-sketch-with-p5-js/)_[First P5.js sketch](https://alpha.editor.p5js.org/Arnav/sketches/HJ1hF4RY-)
 * Yan Zhang--[basketball hoop](http://alpha.editor.p5js.org/yangary/sketches/BJH8M1S1f)
-[blog](https://wp.nyu.edu/tisch-yanjiamu/2017/12/14/iron-man/)
+[blog](https://wp.nyu.edu/tisch-yanjiamu/2017/10/15/iron-man/)
