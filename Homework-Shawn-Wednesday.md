@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Huiyi
 * Carrie- Preferably presenting in a dark space. [Project Page](http://carriesijiawang.com/portfolio_page/museum-of-plastic-age/); [Process](http://carriesijiawang.com/museum-of-plastic-age-work-in-progress/)
 * Rebecca
-* Stephanie
+* Stephanie - [The Happy Thoughts Project](https://wp.nyu.edu/skyfullof_sp/final-the-happy-thoughts-project/)
 * Michael - Water and Fire in Motion  http://www.michaelfuller56.com/2017/12/09/water-and-fire-in-motion/
 * Heng - [Into the Darkness](https://wp.me/p9eAY8-4A)
 * Lu
