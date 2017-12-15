@@ -88,8 +88,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Heng - [Final Project Proposal](http://www.stardusteleven.com/2017/11/08/icm-week-9-final-project-proposals/)
 * Lu -  http://wangluapplication.wixsite.com/iticm/single-post/2017/11/08/Final-Project-Proposals
 * Jenna - http://www.xujenna.com/itp_blog/2017/11/08/icmpcomp-final-project/
-* Yan - 
-
+* Yan - https://wp.nyu.edu/tisch-yanjiamu/2017/11/12/final-project-proposal-proposal/
 
 ## Week 8
 
