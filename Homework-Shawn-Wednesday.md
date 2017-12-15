@@ -20,19 +20,20 @@ A big part of learning at ITP is learning from each other. So share your work an
 * If you are presenting outside of the classroom, please indicate below.
 * Jenna— [Documentation](http://www.xujenna.com/itp_blog/category/sem-1-finals/)
 * James and Alan
-* Terrick
+* Terrick - (http://www.terrickgutierrez.com/icm/)
 * Yan--[Final Project](https://wp.nyu.edu/tisch-yanjiamu/2017/12/15/final-project/)
 * Itay
 * Arnav - 5SQR [Sketch](http://alpha.editor.p5js.org/Arnav/sketches/HyZAgOHZz) ; [process](https://arnavwaghblog.wordpress.com/2017/12/05/visualgestural-musical-interface)
 * BREAK
-* Asha - [Solstäd: Winter Wonderland](https://wp.nyu.edu/ashaveeraswamy_itp/2017/12/15/pc-icm-week-14-final-project/)
+* Asha
 * Huiyi
 * Carrie- Preferably presenting in a dark space. [Project Page](http://carriesijiawang.com/portfolio_page/museum-of-plastic-age/); [Process](http://carriesijiawang.com/museum-of-plastic-age-work-in-progress/)
 * Rebecca
 * Stephanie - [The Happy Thoughts Project](https://wp.nyu.edu/skyfullof_sp/final-the-happy-thoughts-project/)
 * Michael - Water and Fire in Motion  http://www.michaelfuller56.com/2017/12/09/water-and-fire-in-motion/
 * Heng - [Into the Darkness](https://wp.me/p9eAY8-4A)
-* Lu - [The future forest](http://wangluapplication.wixsite.com/iticm/single-post/2017/12/15/Final-Project-Documentation)
+* Lu
+
 ## User Testing Week
 
 The testing will follow a speed "round robin" format. The class will be divided into two groups and we'll do two rounds. For each round half the students will set up on a laptop in the class room and the other half will "view" or "interact with" or "listen to" your project for ~5-7 minutes. We'll rotate so that all "testers" will try each project and provide feedback.
@@ -212,7 +213,8 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Heng - [Pokemon API](http://www.stardusteleven.com/2017/10/29/icm-week-7-pokemon-api/)
 * Lu - [Gooey](http://alpha.editor.p5js.org/techlu/sketches/r1M8pGCpW)
 * Jenna -
-* Yan - [Searching for Giphy](https://alpha.editor.p5js.org/yangary/sketches/B17heOWfz) [blog](https://wp.nyu.edu/tisch-yanjiamu/2017/11/15/searching-for-giphys/)
+* Yan - 
+
 # Week 6
 
 ### READ / REVIEW
@@ -378,7 +380,7 @@ function draw() {
 * Arnav -- [Basic](http://alpha.editor.p5js.org/Arnav/sketches/B1pQCvYo-)
 * Terrick Gutierrez -- http://alpha.editor.p5js.org/Terrick03/sketches/ByFmfcM3b
 * Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
-* Yan Zhang --[shining baskethoop](http://alpha.editor.p5js.org/yangary/sketches/HJNKvxBkz) [blog](https://wp.nyu.edu/tisch-yanjiamu/2017/12/03/cleaner-code-for-shining-baskerhoop/)
+* Yan Zhang --[bouncing disco ball](http://alpha.editor.p5js.org/yangary/sketches/By0ED2wJM) [blog](
 ## Week 3
 
 #### Assignment
@@ -489,7 +491,7 @@ function draw() {
 * Lu Wang -- [Blog](http://wangluapplication.wixsite.com/iticm/single-post/2017/09/20/When-you-clean-your-speaker), [Washing!](http://alpha.editor.p5js.org/techlu/sketches/r1E_7KksZ)
 * Alan Peng -- [Blog](https://medium.com/computational-media-by-boys-on-hudson/make-things-move-d6f59e1089c3), [Fuji Rocks](https://alpha.editor.p5js.org/boysonhudson/sketches/r1ACXpA5-)
 * Michael Fuller -- http://alpha.editor.p5js.org/mfuller/sketches/rkaye9p9Z  can a balloon pull an object -- http://alpha.editor.p5js.org/mfuller/sketches/BJJel5Tc- can a balloon lift an object
-* Yan Zhang -- [shining basketball hoop with a moving basketball] (https://alpha.editor.p5js.org/yangary/sketches/rk4D6F-Gz)  [Blog](https://wp.nyu.edu/tisch-yanjiamu/2017/10/17/shining-basketball-hoop/)
+* Yan Zhang -- [shining basketball hoop with a moving basketball] (http://alpha.editor.p5js.org/yangary/sketches/HJNKvxBkz)  [Blog](https://wp.nyu.edu/tisch-yanjiamu/2017/10/17/shining-basketball-hoop/)
 ## Week 1
 * SET UP:
    - Sign up for [a p5.js web editor account](http://alpha.editor.p5js.org)
