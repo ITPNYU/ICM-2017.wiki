@@ -88,7 +88,7 @@ Final projects are a creative idea inspired by the concepts in this class.  Ther
 * Heng - [Final Project Proposal](http://www.stardusteleven.com/2017/11/08/icm-week-9-final-project-proposals/)
 * Lu -  http://wangluapplication.wixsite.com/iticm/single-post/2017/11/08/Final-Project-Proposals
 * Jenna - http://www.xujenna.com/itp_blog/2017/11/08/icmpcomp-final-project/
-* Yan - https://wp.nyu.edu/tisch-yanjiamu/2017/11/12/final-project-proposal-proposal/
+* Yan - https://wp.nyu.edu/tisch-yanjiamu/2017/11/09/final-project-proposal-proposal//
 
 ## Week 8
 
@@ -272,7 +272,7 @@ Start thinking about and doing some mini trial runs for a final project.  They c
 * Alan Peng -- [Emoji Machine with DOM](http://alpha.editor.p5js.org/boysonhudson/sketches/Skkx6tm6W), [Emoji Machine with DOM not working](http://alpha.editor.p5js.org/boysonhudson/sketches/BylNZfVp-)
 * Terrick Gutierrez - [blog], [Speaker](http://alpha.editor.p5js.org/full/H1gDpgSa-), [Speaker w/ code](http://alpha.editor.p5js.org/Terrick03/sketches/H1gDpgSa-), [Volume](http://alpha.editor.p5js.org/Terrick03/sketches/B18Jw6m6W)
 * Stephanie P Chambers -- [BlogSoonCome!](), [MySpiritUnicorn](http://alpha.editor.p5js.org/stephaniepaige/sketches/Sk2U9NxC-)
-* Yan Zhang [scrolling images] (https://alpha.editor.p5js.org/yangary/sketches/SJtuc0t1M) [blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/11/13/overview-of-cities/)
+* Yan Zhang [scrolling images] (https://alpha.editor.p5js.org/yangary/sketches/SJtuc0t1M) [blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/11/08/overview-of-cities/)
 
 ## Week 5
 
@@ -334,7 +334,7 @@ function draw() {
 * Arnav -- [some experiments](https://arnavwaghblog.wordpress.com/2017/10/11/icm_week-5_objectsarrays/)
 * Stephanie -- [lionChase BlogPost](https://wp.nyu.edu/skyfullof_sp/week-5-lionchase/), [lionChase](http://alpha.editor.p5js.org/stephaniepaige/sketches/r1pY3sJAb)
 * Rebecca Skurnik -- [Ferris Wheel Update](http://alpha.editor.p5js.org/rebeccaskurnik/sketches/rkohcRJC-), [blog post](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/10/11/objects/)
-* Yan Zhang -- [bouncing disco ball] (http://alpha.editor.p5js.org/yangary/sketches/By0ED2wJM) [blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/10/25/bouncing-disco-ball/)
+* Yan Zhang -- [bouncing disco ball] (http://alpha.editor.p5js.org/yangary/sketches/By0ED2wJM) [blog] (https://wp.nyu.edu/tisch-yanjiamu/2017/11/03/bouncing-disco-ball/)
 
 ## Week 4
 
