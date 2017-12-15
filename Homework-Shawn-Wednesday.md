@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Jenna— [Documentation](http://www.xujenna.com/itp_blog/category/sem-1-finals/)
 * James and Alan
 * Terrick
-* Yan
+* Yan--[Final Project] (https://wp.nyu.edu/tisch-yanjiamu/2017/12/15/final-project/)
 * Itay
 * Arnav - 5SQR [Sketch](http://alpha.editor.p5js.org/Arnav/sketches/HyZAgOHZz) ; [process](https://arnavwaghblog.wordpress.com/2017/12/05/visualgestural-musical-interface)
 * BREAK
