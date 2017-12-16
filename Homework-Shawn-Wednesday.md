@@ -19,7 +19,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of the classroom, please indicate below.
 * Jenna— [Documentation](http://www.xujenna.com/itp_blog/category/sem-1-finals/)
-* James and Alan - [Documentation(James)](http://www.jhjameshuang.com/blog/icm/the-data-viz-of-nyc-traffic/)
+* James and Alan - [Documentation(James)](http://www.jhjameshuang.com/blog/icm/the-data-viz-of-nyc-traffic/), [Documentation(Alan)](https://medium.com/computational-media-by-boys-on-hudson/the-process-of-making-data-viz-of-nyc-traffic-ef57522a64a5)
 * Terrick - (http://www.terrickgutierrez.com/icm/)
 * Yan--[Final Project](https://wp.nyu.edu/tisch-yanjiamu/2017/12/15/final-project/)
 * Itay
