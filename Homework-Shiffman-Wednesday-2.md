@@ -15,7 +15,7 @@ A big part of learning at ITP is learning from each other. So share your work an
     * References: links to related projects, code samples, etc.
     * Source code (please cite your sources in the code comments)
 
-Tee [FPD](http://www.iamreggler.com/final-project-documentation/)
+    * Tee [FPD](http://www.iamreggler.com/final-project-documentation/)
 
 
 ### Schedule and links
