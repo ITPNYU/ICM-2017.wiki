@@ -35,7 +35,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Sandy
 * Mai
 * YuHao
-* Lauren
+* Lauren [Final Project- The Starting Line](http://itp.laurenrace.life/2017/12/13/pcomp-the-starting-line-final/)
 * Shawn
 
 ## User Testing
