@@ -15,7 +15,6 @@ A big part of learning at ITP is learning from each other. So share your work an
     * References: links to related projects, code samples, etc.
     * Source code (please cite your sources in the code comments)
 
-* Tee [Final Project Documentation](http://www.iamreggler.com/final-project-documentation/)
 
 
 ### Schedule and links
@@ -31,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruilin
 * BREAK
 * Erin
-* Tee
+* Tee [Final Project Documentation](http://www.iamreggler.com/final-project-documentation/)
 * Sandy
 * Mai
 * YuHao
