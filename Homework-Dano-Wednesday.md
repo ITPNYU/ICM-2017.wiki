@@ -25,7 +25,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * If you are presenting outside of the classroom, please indicate below.
 * Andrew Urodov – [EMO Comments – documentation](https://github.com/anurodov/emo-comments)
 * Mengzhen Xiao –[Happy Wake](https://www.mengzhenxiao.com/single-post/2017/12/06/HAPPY-WAKE---ICM-Final), [code](https://github.com/mengzhenxiao/ICM-Final-Project-Code)
-* Luna Olavarría Gallegos — http://alpha.editor.p5js.org/luna.og/sketches/ryJkZPmZM
+* Luna Olavarría Gallegos — http://alpha.editor.p5js.org/luna.og/sketches/ryJkZPmZM, [documentation](
+https://wp.nyu.edu/luna/2017/12/11/final-icm-map/)
 * Adekemi Sijuwade -- [Malaria Again](http://adekemi.itp.afrikatoday.com/blog/malaria-again), [Malaria Heat Map](http://alpha.editor.p5js.org/Kemlove/sketches/SJ_Q-FngM)--http://alpha.editor.p5js.org/Kemlove/sketches/SJ_Q-FngM
 * Dom Chang -- [PixelServer Blog](https://patchbae.github.io/ICMFinal/) <br />
 My program requires a local server for the in-class demonstration.
