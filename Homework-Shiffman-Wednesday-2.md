@@ -30,7 +30,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ruilin
 * BREAK
 * Erin
-* Tee [Final Project Documentation](http://www.iamreggler.com/final-project-documentation/)
+* Tee [Final Project: Moony](http://www.iamreggler.com/final-project-documentation/)
 * Sandy
 * Mai
 * YuHao
