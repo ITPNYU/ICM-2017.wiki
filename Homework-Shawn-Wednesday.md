@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Itay
 * Arnav - 5SQR [Sketch](http://alpha.editor.p5js.org/Arnav/sketches/HyZAgOHZz) ; [process](https://arnavwaghblog.wordpress.com/2017/12/05/visualgestural-musical-interface)
 * BREAK
-* Asha
+* Asha - [Solstad](https://wp.nyu.edu/ashaveeraswamy_itp/2017/12/15/pc-icm-week-14-final-project/)
 * Huiyi-[Time](https://chillchillchillblog.wordpress.com/2017/12/16/time-the-process/)--Thank you Shawn!
 * Carrie- Preferably presenting in a dark space. [Project Page](http://carriesijiawang.com/portfolio_page/museum-of-plastic-age/); [Process](http://carriesijiawang.com/museum-of-plastic-age-work-in-progress/)
 * Rebecca
