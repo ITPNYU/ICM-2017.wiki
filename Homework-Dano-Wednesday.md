@@ -32,7 +32,7 @@ https://wp.nyu.edu/luna/2017/12/11/final-icm-map/)
 My program requires a local server for the in-class demonstration.
 * Blair Simmons -- [Documentation](https://wp.nyu.edu/blairsimmons/working-title-this-is-a-play/), My Program has to be run off my personal laptop. Regardless: http://alpha.editor.p5js.org/full/rJlWRVkbf
 * Sam Chasan -- [Fly Like an Eagle](http://www.samuelchasan.com/ipc/2017/12/5/fly-like-an-eagle)
-* Jason Yung - [I Ching Video Machine](http://alpha.editor.p5js.org/jsy360/sketches/HkmE9epxz) 
+* Jason Yung - [I Ching Video Machine](http://alpha.editor.p5js.org/jsy360/sketches/HkmE9epxz), [ICM Final Blog Post]( http://itp.jasonyung.ca/2017/12/17/icm-final-the-i-ching-machine/)
 
 ## Links from the last class.
 
