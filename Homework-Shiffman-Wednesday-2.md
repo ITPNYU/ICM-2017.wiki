@@ -25,7 +25,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Nicolas
 * Vince
 * Yinghua [Google_Slides: Details](https://docs.google.com/presentation/d/154rdNr3-0SVJvSrJ4yaXaLt4YDetchL4Aww7bx4M010/edit?usp=sharing)
-[Youtube: Demo](https://www.youtube.com/watch?v=x2afHRKfRLA&feature=youtu.be)
+[ || Youtube: Demo](https://www.youtube.com/watch?v=x2afHRKfRLA&feature=youtu.be)
 * Phil
 * Tong
 * Ruilin
