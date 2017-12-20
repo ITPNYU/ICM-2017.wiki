@@ -29,7 +29,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * BREAK
 * Chelsea
 * MH
-* Keerthana
+* Keerthana - [blog post](https://keerthanapareddy.com/2017/12/06/gamifying-personal-finance/)
 * Elizabeth
 * Roland - [blog post](http://ouiouioui.space/itp/2017/12/14/icm-final-re-chat), [github-repo](https://github.com/rollasoul/vidfun), [video-walkthrough](https://vimeo.com/247391758)
 * Chengtao - [blog post](https://www.chengtaoyi.com/computational-media/2017/12/15/final-project-wings)
