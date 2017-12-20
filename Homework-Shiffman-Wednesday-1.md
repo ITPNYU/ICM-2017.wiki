@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Kai Present at the lounge. [Blog](http://www.hungkaiche.com/2017/12/06/final-project/)
 * Ilana
 * BREAK
-* Chelsea
+* Chelsea-- [blog](https://itploveschelsea.wordpress.com/2017/12/06/final-project-panic-pusher/)
 * MH
 * Keerthana - [blog post](https://keerthanapareddy.com/2017/12/06/gamifying-personal-finance/)
 * Elizabeth
