@@ -24,7 +24,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Fanchi
 * Nicolas
 * Vince
-* Yinghua
+* Yinghua [Final Project: TrashCan](https://docs.google.com/presentation/d/154rdNr3-0SVJvSrJ4yaXaLt4YDetchL4Aww7bx4M010/edit?usp=sharing)
 * Phil
 * Tong
 * Ruilin
