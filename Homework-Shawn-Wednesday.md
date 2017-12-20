@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Asha - [Solstad](https://wp.nyu.edu/ashaveeraswamy_itp/2017/12/15/pc-icm-week-14-final-project/)
 * Huiyi-[Time](https://chillchillchillblog.wordpress.com/2017/12/16/time-the-process/)--Thank you Shawn!
 * Carrie- Preferably presenting in a dark space. [Project Page](http://carriesijiawang.com/portfolio_page/museum-of-plastic-age/); [Process](http://carriesijiawang.com/museum-of-plastic-age-work-in-progress/)
-* Rebecca
+* Rebecca- [ViD3o Mashup](https://wp.nyu.edu/tisch-rebeccaskurnik/2017/12/06/itp-winter-show/)
 * Stephanie - [The Happy Thoughts Project](https://wp.nyu.edu/skyfullof_sp/final-the-happy-thoughts-project/)
 * Michael - Water and Fire in Motion  http://www.michaelfuller56.com/2017/12/09/water-and-fire-in-motion/
 * Heng - [Into the Darkness](https://wp.me/p9eAY8-4A)
