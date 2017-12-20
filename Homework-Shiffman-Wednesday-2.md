@@ -32,7 +32,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * BREAK
 * Erin
 * Tee [Final Project: Moony](http://www.iamreggler.com/final-project-documentation/)
-* Sandy
+* Sandy [Final Project - Alive](http://www.sandyhsieh.com/blog/2017/12/13/alive-final/)
 * Mai
 * YuHao
 * Lauren [Final Project- The Starting Line](http://itp.laurenrace.life/2017/12/13/pcomp-the-starting-line-final/)
