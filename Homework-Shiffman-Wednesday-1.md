@@ -20,7 +20,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * If you are presenting outside of room 15, please indicate below.
 * Ella & Ivy
 * Gabriel -[blog post](http://www.brasilvr.com.br/social-tree/)
-* Ayal
+* Ayal - [blog post](http://www.ayalrosenberg.com/wp-admin/post.php?post=449&action=edit)
 * Anita - [blog post](https://alpha.editor.p5js.org/Anita1nyu/sketches/HkWGFdBbf)
 * Kellee - [site](https://kelsin33.github.io/WhackAMole2017/)
 * Ellen - [blog post](https://ellennickles.com/itpblog/2017/12/3/weeks-14-and-15-heart-sync)
