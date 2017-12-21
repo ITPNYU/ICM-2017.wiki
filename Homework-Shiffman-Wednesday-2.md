@@ -27,7 +27,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Yinghua [Google_Slides: Details](https://docs.google.com/presentation/d/154rdNr3-0SVJvSrJ4yaXaLt4YDetchL4Aww7bx4M010/edit?usp=sharing)
 [ || Youtube: Demo](https://www.youtube.com/watch?v=x2afHRKfRLA&feature=youtu.be)
 * Phil [Final Project: The Wall](https://docs.google.com/presentation/d/1npepIRIH9bejUvdpTAUEzAnnVP2WHf9iXXZ8Arth3Qw/edit?usp=sharing)
-* Tong
+* Tong [Flappy Shadow](http://www.tongwu.io/2017/11/14/icm-final-flappy-shadow/)
 * Ruilin
 * BREAK
 * Erin
