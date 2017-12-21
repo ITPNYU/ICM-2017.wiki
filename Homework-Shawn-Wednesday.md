@@ -22,7 +22,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * James and Alan - [Documentation(James)](http://www.jhjameshuang.com/blog/icm/the-data-viz-of-nyc-traffic/), [Documentation(Alan)](https://medium.com/computational-media-by-boys-on-hudson/the-process-of-making-data-viz-of-nyc-traffic-ef57522a64a5)
 * Terrick - (http://www.terrickgutierrez.com/icm/)
 * Yan--[Final Project](https://wp.nyu.edu/tisch-yanjiamu/2017/12/15/final-project/)
-* Itay
+* Itay - [Musical Gear Table](https://wp.nyu.edu/itayniv/2017/12/21/musical-gear-table-pcomp-icm-final/)
 * Arnav - 5SQR [Sketch](http://alpha.editor.p5js.org/Arnav/sketches/HyZAgOHZz) ; [process](https://arnavwaghblog.wordpress.com/2017/12/05/visualgestural-musical-interface)
 * BREAK
 * Asha - [Solstad](https://wp.nyu.edu/ashaveeraswamy_itp/2017/12/15/pc-icm-week-14-final-project/)
