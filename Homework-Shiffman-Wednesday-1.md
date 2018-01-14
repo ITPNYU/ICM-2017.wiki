@@ -21,7 +21,8 @@ A big part of learning at ITP is learning from each other. So share your work an
 * Ella & Ivy - [blog post](http://www.ellachung.tech/2017/12/16/week-14-final-love-testing/)
 * Gabriel -[blog post](http://www.brasilvr.com.br/social-tree/)
 * Ayal - [blog post](http://www.ayalrosenberg.com/8beat/)
-* Anita - [blog post](https://alpha.editor.p5js.org/Anita1nyu/sketches/HkWGFdBbf)
+* Anita - [blog post](https://wp.nyu.edu/anita17/2017/12/15/icm-final/),
+ [sketch](https://alpha.editor.p5js.org/Anita1nyu/sketches/HkWGFdBbf)
 * Kellee - [site](https://kelsin33.github.io/WhackAMole2017/)
 * Ellen - [blog post](https://ellennickles.com/itpblog/2017/12/3/weeks-14-and-15-heart-sync)
 * Kai Present at the lounge. [Blog](http://www.hungkaiche.com/2017/12/06/final-project/)
