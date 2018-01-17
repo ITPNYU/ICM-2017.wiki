@@ -21,7 +21,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 * This is the arbitrary randomized order, please shuffle your names as you wish.
 * If you are presenting outside of room 15, please indicate below.
 * Meicheng
-* Fanchi
+* Fanchi -- [final](https://rumexinaction.wordpress.com/2017/12/29/2-minute-hate-doc-icmpcomp/)
 * Nicolas [ALEA JACTA EST COLOR](http://www.nicosanin.co/category/intro-to-computing-media/)
 * Vince [Banksy in us(Merry Christmas in NYC)](http://www.vinskim.com/category/fall-2017/i-c-m/)
 * Yinghua [Google_Slides: Details](https://docs.google.com/presentation/d/154rdNr3-0SVJvSrJ4yaXaLt4YDetchL4Aww7bx4M010/edit?usp=sharing)
