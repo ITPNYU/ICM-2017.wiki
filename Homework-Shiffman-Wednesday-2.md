@@ -496,12 +496,11 @@ function draw() {
 
 ### Questions | [Examples](Example-Questions)
 * your question here: 
-
 - Is it ever possible to draw a canvas in a shape other than a rectangle? 
 - How to make the circle change its color when someone click the mouse? Should I / Can I put the “function mousePress()” inside the “function draw()”?
 - How to define the digits for random(0, certain number)? and how to control the frequency for a random output to be generated? 
 - How to rotate single shape instead of affecting all the elements listed after it? 
--How do you actually use Gist?! 
+- How do you actually use Gist?! 
 
 ### Add Your Homework
 * Daniel Shiffman -- [blog post](url to blog), [zoog](http://alpha.editor.p5js.org/projects/Hywk0Ews) -- any other comments
