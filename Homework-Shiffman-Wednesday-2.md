@@ -539,10 +539,11 @@ function draw() {
    - If you prefer books, I suggest Chapters 1-3 of [Getting Started with p5.js](http://amzn.to/2ckixCW). If you are logged into the NYU network you can read it [via safari books online](https://www.safaribooksonline.com/library/view/make-getting-started/9781457186769/).
 
 * ASK QUESTIONS: Contribute at least 1 question below. 
--How can I add patterns in the shapes?
+
 
 ### Questions | [Examples](Example-Questions)
 * your question here
+* How can I add patterns in the shapes?
 * Would it be possible for p5.js editor to have other input methods like using tablet? 
 * Can I group all the shapes and move them at the same distance meanwhile? How?
 * How to do the tangent of two shapes, such as the rectangle and the ellipse in the last images of the quiz?
