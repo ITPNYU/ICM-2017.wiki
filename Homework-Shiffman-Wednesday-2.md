@@ -28,7 +28,7 @@ A big part of learning at ITP is learning from each other. So share your work an
 [ || Youtube: Demo](https://www.youtube.com/watch?v=x2afHRKfRLA&feature=youtu.be)
 * Phil [Final Project: The Wall](https://docs.google.com/presentation/d/1npepIRIH9bejUvdpTAUEzAnnVP2WHf9iXXZ8Arth3Qw/edit?usp=sharing)
 * Tong [Flappy Shadow](http://www.tongwu.io/2017/11/14/icm-final-flappy-shadow/)
-* Ruilin
+* Ruilin [Final Project - Word Counting](ruilinliu.wordpress.com/2018/01/23/itp-icm-final-project-documentation/)
 * BREAK
 * Erin
 * Tee [Final Project: Moony](http://www.iamreggler.com/final-project-documentation/)
