@@ -92,6 +92,7 @@
 * [The Oblique Strategies](http://www.rtqe.net/ObliqueStrategies/OSintro.html)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
 * [Font Walk](http://www.fontwalk.de/03/)
+* [Moreshin Allahyari "The Laughing Snake"] (https://whitney.org/artport-commissions/laughing-snake/index.html#)
 
 ### Computer Vision
 * [Augmented Hand Series](http://www.flong.com/projects/augmented-hand-series/), Golan Levin, Kyle McDonald, Chris Sugrue
