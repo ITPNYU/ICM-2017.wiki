@@ -92,7 +92,7 @@
 * [The Oblique Strategies](http://www.rtqe.net/ObliqueStrategies/OSintro.html)
 * [Y0UNG-HAE CHANG HEAVY INDUSTRIES](http://www.yhchang.com/)
 * [Font Walk](http://www.fontwalk.de/03/)
-* [Moreshin Allahyari "The Laughing Snake"](https://whitney.org/artport-commissions/laughing-snake/index.html#)
+
 
 ### Computer Vision
 * [Augmented Hand Series](http://www.flong.com/projects/augmented-hand-series/), Golan Levin, Kyle McDonald, Chris Sugrue
@@ -109,6 +109,7 @@
 * Zoe Quinn, [Depression Quest](http://www.depressionquest.com) (fyi some background on [#gamergate](http://deadspin.com/the-future-of-the-culture-wars-is-here-and-its-gamerga-1646145844), which this game was the initial flashpoint for)
 * [Cameron's World](http://www.cameronsworld.net/)
 * [Tinderbox Stretchtext Writing System](http://www.natematias.com/stretchtext/).
+* [Moreshin Allahyari "The Laughing Snake"](https://whitney.org/artport-commissions/laughing-snake/index.html#) thorugh the Whitney Museum of Art.
 
 ### More recent net art
 * Eva + Franco Mattes - http://0100101110101101.org/
