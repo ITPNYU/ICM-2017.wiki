@@ -14,6 +14,7 @@
 * [hamoid/aBe Pazos](http://hamoid.com/)
 * [Deep art](https://deepart.io/)
 * [Reza Ali](http://www.syedrezaali.com/)
+* [Adam Ferriss] (https://amf.fyi/)
 
 ### Visualization
 * [Nicholas Felton](http://feltron.com/)
