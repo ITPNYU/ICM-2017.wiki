@@ -31,6 +31,7 @@
 * [Nine Point Five](http://www.ninepointfive.org/)
 * [Art of Reproduction](http://hint.fm/projects/reproduction/)
 * [Subway Deserts](http://laughingsquid.com/subway-deserts-a-new-york-city-map-visualizing-areas-that-are-poorly-serviced-by-subways/)
+* [OpenSpace](https://www.openspaceproject.com)
 
 ### Crowdsourcing
 * [Bicycle Built for 2000](http://www.bicyclebuiltfortwothousand.com/) and [Sheep Market](http://www.thesheepmarket.com/), Aaron Koblin
