@@ -130,6 +130,7 @@
 * [The Library of Babel](https://libraryofbabel.info/)
 * [The Library of Babel, image version](https://babelia.libraryofbabel.info/)
 * [Anna Anthropy](https://www.theguardian.com/technology/gamesblog/2013/apr/10/anna-anthropy-twine-revolution), maker of autobiographical game [Dys4ia](https://w.itch.io/dys4ia) and writer of [Rise of the Videogame Zinesters](https://www.amazon.com/Rise-Videogame-Zinesters-Drop-outs-Housewives/dp/1609803728)
+* [Cory Arcangel](http://www.coryarcangel.com/things-i-made/)
 
 ### GIFs, animations, glitch, video
 * [Rollin Leonard](http://rollinleonard.com/)
