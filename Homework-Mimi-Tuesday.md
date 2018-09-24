@@ -383,7 +383,7 @@ function draw() {
      - If you are feeling ambitious, try embedding a function into an object.
 
 3. READ / WATCH
-   - [Videos 6.1-6.11](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
+   - [Videos 6.1-6.3, 7.1-7.7](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6Zy51Q-x9tMWIv9cueOFTFA)
    * Getting Started with p5.js chapters 10-11
 
 4. Examples
@@ -393,7 +393,7 @@ function draw() {
       * [Spotlight](http://alpha.editor.p5js.org/mimi/sketches/H1vGbDd9W)
       * [bounce()](http://alpha.editor.p5js.org/mimi/sketches/SJzbT7PT)
    - [New object syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
-   - [Video Examples for 6.1-6.11](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
+   - [Video Examples for Objects and Arrays](https://github.com/CodingRainbow/Rainbow-Code/tree/master/p5.js)
    - [Getting Started with p5.js Chapters 10-11](https://github.com/lmccart/gswp5.js-code)
    - [Learning Processing examples Chapters 8-9](https://github.com/shiffman/LearningProcessing-p5.js)
 
