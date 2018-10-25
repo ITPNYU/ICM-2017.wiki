@@ -146,7 +146,7 @@
 * [Islands of Glass / Rob Clouth](https://vimeo.com/119439725)
 
 ### Early artists working with computers
-* [VICE: The Computer-Generated Acid Trips of the '60s and '70s](http://motherboard.vice.com/blog/the-early-years-of-computer-generated-acid-trips)
+* [VICE: The Computer-Generated Acid Trips of the '60s and '70s](https://motherboard.vice.com/en_us/article/8qqm9k/the-early-years-of-computer-generated-acid-trips)
 * [Mutations](https://www.youtube.com/watch?v=nKGrz4AMbqk), Lillian Schwartz (1973)
 * [Catalog](https://www.youtube.com/watch?v=TbV7loKp69s&feature=relmfu), John Whitney (1961)
 * [Permutations](https://www.youtube.com/watch?v=BzB31mD4NmA), John Whitney (1966)
